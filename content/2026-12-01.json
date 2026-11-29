@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-01",
+  "es": {
+    "saints": [
+      {
+        "name": "San Eligio de Noyón",
+        "type": "Obispo, Orfebre",
+        "description": "Nacido en 588, San Eligio fue un hábil orfebre antes de convertirse en Obispo de Noyón en 641. Era conocido por su piedad, generosidad con los pobres, y por construir iglesias y monasterios."
+      },
+      {
+        "name": "San Edmundo Campion",
+        "type": "Sacerdote, Mártir",
+        "description": "Nacido en 1540, San Edmundo Campion fue un sacerdote jesuita inglés que regresó a Inglaterra durante la Reforma Protestante como parte de una misión para ministrar a los católicos. Fue arrestado, torturado y martirizado por su fe en 1581."
+      },
+      {
+        "name": "Profeta Nahúm",
+        "type": "Profeta del Antiguo Testamento",
+        "description": "El Santo Profeta Nahúm, cuyo nombre significa 'Dios consuela', vivió durante el siglo VII a.C. y profetizó la ruina de la ciudad asiria de Nínive."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Mundial del SIDA",
+        "description": "El Día Mundial del SIDA es una oportunidad para que personas de todo el mundo se unan en la lucha contra el VIH, muestren apoyo a las personas que viven con el VIH y honren a quienes han fallecido a causa de una enfermedad relacionada con el SIDA."
+      },
+      {
+        "name": "Día de la Antártida",
+        "description": "El Día de la Antártida conmemora la firma del Tratado Antártico en 1959, que preserva el continente para la investigación científica pacífica."
+      },
+      {
+        "name": "Día de Rosa Parks",
+        "description": "Conmemorado en algunos estados de EE. UU., el Día de Rosa Parks honra su valiente negativa a ceder su asiento en el autobús el 1 de diciembre de 1955, lo que desató el boicot de autobuses de Montgomery."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Cada persona debe vivir su vida como un modelo para los demás.",
+      "author": "Rosa Parks",
+      "context": "El 1 de diciembre de 1955, Rosa Parks se negó famosamente a ceder su asiento en un autobús de Montgomery, Alabama, a un pasajero blanco, un acto de desafío contra la segregación que encendió el boicot de autobuses de Montgomery."
+    },
+    "motivationalQuote": {
+      "text": "Por mi parte, soy optimista; no parece tener mucho sentido ser otra cosa.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Marie Tussaud",
+        "description": "Una artista francesa, Marie Tussaud fue la fundadora del museo de figuras de cera de Madame Tussaud.",
+        "year": "1761"
+      },
+      {
+        "name": "Woody Allen",
+        "description": "Un aclamado director, actor, comediante y guionista estadounidense, conocido por películas como 'Annie Hall' y 'Manhattan'.",
+        "year": "1935"
+      },
+      {
+        "name": "Richard Pryor",
+        "description": "Un influyente comediante de stand-up, actor y escritor estadounidense, ampliamente considerado como uno de los más grandes e importantes comediantes de todos los tiempos.",
+        "year": "1940"
+      }
+    ],
+    "events": [
+      {
+        "title": "Firma del Tratado Antártico",
+        "description": "Doce países firmaron el Tratado Antártico, estableciendo el continente como una zona desmilitarizada dedicada a la investigación científica y fines pacíficos.",
+        "year": "1959"
+      },
+      {
+        "title": "Ford presenta la primera línea de montaje móvil",
+        "description": "La fábrica de Henry Ford estrenó la primera línea de montaje móvil del mundo para la producción en masa de automóviles, reduciendo drásticamente el tiempo de producción del Modelo T.",
+        "year": "1913"
+      },
+      {
+        "title": "Referéndum de Independencia de Ucrania",
+        "description": "Los votantes ucranianos aprobaron abrumadoramente un referéndum para la independencia de la URSS, marcando un paso significativo en la disolución de la Unión Soviética.",
+        "year": "1991"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Mundial del SIDA",
+      "teaser": "El Día Mundial del SIDA es una oportunidad para que personas de todo el mundo se unan en la lucha contra el VIH, muestren apoyo a las personas que viven con el VIH y honren a quienes han fallecido a causa de una enfermedad relacionada con el SIDA."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Eligius of Noyon",
+        "type": "Bishop, Goldsmith",
+        "description": "Born in 588, St. Eligius was a skilled goldsmith before becoming Bishop of Noyon in 641. He was known for his piety, generosity to the poor, and for building churches and monasteries."
+      },
+      {
+        "name": "St. Edmund Campion",
+        "type": "Priest, Martyr",
+        "description": "Born in 1540, St. Edmund Campion was an English Jesuit priest who returned to England during the Protestant Reformation as part of a mission to minister to Catholics. He was arrested, tortured, and martyred for his faith in 1581."
+      },
+      {
+        "name": "Prophet Nahum",
+        "type": "Old Testament Prophet",
+        "description": "The Holy Prophet Nahum, whose name means 'God consoles,' lived during the seventh century B.C. and prophesied the ruin of the Assyrian city of Nineveh."
+      }
+    ],
+    "observances": [
+      {
+        "name": "World AIDS Day",
+        "description": "World AIDS Day is an opportunity for people worldwide to unite in the fight against HIV, show support for people living with HIV, and honor those who have died from an AIDS-related illness."
+      },
+      {
+        "name": "Antarctica Day",
+        "description": "Antarctica Day commemorates the signing of the Antarctic Treaty in 1959, preserving the continent for peaceful scientific research."
+      },
+      {
+        "name": "Rosa Parks Day",
+        "description": "Commemorated in some U.S. states, Rosa Parks Day honors her courageous refusal to give up her bus seat on December 1, 1955, sparking the Montgomery Bus Boycott."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Each person must live their life as a model for others.",
+      "author": "Rosa Parks",
+      "context": "On December 1, 1955, Rosa Parks famously refused to give up her seat on a Montgomery, Alabama, bus to a white passenger, an act of defiance against segregation that ignited the Montgomery Bus Boycott."
+    },
+    "motivationalQuote": {
+      "text": "For myself, I am an optimist — it does not seem to be much use being anything else.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Marie Tussaud",
+        "description": "A French artist, Marie Tussaud was the founder of Madame Tussaud's museum of wax figures.",
+        "year": "1761"
+      },
+      {
+        "name": "Woody Allen",
+        "description": "An acclaimed American director, actor, comedian, and screenwriter, known for films such as 'Annie Hall' and 'Manhattan'.",
+        "year": "1935"
+      },
+      {
+        "name": "Richard Pryor",
+        "description": "An influential American stand-up comedian, actor, and writer, widely regarded as one of the greatest and most important comedians of all time.",
+        "year": "1940"
+      }
+    ],
+    "events": [
+      {
+        "title": "Antarctic Treaty Signed",
+        "description": "Twelve countries signed the Antarctic Treaty, establishing the continent as a demilitarized zone dedicated to scientific research and peaceful purposes.",
+        "year": "1959"
+      },
+      {
+        "title": "Ford Introduces First Moving Assembly Line",
+        "description": "Henry Ford's factory debuted the world's first moving assembly line for the mass production of automobiles, drastically reducing production time for the Model T.",
+        "year": "1913"
+      },
+      {
+        "title": "Ukraine's Independence Referendum",
+        "description": "Ukrainian voters overwhelmingly approved a referendum for independence from the USSR, marking a significant step in the dissolution of the Soviet Union.",
+        "year": "1991"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is World AIDS Day",
+      "teaser": "World AIDS Day is an opportunity for people worldwide to unite in the fight against HIV, show support for people living with HIV, and honor those who have died from an AIDS-related illness."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santo Elígio de Noyon",
+        "type": "Bispo, Ourives",
+        "description": "Nascido em 588, Santo Eligio foi um hábil ourives antes de se tornar Bispo de Noyon em 641. Ele era conhecido por sua piedade, generosidade para com os pobres e por construir igrejas e mosteiros."
+      },
+      {
+        "name": "Santo Edmundo Campion",
+        "type": "Sacerdote, Mártir",
+        "description": "Nascido em 1540, Santo Edmundo Campion foi um sacerdote jesuíta inglês que retornou à Inglaterra durante a Reforma Protestante como parte de uma missão para ministrar aos católicos. Ele foi preso, torturado e martirizado por sua fé em 1581."
+      },
+      {
+        "name": "Profeta Naum",
+        "type": "Profeta do Antigo Testamento",
+        "description": "O Santo Profeta Naum, cujo nome significa 'Deus consola', viveu durante o século VII a.C. e profetizou a ruína da cidade assíria de Nínive."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Mundial da AIDS",
+        "description": "O Dia Mundial da AIDS é uma oportunidade para pessoas de todo o mundo se unirem na luta contra o HIV, mostrarem apoio às pessoas que vivem com HIV e honrarem aqueles que morreram de uma doença relacionada à AIDS."
+      },
+      {
+        "name": "Dia da Antártida",
+        "description": "O Dia da Antártida comemora a assinatura do Tratado da Antártida em 1959, preservando o continente para pesquisa científica pacífica."
+      },
+      {
+        "name": "Dia de Rosa Parks",
+        "description": "Comemorado em alguns estados dos EUA, o Dia de Rosa Parks homenageia sua corajosa recusa em ceder seu assento no ônibus em 1º de dezembro de 1955, desencadeando o Boicote aos Ônibus de Montgomery."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Cada pessoa deve viver sua vida como um modelo para os outros.",
+      "author": "Rosa Parks",
+      "context": "Em 1º de dezembro de 1955, Rosa Parks recusou-se, de forma célebre, a ceder seu assento em um ônibus de Montgomery, Alabama, a um passageiro branco, um ato de desafio contra a segregação que acendeu o Boicote aos Ônibus de Montgomery."
+    },
+    "motivationalQuote": {
+      "text": "Por mim, sou otimista — não parece haver muita utilidade em ser outra coisa.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Marie Tussaud",
+        "description": "Uma artista francesa, Marie Tussaud foi a fundadora do museu de figuras de cera de Madame Tussaud.",
+        "year": "1761"
+      },
+      {
+        "name": "Woody Allen",
+        "description": "Um aclamado diretor, ator, comediante e roteirista americano, conhecido por filmes como 'Noivo Neurótico, Noiva Nervosa' e 'Manhattan'.",
+        "year": "1935"
+      },
+      {
+        "name": "Richard Pryor",
+        "description": "Um influente comediante de stand-up, ator e escritor americano, amplamente considerado um dos maiores e mais importantes comediantes de todos os tempos.",
+        "year": "1940"
+      }
+    ],
+    "events": [
+      {
+        "title": "Tratado da Antártida Assinado",
+        "description": "Doze países assinaram o Tratado da Antártida, estabelecendo o continente como uma zona desmilitarizada dedicada à pesquisa científica e a propósitos pacíficos.",
+        "year": "1959"
+      },
+      {
+        "title": "Ford Apresenta a Primeira Linha de Montagem Móvel",
+        "description": "A fábrica de Henry Ford estreou a primeira linha de montagem móvel do mundo para a produção em massa de automóveis, reduzindo drasticamente o tempo de produção do Modelo T.",
+        "year": "1913"
+      },
+      {
+        "title": "Referendo de Independência da Ucrânia",
+        "description": "Os eleitores ucranianos aprovaram esmagadoramente um referendo pela independência da URSS, marcando um passo significativo na dissolução da União Soviética.",
+        "year": "1991"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Mundial da AIDS",
+      "teaser": "O Dia Mundial da AIDS é uma oportunidade para pessoas de todo o mundo se unirem na luta contra o HIV, mostrarem apoio às pessoas que vivem com HIV e honrarem aqueles que morreram de uma doença relacionada à AIDS."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Eloi de Noyon",
+        "type": "Bisbe, Orfebre",
+        "description": "Nascut el 588, Sant Eloi va ser un orfebre hàbil abans de convertir-se en bisbe de Noyon el 641. Era conegut per la seva pietat, la seva generositat amb els pobres i per la construcció d'esglésies i monestirs."
+      },
+      {
+        "name": "Sant Edmund Campion",
+        "type": "Sacerdot, Màrtir",
+        "description": "Nascut el 1540, Sant Edmund Campion va ser un sacerdot jesuïta anglès que va tornar a Anglaterra durant la Reforma Protestant com a part d'una missió per ministrar als catòlics. Va ser arrestat, torturat i martiritzat per la seva fe el 1581."
+      },
+      {
+        "name": "Profeta Nahum",
+        "type": "Profeta de l'Antic Testament",
+        "description": "El Sant Profeta Nahum, el nom del qual significa 'Déu consola', va viure durant el segle VII a.C. i va profetitzar la ruïna de la ciutat assíria de Nínive."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Mundial de la Sida",
+        "description": "El Dia Mundial de la Sida és una oportunitat perquè la gent de tot el món s'uneixi en la lluita contra el VIH, mostri suport a les persones que viuen amb el VIH i honori aquells que han mort per una malaltia relacionada amb la sida."
+      },
+      {
+        "name": "Dia de l'Antàrtida",
+        "description": "El Dia de l'Antàrtida commemora la signatura del Tractat Antàrtic el 1959, que preserva el continent per a la recerca científica pacífica."
+      },
+      {
+        "name": "Dia de Rosa Parks",
+        "description": "Commemorat en alguns estats dels EUA, el Dia de Rosa Parks honora la seva valenta negativa a cedir el seu seient a l'autobús l'1 de desembre de 1955, desencadenant el Boicot dels Autobusos de Montgomery."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Cada persona ha de viure la seva vida com un model per als altres.",
+      "author": "Rosa Parks",
+      "context": "L'1 de desembre de 1955, Rosa Parks es va negar famosament a cedir el seu seient en un autobús de Montgomery, Alabama, a un passatger blanc, un acte de desafiament contra la segregació que va encendre el Boicot dels Autobusos de Montgomery."
+    },
+    "motivationalQuote": {
+      "text": "Pel que fa a mi, sóc optimista — no sembla de gaire utilitat ser res més.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Marie Tussaud",
+        "description": "Artista francesa, Marie Tussaud va ser la fundadora del museu de figures de cera Madame Tussaud.",
+        "year": "1761"
+      },
+      {
+        "name": "Woody Allen",
+        "description": "Un aclamat director, actor, comediant i guionista nord-americà, conegut per pel·lícules com 'Annie Hall' i 'Manhattan'.",
+        "year": "1935"
+      },
+      {
+        "name": "Richard Pryor",
+        "description": "Un influent comediant de stand-up, actor i escriptor nord-americà, àmpliament considerat un dels comediants més grans i importants de tots els temps.",
+        "year": "1940"
+      }
+    ],
+    "events": [
+      {
+        "title": "Signatura del Tractat Antàrtic",
+        "description": "Dotze països van signar el Tractat Antàrtic, establint el continent com una zona desmilitaritzada dedicada a la recerca científica i propòsits pacífics.",
+        "year": "1959"
+      },
+      {
+        "title": "Ford Introdueix la Primera Línia de Muntatge Mòbil",
+        "description": "La fàbrica de Henry Ford va estrenar la primera línia de muntatge mòbil del món per a la producció en massa d'automòbils, reduint dràsticament el temps de producció del Model T.",
+        "year": "1913"
+      },
+      {
+        "title": "Referèndum d'Independència d'Ucraïna",
+        "description": "Els votants ucraïnesos van aprovar de forma aclaparadora un referèndum per a la independència de l'URSS, marcant un pas significatiu en la dissolució de la Unió Soviètica.",
+        "year": "1991"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Mundial de la Sida",
+      "teaser": "El Dia Mundial de la Sida és una oportunitat perquè la gent de tot el món s'uneixi en la lluita contra el VIH, mostri suport a les persones que viuen amb el VIH i honori aquells que han mort per una malaltia relacionada amb la sida."
+    }
+  }
+}
