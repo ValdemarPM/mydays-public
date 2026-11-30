@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-02",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa Bibiana",
+        "type": "Virgen y Mártir",
+        "description": "Santa Bibiana fue una virgen romana que sufrió el martirio durante la persecución bajo el emperador Juliano el Apóstata alrededor del año 363 d.C. Permaneció firme en su fe cristiana a pesar de la tortura, siendo finalmente azotada hasta la muerte."
+      },
+      {
+        "name": "San Silverio",
+        "type": "Papa y Mártir",
+        "description": "San Silverio sirvió como Papa desde el 536 hasta su deposición y posterior muerte en el exilio el 2 de diciembre del 537 d.C. Es venerado por su firmeza al oponerse a la herejía y por sufrir la persecución de la emperatriz bizantina Teodora."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Internacional para la Abolición de la Esclavitud",
+        "description": "Esta conmemoración internacional tiene como objetivo concienciar y promover la erradicación de las formas contemporáneas de esclavitud, como la trata de personas, la explotación sexual y el trabajo forzoso."
+      },
+      {
+        "name": "Día Mundial del Tiro de Truco",
+        "description": "Un día cultural lúdico que celebra tiros de truco creativos e impresionantes en diversas actividades y deportes."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La palabra imposible no está en mi diccionario.",
+      "author": "Napoleón Bonaparte",
+      "context": "El 2 de diciembre de 1804, Napoleón Bonaparte se coronó a sí mismo Emperador de los Franceses, consolidando su inmenso poder. Un año después, el 2 de diciembre de 1805, logró una de sus mayores victorias militares en la Batalla de Austerlitz."
+    },
+    "motivationalQuote": {
+      "text": "El viaje de mil millas comienza con un solo paso.",
+      "author": "Lao Tsé"
+    },
+    "births": [
+      {
+        "name": "Georges Seurat",
+        "description": "Un célebre pintor postimpresionista francés que desarrolló la técnica pictórica conocida como Puntillismo, utilizando pequeños y distintos puntos de color para formar una imagen.",
+        "year": "1859"
+      },
+      {
+        "name": "Maria Callas",
+        "description": "Una icónica soprano greco-estadounidense, reconocida por su virtuosa técnica de bel canto, su voz de amplio registro y sus interpretaciones dramáticas.",
+        "year": "1923"
+      },
+      {
+        "name": "George Richards Minot",
+        "description": "Un médico estadounidense que compartió el Premio Nobel de Fisiología o Medicina en 1934 por su innovadora investigación sobre la anemia y la terapia hepática.",
+        "year": "1885"
+      }
+    ],
+    "events": [
+      {
+        "title": "Napoleón Bonaparte es Coronada Emperador",
+        "description": "Napoleón Bonaparte se coronó a sí mismo Emperador de los Franceses en la Catedral de Notre Dame, marcando un momento crucial en la historia europea y el ascenso de su gobierno imperial.",
+        "year": "1804"
+      },
+      {
+        "title": "Batalla de Austerlitz",
+        "description": "La Grande Armée de Napoleón logró una victoria decisiva sobre un ejército combinado ruso-austríaco en la Batalla de Austerlitz, a menudo considerada una de sus mayores obras maestras tácticas.",
+        "year": "1805"
+      },
+      {
+        "title": "Primera Reacción en Cadena Nuclear Autosostenida",
+        "description": "Bajo el liderazgo de Enrico Fermi, un equipo de la Universidad de Chicago logró la primera reacción en cadena nuclear autosostenida, un hito significativo en la historia científica.",
+        "year": "1942"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Internacional para la Abolición de la Esclavitud",
+      "teaser": "Esta conmemoración internacional tiene como objetivo concienciar y promover la erradicación de las formas contemporáneas de esclavitud, como la trata de personas, la explotación sexual y el trabajo forzoso."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Bibiana",
+        "type": "Virgin and Martyr",
+        "description": "St. Bibiana was a Roman virgin who suffered martyrdom during the persecution under Emperor Julian the Apostate around 363 AD. She remained steadfast in her Christian faith despite torture, eventually being scourged to death."
+      },
+      {
+        "name": "St. Silverius",
+        "type": "Pope and Martyr",
+        "description": "St. Silverius served as Pope from 536 until his deposition and subsequent death in exile on December 2, 537 AD. He is revered for his steadfastness in opposing heresy and for suffering persecution from the Byzantine Empress Theodora."
+      }
+    ],
+    "observances": [
+      {
+        "name": "International Day for the Abolition of Slavery",
+        "description": "This international observance aims to raise awareness and promote the eradication of contemporary forms of slavery, such as human trafficking, sexual exploitation, and forced labor."
+      },
+      {
+        "name": "World Trick Shot Day",
+        "description": "A playful cultural day celebrating creative and impressive trick shots across various activities and sports."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The word impossible is not in my dictionary.",
+      "author": "Napoleon Bonaparte",
+      "context": "On December 2, 1804, Napoleon Bonaparte crowned himself Emperor of the French, solidifying his immense power. A year later, on December 2, 1805, he achieved one of his greatest military victories at the Battle of Austerlitz."
+    },
+    "motivationalQuote": {
+      "text": "The journey of a thousand miles begins with a single step.",
+      "author": "Lao Tzu"
+    },
+    "births": [
+      {
+        "name": "Georges Seurat",
+        "description": "A celebrated French Post-Impressionist painter who developed the painting technique known as Pointillism, using small, distinct dots of color to form an image.",
+        "year": "1859"
+      },
+      {
+        "name": "Maria Callas",
+        "description": "An iconic American-born Greek soprano, recognized for her virtuosic bel canto technique, wide-ranging voice, and dramatic interpretations.",
+        "year": "1923"
+      },
+      {
+        "name": "George Richards Minot",
+        "description": "An American physician who shared the Nobel Prize in Physiology or Medicine in 1934 for his groundbreaking research into anemia and liver therapy.",
+        "year": "1885"
+      }
+    ],
+    "events": [
+      {
+        "title": "Napoleon Bonaparte Crowned Emperor",
+        "description": "Napoleon Bonaparte crowned himself Emperor of the French in Notre Dame Cathedral, marking a pivotal moment in European history and the rise of his imperial rule.",
+        "year": "1804"
+      },
+      {
+        "title": "Battle of Austerlitz",
+        "description": "Napoleon's Grande Armée achieved a decisive victory over a combined Russo-Austrian army at the Battle of Austerlitz, often considered one of his greatest tactical masterpieces.",
+        "year": "1805"
+      },
+      {
+        "title": "First Self-Sustaining Nuclear Chain Reaction",
+        "description": "Under the leadership of Enrico Fermi, a team at the University of Chicago achieved the first self-sustaining nuclear chain reaction, a significant milestone in scientific history.",
+        "year": "1942"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is International Day for the Abolition of Slavery",
+      "teaser": "This international observance aims to raise awareness and promote the eradication of contemporary forms of slavery, such as human trafficking, sexual exploitation, and forced labor."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santa Bibiana",
+        "type": "Virgem e Mártir",
+        "description": "Santa Bibiana foi uma virgem romana que sofreu o martírio durante a perseguição sob o imperador Juliano, o Apóstata, por volta de 363 d.C. Ela permaneceu firme em sua fé cristã, apesar da tortura, sendo eventualmente açoitada até a morte."
+      },
+      {
+        "name": "São Silvério",
+        "type": "Papa e Mártir",
+        "description": "São Silvério serviu como Papa de 536 até sua deposição e subsequente morte no exílio em 2 de dezembro de 537 d.C. Ele é reverenciado por sua firmeza em se opor à heresia e por sofrer perseguição da Imperatriz Bizantina Teodora."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Internacional para a Abolição da Escravatura",
+        "description": "Esta observância internacional visa aumentar a conscientização e promover a erradicação de formas contemporâneas de escravatura, como o tráfico de pessoas, a exploração sexual e o trabalho forçado."
+      },
+      {
+        "name": "Dia Mundial do Tiro de Habilidade",
+        "description": "Um dia cultural lúdico que celebra tiros de habilidade criativos e impressionantes em diversas atividades e esportes."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A palavra impossível não está no meu dicionário.",
+      "author": "Napoleão Bonaparte",
+      "context": "Em 2 de dezembro de 1804, Napoleão Bonaparte coroou-se Imperador dos Franceses, solidificando seu imenso poder. Um ano depois, em 2 de dezembro de 1805, ele alcançou uma de suas maiores vitórias militares na Batalha de Austerlitz."
+    },
+    "motivationalQuote": {
+      "text": "A jornada de mil milhas começa com um único passo.",
+      "author": "Lao Zi"
+    },
+    "births": [
+      {
+        "name": "Georges Seurat",
+        "description": "Um célebre pintor pós-impressionista francês que desenvolveu a técnica de pintura conhecida como Pontilhismo, usando pequenos e distintos pontos de cor para formar uma imagem.",
+        "year": "1859"
+      },
+      {
+        "name": "Maria Callas",
+        "description": "Uma icónica soprano grega nascida nos EUA, reconhecida pela sua técnica virtuosa de bel canto, voz de amplo alcance e interpretações dramáticas.",
+        "year": "1923"
+      },
+      {
+        "name": "George Richards Minot",
+        "description": "Um médico americano que partilhou o Prémio Nobel de Fisiologia ou Medicina em 1934 pela sua pesquisa inovadora sobre anemia e terapia hepática.",
+        "year": "1885"
+      }
+    ],
+    "events": [
+      {
+        "title": "Napoleão Bonaparte Coroado Imperador",
+        "description": "Napoleão Bonaparte coroou-se Imperador dos Franceses na Catedral de Notre Dame, marcando um momento crucial na história europeia e a ascensão do seu governo imperial.",
+        "year": "1804"
+      },
+      {
+        "title": "Batalha de Austerlitz",
+        "description": "A Grande Armée de Napoleão obteve uma vitória decisiva sobre um exército combinado russo-austríaco na Batalha de Austerlitz, frequentemente considerada uma das suas maiores obras-primas táticas.",
+        "year": "1805"
+      },
+      {
+        "title": "Primeira Reação em Cadeia Nuclear Autosustentável",
+        "description": "Sob a liderança de Enrico Fermi, uma equipa da Universidade de Chicago alcançou a primeira reação em cadeia nuclear autosustentável, um marco significativo na história científica.",
+        "year": "1942"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Internacional para a Abolição da Escravatura",
+      "teaser": "Esta observância internacional visa aumentar a conscientização e promover a erradicação de formas contemporâneas de escravatura, como o tráfico de pessoas, a exploração sexual e o trabalho forçado."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santa Bibiana",
+        "type": "Verge i Màrtir",
+        "description": "Santa Bibiana va ser una verge romana que va patir el martiri durant la persecució sota l'emperador Julià l'Apòstata al voltant de l'any 363 dC. Va romandre ferma en la seva fe cristiana malgrat la tortura, sent finalment assotada fins a la mort."
+      },
+      {
+        "name": "Sant Silveri",
+        "type": "Papa i Màrtir",
+        "description": "Sant Silveri va servir com a Papa des del 536 fins a la seva deposició i posterior mort a l'exili el 2 de desembre de 537 dC. És venerat per la seva fermesa en oposar-se a l'heretgia i per patir la persecució de l'emperadriu bizantina Teodora."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Internacional per a l'Abolició de l'Esclavitud",
+        "description": "Aquesta commemoració internacional té com a objectiu sensibilitzar i promoure l'eradicació de les formes contemporànies d'esclavitud, com el tràfic de persones, l'explotació sexual i el treball forçat."
+      },
+      {
+        "name": "Dia Mundial del Trick Shot",
+        "description": "Un dia cultural lúdic que celebra els 'trick shots' creatius i impressionants en diverses activitats i esports."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La paraula impossible no és al meu diccionari.",
+      "author": "Napoleó Bonaparte",
+      "context": "El 2 de desembre de 1804, Napoleó Bonaparte es va coronar emperador dels francesos, consolidant el seu immens poder. Un any més tard, el 2 de desembre de 1805, va aconseguir una de les seves victòries militars més grans a la batalla d'Austerlitz."
+    },
+    "motivationalQuote": {
+      "text": "El viatge de mil milles comença amb un sol pas.",
+      "author": "Lao Tse"
+    },
+    "births": [
+      {
+        "name": "Georges Seurat",
+        "description": "Un cèlebre pintor postimpressionista francès que va desenvolupar la tècnica pictòrica coneguda com a puntillisme, utilitzant petits i distints punts de color per formar una imatge.",
+        "year": "1859"
+      },
+      {
+        "name": "Maria Callas",
+        "description": "Una icònica soprano grega nascuda als Estats Units, reconeguda per la seva virtuosa tècnica bel canto, la seva àmplia gamma vocal i les seves interpretacions dramàtiques.",
+        "year": "1923"
+      },
+      {
+        "name": "George Richards Minot",
+        "description": "Un metge nord-americà que va compartir el Premi Nobel de Fisiologia o Medicina el 1934 per la seva innovadora recerca sobre l'anèmia i la teràpia hepàtica.",
+        "year": "1885"
+      }
+    ],
+    "events": [
+      {
+        "title": "Napoleó Bonaparte Coronat Emperador",
+        "description": "Napoleó Bonaparte es va coronar emperador dels francesos a la catedral de Notre Dame, marcant un moment crucial en la història europea i l'ascens del seu govern imperial.",
+        "year": "1804"
+      },
+      {
+        "title": "Batalla d'Austerlitz",
+        "description": "La Grande Armée de Napoleó va aconseguir una victòria decisiva sobre un exèrcit combinat russo-austríac a la Batalla d'Austerlitz, sovint considerada una de les seves grans obres mestres tàctiques.",
+        "year": "1805"
+      },
+      {
+        "title": "Primera Reacció Nuclear en Cadena Autosostinguda",
+        "description": "Sota el lideratge d'Enrico Fermi, un equip de la Universitat de Chicago va aconseguir la primera reacció nuclear en cadena autosostinguda, una fita significativa en la història científica.",
+        "year": "1942"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Internacional per a l'Abolició de l'Esclavitud",
+      "teaser": "Aquesta commemoració internacional té com a objectiu sensibilitzar i promoure l'eradicació de les formes contemporànies d'esclavitud, com el tràfic de persones, l'explotació sexual i el treball forçat."
+    }
+  }
+}
