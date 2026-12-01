@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-03",
+  "es": {
+    "saints": [
+      {
+        "name": "San Francisco Javier",
+        "type": "Sacerdote, Misionero",
+        "description": "Cofundador de la Compañía de Jesús (Jesuitas) y misionero incansable, difundió el cristianismo por toda Asia, particularmente en India, Japón y el archipiélago malayo. Murió en 1552 frente a la costa de China."
+      },
+      {
+        "name": "Profeta Sofonías",
+        "type": "Profeta del Antiguo Testamento",
+        "description": "Un profeta del Antiguo Testamento que vivió durante el reinado de Josías, fue contemporáneo del profeta Jeremías."
+      },
+      {
+        "name": "Venerable Savva de Zvenigorod",
+        "type": "Monje, Discípulo",
+        "description": "Discípulo de San Sergio de Rádonezh, fue conocido por su amor a la soledad y su sabiduría espiritual. Fundó el Monasterio de la Dormición en la Colina Storozhev."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Internacional de las Personas con Discapacidad",
+        "description": "Este día, sancionado por las Naciones Unidas, promueve los derechos y el bienestar de las personas con discapacidad en todas las esferas de la sociedad y el desarrollo."
+      },
+      {
+        "name": "Día de Hacer un Regalo",
+        "description": "Este día anima a las personas a crear regalos hechos a mano, enfatizando el toque personal y la consideración de dar algo elaborado con amor."
+      },
+      {
+        "name": "Día Nacional de la Cacerola de Judías Verdes",
+        "description": "Esta conmemoración culinaria celebra la clásica comida reconfortante estadounidense, un plato sencillo pero delicioso disfrutado por muchos."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El mundo está dejando una época y entrando en otra. Estamos al principio de un largo camino hacia una era duradera y pacífica. La amenaza de la fuerza, la desconfianza, la lucha psicológica e ideológica deberían ser cosas del pasado. Aseguré al Presidente de los Estados Unidos que nunca iniciaré una guerra caliente contra los EE. UU.",
+      "author": "Mijaíl Gorbachov",
+      "context": "El 3 de diciembre de 1989, el Secretario General soviético Mijaíl Gorbachov, junto con el Presidente de los Estados Unidos George H. W. Bush, declararon el fin de la Guerra Fría en la Cumbre de Malta."
+    },
+    "motivationalQuote": {
+      "text": "Y llegó el día en que el riesgo de permanecer apretado en un capullo era más doloroso que el riesgo que conllevaba florecer.",
+      "author": "Anaïs Nin"
+    },
+    "births": [
+      {
+        "name": "Joseph Conrad",
+        "description": "Novelista polaco-británico considerado uno de los más grandes escritores de la literatura inglesa. Sus obras a menudo exploran temas de la naturaleza humana y el conflicto moral.",
+        "year": "1857"
+      },
+      {
+        "name": "Ozzy Osbourne",
+        "description": "Cantante, compositor y personalidad televisiva inglés que alcanzó la fama como vocalista principal de la banda de heavy metal Black Sabbath.",
+        "year": "1948"
+      },
+      {
+        "name": "Julianne Moore",
+        "description": "Aclamada actriz estadounidense conocida por sus versátiles interpretaciones en películas independientes y de éxito, lo que le ha valido múltiples premios.",
+        "year": "1960"
+      }
+    ],
+    "events": [
+      {
+        "title": "Illinois se convierte en un estado de EE. UU.",
+        "description": "Illinois fue admitido en la Unión como el 21.er estado de los Estados Unidos.",
+        "year": "1818"
+      },
+      {
+        "title": "Primera exhibición pública de iluminación de neón",
+        "description": "El físico francés Georges Claude demostró públicamente la iluminación de neón moderna por primera vez en el Salón del Automóvil de París.",
+        "year": "1910"
+      },
+      {
+        "title": "Primer trasplante de corazón humano",
+        "description": "El Dr. Christiaan Barnard realizó el primer trasplante de corazón humano en Louis Washkansky en el Hospital Groote Schuur en Ciudad del Cabo, Sudáfrica.",
+        "year": "1967"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Internacional de las Personas con Discapacidad",
+      "teaser": "Este día, sancionado por las Naciones Unidas, promueve los derechos y el bienestar de las personas con discapacidad en todas las esferas de la sociedad y el desarrollo."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Francis Xavier",
+        "type": "Priest, Missionary",
+        "description": "A co-founder of the Society of Jesus (Jesuits) and a tireless missionary, he spread Christianity throughout Asia, particularly in India, Japan, and the Malay Archipelago. He died in 1552 off the coast of China."
+      },
+      {
+        "name": "Prophet Zephaniah",
+        "type": "Old Testament Prophet",
+        "description": "An Old Testament prophet who lived during the reign of Josiah, he was a contemporary of the Prophet Jeremiah."
+      },
+      {
+        "name": "Venerable Savva of Zvenigorod",
+        "type": "Monk, Disciple",
+        "description": "A disciple of Saint Sergius of Radonezh, he was known for his love of solitude and spiritual wisdom. He founded the Dormition Monastery on Storozhev Hill."
+      }
+    ],
+    "observances": [
+      {
+        "name": "International Day of Persons with Disabilities",
+        "description": "This United Nations-sanctioned day promotes the rights and well-being of persons with disabilities in all spheres of society and development."
+      },
+      {
+        "name": "Make a Gift Day",
+        "description": "This day encourages people to create handmade gifts, emphasizing the personal touch and thoughtfulness of giving something crafted with love."
+      },
+      {
+        "name": "National Green Bean Casserole Day",
+        "description": "This culinary observance celebrates the classic American comfort food, a simple yet delicious dish enjoyed by many."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The world is leaving one epoch and entering another. We are at the beginning of a long road to a lasting, peaceful era. The threat of force, mistrust, psychological and ideological struggle should all be things of the past. I assured the President of the United States that I will never start a hot war against the USA.",
+      "author": "Mikhail Gorbachev",
+      "context": "On December 3, 1989, Soviet General Secretary Mikhail Gorbachev, along with U.S. President George H. W. Bush, declared the end of the Cold War at the Malta Summit."
+    },
+    "motivationalQuote": {
+      "text": "And the day came when the risk to remain tight in a bud was more painful than the risk it took to blossom.",
+      "author": "Anaïs Nin"
+    },
+    "births": [
+      {
+        "name": "Joseph Conrad",
+        "description": "A Polish-British novelist regarded as one of the greatest writers in English literature. His works often explore themes of human nature and moral conflict.",
+        "year": "1857"
+      },
+      {
+        "name": "Ozzy Osbourne",
+        "description": "An English singer, songwriter, and television personality who rose to prominence as the lead vocalist of the heavy metal band Black Sabbath.",
+        "year": "1948"
+      },
+      {
+        "name": "Julianne Moore",
+        "description": "An acclaimed American actress known for her versatile performances in independent and blockbuster films, earning multiple awards.",
+        "year": "1960"
+      }
+    ],
+    "events": [
+      {
+        "title": "Illinois Becomes a U.S. State",
+        "description": "Illinois was admitted into the Union as the 21st state of the United States.",
+        "year": "1818"
+      },
+      {
+        "title": "First Public Display of Neon Lighting",
+        "description": "French physicist Georges Claude publicly demonstrated modern neon lighting for the first time at the Paris Motor Show.",
+        "year": "1910"
+      },
+      {
+        "title": "First Human Heart Transplant",
+        "description": "Dr. Christiaan Barnard performed the first human heart transplant on Louis Washkansky at Groote Schuur Hospital in Cape Town, South Africa.",
+        "year": "1967"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is International Day of Persons with Disabilities",
+      "teaser": "This United Nations-sanctioned day promotes the rights and well-being of persons with disabilities in all spheres of society and development."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Francisco Xavier",
+        "type": "Sacerdote, Missionário",
+        "description": "Cofundador da Companhia de Jesus (Jesuítas) e um missionário incansável, espalhou o Cristianismo por toda a Ásia, particularmente na Índia, Japão e no Arquipélago Malaio. Morreu em 1552, ao largo da costa da China."
+      },
+      {
+        "name": "Profeta Sofonias",
+        "type": "Profeta do Antigo Testamento",
+        "description": "Um profeta do Antigo Testamento que viveu durante o reinado de Josias, foi contemporâneo do Profeta Jeremias."
+      },
+      {
+        "name": "Venerável Savva de Zvenigorod",
+        "type": "Monge, Discípulo",
+        "description": "Discípulo de São Sérgio de Radonezh, era conhecido pelo seu amor à solidão e sabedoria espiritual. Fundou o Mosteiro da Dormição na Colina de Storozhev."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Internacional das Pessoas com Deficiência",
+        "description": "Este dia, sancionado pelas Nações Unidas, promove os direitos e o bem-estar das pessoas com deficiência em todas as esferas da sociedade e do desenvolvimento."
+      },
+      {
+        "name": "Dia de Fazer um Presente",
+        "description": "Este dia incentiva as pessoas a criar presentes feitos à mão, enfatizando o toque pessoal e a consideração de dar algo feito com amor."
+      },
+      {
+        "name": "Dia Nacional da Caçarola de Feijão Verde",
+        "description": "Esta celebração culinária festeja a clássica comida reconfortante americana, um prato simples, mas delicioso, apreciado por muitos."
+      }
+    ],
+    "historicalQuote": {
+      "text": "O mundo está a deixar uma época e a entrar noutra. Estamos no início de um longo caminho para uma era duradoura e pacífica. A ameaça da força, a desconfiança, a luta psicológica e ideológica devem ser coisas do passado. Assegurei ao Presidente dos Estados Unidos que nunca iniciarei uma guerra quente contra os EUA.",
+      "author": "Mikhail Gorbatchov",
+      "context": "Em 3 de dezembro de 1989, o Secretário-Geral soviético Mikhail Gorbachev, juntamente com o Presidente dos EUA George H. W. Bush, declararam o fim da Guerra Fria na Cimeira de Malta."
+    },
+    "motivationalQuote": {
+      "text": "E chegou o dia em que o risco de permanecer apertado num botão era mais doloroso do que o risco que corria para florescer.",
+      "author": "Anaïs Nin"
+    },
+    "births": [
+      {
+        "name": "Joseph Conrad",
+        "description": "Um romancista polaco-britânico considerado um dos maiores escritores da literatura inglesa. As suas obras frequentemente exploram temas da natureza humana e conflitos morais.",
+        "year": "1857"
+      },
+      {
+        "name": "Ozzy Osbourne",
+        "description": "Um cantor, compositor e personalidade televisiva inglês que ganhou proeminência como vocalista principal da banda de heavy metal Black Sabbath.",
+        "year": "1948"
+      },
+      {
+        "name": "Julianne Moore",
+        "description": "Uma aclamada atriz americana conhecida pelas suas atuações versáteis em filmes independentes e de sucesso, ganhando múltiplos prémios.",
+        "year": "1960"
+      }
+    ],
+    "events": [
+      {
+        "title": "Illinois Torna-se um Estado dos EUA",
+        "description": "Illinois foi admitido na União como o 21.º estado dos Estados Unidos.",
+        "year": "1818"
+      },
+      {
+        "title": "Primeira Exibição Pública de Iluminação de Néon",
+        "description": "O físico francês Georges Claude demonstrou publicamente a iluminação de néon moderna pela primeira vez no Salão Automóvel de Paris.",
+        "year": "1910"
+      },
+      {
+        "title": "Primeiro Transplante de Coração Humano",
+        "description": "O Dr. Christiaan Barnard realizou o primeiro transplante de coração humano em Louis Washkansky no Hospital Groote Schuur, na Cidade do Cabo, África do Sul.",
+        "year": "1967"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Internacional das Pessoas com Deficiência",
+      "teaser": "Este dia, sancionado pelas Nações Unidas, promove os direitos e o bem-estar das pessoas com deficiência em todas as esferas da sociedade e do desenvolvimento."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Francesc Xavier",
+        "type": "Sacerdot, Missioner",
+        "description": "Un cofundador de la Companyia de Jesús (jesuïtes) i un missioner incansable, va estendre el cristianisme per tota Àsia, particularment a l'Índia, el Japó i l'arxipèlag malai. Va morir el 1552 davant la costa de la Xina."
+      },
+      {
+        "name": "Profeta Sofonies",
+        "type": "Profeta de l'Antic Testament",
+        "description": "Un profeta de l'Antic Testament que va viure durant el regnat de Josies, va ser contemporani del profeta Jeremies."
+      },
+      {
+        "name": "Venerable Savva de Zvenigorod",
+        "type": "Monjo, Deixeble",
+        "description": "Deixeble de Sant Sergi de Ràdonej, era conegut pel seu amor per la solitud i la seva saviesa espiritual. Va fundar el Monestir de la Dormició al turó de Storozhev."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Internacional de les Persones amb Discapacitat",
+        "description": "Aquest dia, sancionat per les Nacions Unides, promou els drets i el benestar de les persones amb discapacitat en tots els àmbits de la societat i el desenvolupament."
+      },
+      {
+        "name": "Dia de la Creació de Regals Fets a Mà",
+        "description": "Aquest dia anima la gent a crear regals fets a mà, posant èmfasi en el toc personal i la consideració de donar alguna cosa elaborada amb amor."
+      },
+      {
+        "name": "Dia Nacional de la Cassola de Mongetes Verdes",
+        "description": "Aquesta observança culinària celebra el clàssic menjar reconfortant americà, un plat senzill però deliciós gaudit per molts."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El món està deixant una època i entrant en una altra. Estem al començament d'un llarg camí cap a una era pacífica i duradora. L'amenaça de la força, la desconfiança, la lluita psicològica i ideològica haurien de ser coses del passat. Vaig assegurar al president dels Estats Units que mai no començaria una guerra calenta contra els EUA.",
+      "author": "Mikhaïl Gorbatxov",
+      "context": "El 3 de desembre de 1989, el Secretari General soviètic Mikhaïl Gorbatxov, juntament amb el president dels EUA George H. W. Bush, van declarar la fi de la Guerra Freda a la Cimera de Malta."
+    },
+    "motivationalQuote": {
+      "text": "I va arribar el dia en què el risc de romandre tancat en un capoll va ser més dolorós que el risc que va suposar florir.",
+      "author": "Anaïs Nin"
+    },
+    "births": [
+      {
+        "name": "Joseph Conrad",
+        "description": "Un novel·lista polonès-britànic considerat un dels grans escriptors de la literatura anglesa. Les seves obres sovint exploren temes de la naturalesa humana i el conflicte moral.",
+        "year": "1857"
+      },
+      {
+        "name": "Ozzy Osbourne",
+        "description": "Un cantant, compositor i personalitat televisiva anglès que va assolir la fama com a vocalista principal de la banda de heavy metal Black Sabbath.",
+        "year": "1948"
+      },
+      {
+        "name": "Julianne Moore",
+        "description": "Una aclamada actriu americana coneguda per les seves versàtils actuacions en pel·lícules independents i de gran èxit, guanyant múltiples premis.",
+        "year": "1960"
+      }
+    ],
+    "events": [
+      {
+        "title": "Illinois es converteix en un estat dels EUA",
+        "description": "Illinois va ser admès a la Unió com el 21è estat dels Estats Units.",
+        "year": "1818"
+      },
+      {
+        "title": "Primera Exhibició Pública d'Il·luminació de Neó",
+        "description": "El físic francès Georges Claude va demostrar públicament per primera vegada la il·luminació moderna de neó al Saló de l'Automòbil de París.",
+        "year": "1910"
+      },
+      {
+        "title": "Primer Trasplantament de Cor Humà",
+        "description": "El Dr. Christiaan Barnard va realitzar el primer trasplantament de cor humà a Louis Washkansky a l'Hospital Groote Schuur a Ciutat del Cap, Sud-àfrica.",
+        "year": "1967"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Internacional de les Persones amb Discapacitat",
+      "teaser": "Aquest dia, sancionat per les Nacions Unides, promou els drets i el benestar de les persones amb discapacitat en tots els àmbits de la societat i el desenvolupament."
+    }
+  }
+}
