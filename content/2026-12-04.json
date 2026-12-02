@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-04",
+  "es": {
+    "saints": [
+      {
+        "name": "San Juan Damasceno",
+        "type": "Sacerdote y Doctor de la Iglesia",
+        "description": "Brillante teólogo, himnógrafo y defensor de la veneración de las imágenes sagradas frente a la iconoclasia, conmemorado el 4 de diciembre."
+      },
+      {
+        "name": "Santa Bárbara",
+        "type": "Virgen y Mártir",
+        "description": "Mártir protocristiana muy venerada como uno de los catorce santos auxiliadores y patrona tradicional de los armeros, mineros y artilleros."
+      },
+      {
+        "name": "Beato Adolfo Kolping",
+        "type": "Sacerdote",
+        "description": "Sacerdote católico alemán conocido por fundar la Obra Kolping para apoyar y elevar a los jóvenes trabajadores y aprendices durante la Revolución Industrial."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Nacional de la Galleta",
+        "description": "Una popular festividad gastronómica celebrada anualmente el 4 de diciembre para disfrutar y compartir varios tipos de galletas caseras y de pastelería."
+      },
+      {
+        "name": "Día del Minero",
+        "description": "Celebración especializada que rinde homenaje al arduo trabajo, valor y contribuciones históricas de los mineros, que a menudo coincide con la festividad de Santa Bárbara."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El arte no es un espejo para reflejar la realidad, sino un martillo con el que darle forma.",
+      "author": "Vasili Kandinski",
+      "context": "Vasili Kandinski, uno de los pioneros del arte abstracto, nació el 4 de diciembre de 1866 y transformó fundamentalmente la forma en que la humanidad percibe la expresión visual."
+    },
+    "motivationalQuote": {
+      "text": "Constantemente nos enfrentamos a grandes oportunidades brillantemente disfrazadas de problemas insolubles.",
+      "author": "Lee Iacocca"
+    },
+    "births": [
+      {
+        "name": "Vasili Kandinski",
+        "description": "Pintor y teórico del arte de origen ruso que desempeñó un papel central en el desarrollo del arte abstracto moderno.",
+        "year": "1866"
+      },
+      {
+        "name": "Jay-Z",
+        "description": "Icónico rapero, productor discográfico y empresario estadounidense, ampliamente reconocido como uno de los artistas de hip-hop más influyentes de todos los tiempos.",
+        "year": "1969"
+      },
+      {
+        "name": "Jeff Bridges",
+        "description": "Aclamado actor estadounidense conocido por sus memorables papeles cinematográficos, entre ellos 'The Big Lebowski' y 'Crazy Heart'.",
+        "year": "1949"
+      }
+    ],
+    "events": [
+      {
+        "title": "Hito de la Expedición Antártica del Año Geofísico Internacional",
+        "description": "Las expediciones y los acuerdos de cooperación científica durante las históricas sesiones de planificación invernal hicieron avanzar la comprensión global de la geografía y el clima antárticos.",
+        "year": "1957"
+      },
+      {
+        "title": "Lanzamiento del transbordador espacial Endeavour (STS-88)",
+        "description": "El Endeavour despegó con éxito en una misión crucial para dar inicio al ensamblaje de la Estación Espacial Internacional en órbita.",
+        "year": "1998"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Nacional de la Galleta",
+      "teaser": "Una popular festividad gastronómica celebrada anualmente el 4 de diciembre para disfrutar y compartir varios tipos de galletas caseras y de pastelería."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. John Damascene",
+        "type": "Priest and Doctor of the Church",
+        "description": "A brilliant theologian, hymnographer, and defender of the veneration of sacred images against iconoclasm, commemorated on December 4."
+      },
+      {
+        "name": "St. Barbara",
+        "type": "Virgin and Martyr",
+        "description": "An early Christian martyr revered widely as one of the Fourteen Holy Helpers and the traditional patron saint of armorers, miners, and artillerymen."
+      },
+      {
+        "name": "Blessed Adolph Kolping",
+        "type": "Priest",
+        "description": "A German Catholic priest known for founding the Kolping Society to support and uplift young workers and apprentices during the Industrial Revolution."
+      }
+    ],
+    "observances": [
+      {
+        "name": "National Cookie Day",
+        "description": "A popular food holiday celebrated annually on December 4 to enjoy and share various types of homemade and baker's cookies."
+      },
+      {
+        "name": "Miner's Day",
+        "description": "A specialized observance honoring the hard work, courage, and historical contributions of miners, often coinciding with the Feast of Saint Barbara."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Art is not a mirror held up to reality, but a hammer with which to shape it.",
+      "author": "Wassily Kandinsky",
+      "context": "Wassily Kandinsky, one of the pioneers of abstract art, was born on December 4, 1866, and fundamentally transformed how humanity perceives visual expression."
+    },
+    "motivationalQuote": {
+      "text": "We are continually faced with great opportunities brilliantly disguised as insoluble problems.",
+      "author": "Lee Iacocca"
+    },
+    "births": [
+      {
+        "name": "Wassily Kandinsky",
+        "description": "Russian-born painter and art theorist who played a central role in the development of modern abstract art.",
+        "year": "1866"
+      },
+      {
+        "name": "Jay-Z",
+        "description": "Iconic American rapper, record producer, and entrepreneur widely recognized as one of the most influential hip-hop artists of all time.",
+        "year": "1969"
+      },
+      {
+        "name": "Jeff Bridges",
+        "description": "Acclaimed American actor known for his memorable film roles, including 'The Big Lebowski' and 'Crazy Heart'.",
+        "year": "1949"
+      }
+    ],
+    "events": [
+      {
+        "title": "International Geophysical Year Antarctic Expedition Milestone",
+        "description": "Expeditions and scientific cooperation agreements during historic winter planning sessions advanced global understanding of Antarctic geography and climate.",
+        "year": "1957"
+      },
+      {
+        "title": "Launch of Space Shuttle Endeavour (STS-88)",
+        "description": "Endeavour successfully lifted off on a crucial mission to kickstart the assembly of the International Space Station in orbit.",
+        "year": "1998"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is National Cookie Day",
+      "teaser": "A popular food holiday celebrated annually on December 4 to enjoy and share various types of homemade and baker's cookies."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São João Damasceno",
+        "type": "Sacerdote e Doutor da Igreja",
+        "description": "Brilhante teólogo, himnógrafo e defensor da veneração das imagens sagradas contra a iconoclastia, comemorado a 4 de dezembro."
+      },
+      {
+        "name": "Santa Bárbara",
+        "type": "Virgem e Mártir",
+        "description": "Mártir do início do cristianismo amplamente venerada como um dos Catorze Santos Auxiliadores e a tradicional padroeira dos armeiros, mineiros e artilheiros."
+      },
+      {
+        "name": "Beato Adolfo Kolping",
+        "type": "Sacerdote",
+        "description": "Sacerdote católico alemão conhecido por fundar a Obra Kolping para apoiar e elevar os jovens trabalhadores e aprendizes durante a Revolução Industrial."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Nacional do Biscoito",
+        "description": "Uma popular festividade gastronómica celebrada anualmente a 4 de dezembro para saborear e partilhar vários tipos de biscoitos caseiros e de pastelaria."
+      },
+      {
+        "name": "Dia do Mineiro",
+        "description": "Uma comemoração especializada que homenageia o trabalho árduo, a coragem e as contribuições históricas dos mineiros, coincidindo frequentemente com a festa de Santa Bárbara."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A arte não é um espelho refletido na realidade, mas um martelo com o qual a moldar.",
+      "author": "Wassily Kandinsky",
+      "context": "Wassily Kandinsky, um dos pioneiros da arte abstrata, nasceu a 4 de dezembro de 1866 e transformou fundamentalmente a forma como a humanidade percebe a expressão visual."
+    },
+    "motivationalQuote": {
+      "text": "Enfrentamos continuamente grandes oportunidades brilhantemente disfarçadas de problemas insolúveis.",
+      "author": "Lee Iacocca"
+    },
+    "births": [
+      {
+        "name": "Wassily Kandinsky",
+        "description": "Pintor e teórico de arte nascido na Rússia que desempenhou um papel central no desenvolvimento da arte abstrata moderna.",
+        "year": "1866"
+      },
+      {
+        "name": "Jay-Z",
+        "description": "Icónico rapper, produtor musical e empresário americano, amplamente reconhecido como um dos artistas de hip-hop mais influentes de todos os tempos.",
+        "year": "1969"
+      },
+      {
+        "name": "Jeff Bridges",
+        "description": "Aclamado ator americano conhecido pelos seus papéis memoráveis no cinema, incluindo 'The Big Lebowski' e 'Crazy Heart'.",
+        "year": "1949"
+      }
+    ],
+    "events": [
+      {
+        "title": "Marco da Expedição Antártica do Ano Geofísico Internacional",
+        "description": "As expedições e os acordos de cooperação científica durante as sessões históricas de planeamento de inverno fizeram avançar a compreensão global da geografia e do clima antárticos.",
+        "year": "1957"
+      },
+      {
+        "title": "Lançamento do vaivém espacial Endeavour (STS-88)",
+        "description": "O Endeavour descolou com sucesso numa missão crucial para dar início à montagem da Estação Espacial Internacional em órbita.",
+        "year": "1998"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Nacional do Biscoito",
+      "teaser": "Uma popular festividade gastronómica celebrada anualmente a 4 de dezembro para saborear e partilhar vários tipos de biscoitos caseiros e de pastelaria."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Joan Damascè",
+        "type": "Precessor i Doctor de l'Església",
+        "description": "Un brillant teòleg, himnògraf i defensor de la veneració de les imatges sagrades contra la iconoclasia, commemorat el 4 de desembre."
+      },
+      {
+        "name": "Santa Bàrbara",
+        "type": "Verge i Màrtir",
+        "description": "Una antiga màrtir cristiana molt venerada com un dels Quatze Sants Auxiliadors i la patrona tradicional dels armers, miners i artillers."
+      },
+      {
+        "name": "Beneït Adolf Kolping",
+        "type": "Precessor",
+        "description": "Un sacerdot catòlic alemany conegut per fundar la Societat Kolping per donar suport i elevar els joves treballadors i aprenents durant la Revolució Industrial."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Nacional de les Galetes",
+        "description": "Una popular festa gastronòmica celebrada anualment el 4 de desembre per gaudir i compartir diversos tipus de galetes casolanes i de pastisseria."
+      },
+      {
+        "name": "Dia del Miner",
+        "description": "Una commemoració especialitzada que honra el treball dur, el valor i les contribucions històriques dels miners, coincidint sovint amb la festa de Santa Bàrbara."
+      }
+    ],
+    "historicalQuote": {
+      "text": "L'art no és un mirall penjat a la realitat, sinó un martell amb el qual donar-li forma.",
+      "author": "Vassili Kandinski",
+      "context": "Vassili Kandinski, un dels pioners de l'art abstracte, va néixer el 4 de desembre de 1866 i va transformar fonamentalment la manera com la humanitat percep l'expressió visual."
+    },
+    "motivationalQuote": {
+      "text": "Se'ns presenten contínuament grans oportunitats brillantment disfressades de problemes insolubles.",
+      "author": "Lee Iacocca"
+    },
+    "births": [
+      {
+        "name": "Vassili Kandinski",
+        "description": "Pintor i teòric de l'art d'origen rus que va jugar un paper central en el desenvolupament de l'art abstracte modern.",
+        "year": "1866"
+      },
+      {
+        "name": "Jay-Z",
+        "description": "Icònic raper, productor discogràfic i empresari estatunidenc, reconegut àmpliament com un dels artistes de hip-hop més influents de tots els temps.",
+        "year": "1969"
+      },
+      {
+        "name": "Jeff Bridges",
+        "description": "Aclamat actor nord-americà conegut pels seus papers memorables al cinema, incloent 'The Big Lebowski' i 'Crazy Heart'.",
+        "year": "1949"
+      }
+    ],
+    "events": [
+      {
+        "title": "Fita de l'Expedició Antàrtica de l'Any Geofísic Internacional",
+        "description": "Les expedicions i els acords de cooperació científica durant les sessions històriques de planificació hivernal van fer avançar la comprensió global de la geografia i el clima antàrtics.",
+        "year": "1957"
+      },
+      {
+        "title": "Llançament del Transbordador Espacial Endeavour (STS-88)",
+        "description": "L'Endeavour va enlairar-se amb èxit en una missió crucial per engegar el muntatge de l'Estació Espacial Internacional en òrbita.",
+        "year": "1998"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Nacional de les Galetes",
+      "teaser": "Una popular festa gastronòmica celebrada anualment el 4 de desembre per gaudir i compartir diversos tipus de galetes casolanes i de pastisseria."
+    }
+  }
+}
