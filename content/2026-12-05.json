@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-05",
+  "es": {
+    "saints": [
+      {
+        "name": "San Sabas el Santificado",
+        "type": "Abad y monje",
+        "description": "Una figura fundamental del monacato cristiano oriental que fundó el famoso monasterio de Mar Sabas en el desierto de Judea."
+      },
+      {
+        "name": "Santa Crispina",
+        "type": "Mártir",
+        "description": "Una noble de Numidia que sufrió el martirio durante la persecución de Diocleciano alrededor del año 304 d. C."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Mundial del Suelo",
+        "description": "Una celebración internacional que se lleva a cabo para centrar la atención en la importancia de un suelo sano y abogar por la gestión sostenible de los recursos del suelo."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Si puedes soñarlo, puedes hacerlo. Recuerda siempre que todo esto comenzó con un sueño y un ratón.",
+      "author": "Walt Disney",
+      "context": "Esta icónica reflexión captura el espíritu visionario de Walt Disney, quien nació el 5 de diciembre de 1901."
+    },
+    "motivationalQuote": {
+      "text": "No podemos desesperar de la humanidad, viendo de lo que es capaz de hacer.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Martin Van Buren",
+        "description": "El octavo presidente de los Estados Unidos y un organizador político clave que ayudó a formar el Partido Demócrata.",
+        "year": "1782"
+      },
+      {
+        "name": "Walt Disney",
+        "description": "Empresario, animador, actor de voz y productor de cine estadounidense que revolucionó las industrias de los parques de atracciones y la animación.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Derogación de la Ley Seca",
+        "description": "Se ratificó la Vigésima Primera Enmienda a la Constitución de los Estados Unidos, poniendo fin oficialmente a la prohibición nacional del alcohol.",
+        "year": "1933"
+      },
+      {
+        "title": "Establecimiento de Phi Beta Kappa",
+        "description": "La primera sociedad de honor académica en los Estados Unidos se organizó en el College of William & Mary en Williamsburg, Virginia.",
+        "year": "1776"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Mundial del Suelo",
+      "teaser": "Una celebración internacional que se lleva a cabo para centrar la atención en la importancia de un suelo sano y abogar por la gestión sostenible de los recursos del suelo."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Sabas the Sanctified",
+        "type": "Abbot and Monk",
+        "description": "A foundational figure of Eastern Christian monasticism who founded the famous Mar Saba monastery in the desert of Judea."
+      },
+      {
+        "name": "St. Crispina",
+        "type": "Martyr",
+        "description": "A noblewoman from Numidia who suffered martyrdom during the persecution of Diocletian around 304 AD."
+      }
+    ],
+    "observances": [
+      {
+        "name": "World Soil Day",
+        "description": "An international observance held to focus attention on the importance of healthy soil and advocate for the sustainable management of soil resources."
+      }
+    ],
+    "historicalQuote": {
+      "text": "If you can dream it, you can do it. Always remember that this whole thing was started with a dream and a mouse.",
+      "author": "Walt Disney",
+      "context": "This iconic reflection captures the visionary spirit of Walt Disney, who was born on December 5, 1901."
+    },
+    "motivationalQuote": {
+      "text": "We cannot despair of humanity, seeing what is capable of doing.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Martin Van Buren",
+        "description": "The 8th President of the United States and a key political organizer who helped form the Democratic Party.",
+        "year": "1782"
+      },
+      {
+        "name": "Walt Disney",
+        "description": "An American entrepreneur, animator, voice actor, and film producer who revolutionized the amusement park and animation industries.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Repeal of Prohibition",
+        "description": "The Twenty-first Amendment to the United States Constitution was ratified, officially bringing an end to the nationwide prohibition of alcohol.",
+        "year": "1933"
+      },
+      {
+        "title": "Establishment of Phi Beta Kappa",
+        "description": "The first academic honor society in the United States was organized at the College of William & Mary in Williamsburg, Virginia.",
+        "year": "1776"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is World Soil Day",
+      "teaser": "An international observance held to focus attention on the importance of healthy soil and advocate for the sustainable management of soil resources."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Sabas o Santificado",
+        "type": "Abade e monge",
+        "description": "Uma figura fundamental do monasticismo cristão oriental que fundou o famoso mosteiro de Mar Saba, no deserto da Judeia."
+      },
+      {
+        "name": "Santa Crispina",
+        "type": "Mártir",
+        "description": "Uma nobre da Numídia que sofreu o martírio durante a perseguição de Diocleciano por volta de 304 d.C."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Mundial do Solo",
+        "description": "Uma comemoração internacional realizada para chamar a atenção para a importância de um solo saudável e defender a gestão sustentável dos recursos do solo."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Se você pode sonhar, você pode fazer. Lembre-se sempre de que tudo isso começou com um sonho e um camundongo.",
+      "author": "Walt Disney",
+      "context": "Esta reflexão icônica captura o espírito visionário de Walt Disney, que nasceu em 5 de dezembro de 1901."
+    },
+    "motivationalQuote": {
+      "text": "Não podemos nos desespere da humanidade, vendo do que ela é capaz de fazer.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Martin Van Buren",
+        "description": "O 8º Presidente dos Estados Unidos e um organizador político fundamental que ajudou a formar o Partido Democrata.",
+        "year": "1782"
+      },
+      {
+        "name": "Walt Disney",
+        "description": "Um empreendedor, animador, dublador e produtor de cinema americano que revolucionou as indústrias de parques de diversões e animação.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Revogação da Lei Seca",
+        "description": "A Vigésima Primeira Emenda à Constituição dos Estados Unidos foi ratificada, pondo fim oficialmente à proibição nacional do álcool.",
+        "year": "1933"
+      },
+      {
+        "title": "Criação da Phi Beta Kappa",
+        "description": "A primeira sociedade de honra acadêmica nos Estados Unidos foi organizada no College of William & Mary em Williamsburg, Virgínia.",
+        "year": "1776"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Mundial do Solo",
+      "teaser": "Uma comemoração internacional realizada para chamar a atenção para a importância de um solo saudável e defender a gestão sustentável dos recursos do solo."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Saba el Santificat",
+        "type": "Abat i Monjo",
+        "description": "Una figura fonamental del monaquisme cristià oriental que va fundar el famós monestir de Mar Saba al desert de Judea."
+      },
+      {
+        "name": "Santa Crispina",
+        "type": "Màrtir",
+        "description": "Una noble de Numídia que va patir el martiri durant la persecució de Dioclecià cap a l'any 304 dC."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Mundial del Sòl",
+        "description": "Una jornada internacional celebrada per centrar l'atenció en la importància d'un sòl sa i advocar per la gestió sostenible dels recursos del sòl."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Si pots somiar-ho, pots fer-ho. Recorda sempre que tot això va començar amb un somni i un ratolí.",
+      "author": "Walt Disney",
+      "context": "Aquesta reflexió icònica captura l'esperit visionari de Walt Disney, que va néixer el 5 de desembre de 1901."
+    },
+    "motivationalQuote": {
+      "text": "No podem deseperar de la humanitat, veient el que és capaç de fer.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Martin Van Buren",
+        "description": "El 8è president dels Estats Units i un organitzador polític clau que va ajudar a formar el Partit Demòcrata.",
+        "year": "1782"
+      },
+      {
+        "name": "Walt Disney",
+        "description": "Un empresari, animador, actor de veu i productor de cinema nord-americà que va revolucionar les indústries dels parcs d'atraccions i de l'animació.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Derogació de la Llei Seca",
+        "description": "Es va ratificar la vint-i-unena esmena de la Constitució dels Estats Units, posant fi oficialment a la prohibició de l'alcohol a nivell nacional.",
+        "year": "1933"
+      },
+      {
+        "title": "Fundació de Phi Beta Kappa",
+        "description": "La primera societat d'honor acadèmica dels Estats Units es va organitzar al College of William & Mary a Williamsburg, Virgínia.",
+        "year": "1776"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Mundial del Sòl",
+      "teaser": "Una jornada internacional celebrada per centrar l'atenció en la importància d'un sòl sa i advocar per la gestió sostenible dels recursos del sòl."
+    }
+  }
+}
