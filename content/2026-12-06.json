@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-06",
+  "es": {
+    "saints": [
+      {
+        "name": "San Nicolás de Myra",
+        "type": "Obispo y Confesores",
+        "description": "Obispo del siglo IV famoso por su extraordinaria generosidad hacia los pobres y por dar regalos en secreto, quien sirve como la base histórica de Papá Noel."
+      },
+      {
+        "name": "San Abrahán de Kratia",
+        "type": "Abad",
+        "description": "Devoto monje y superior de un monasterio en Bitinia, célebre por su profunda humildad, vida de oración y cuidado pastoral."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de San Nicolás",
+        "description": "Tradicional festival cristiano celebrado en muchos países occidentales con entrega de regalos, niños que dejan sus zapatos para recibir golosinas y el recuerdo de actos de caridad."
+      },
+      {
+        "name": "Día de la Independencia (Finlandia)",
+        "description": "Día festivo nacional que conmemora la declaración de independencia de Finlandia respecto a Rusia en 1917."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ni en los Estados Unidos ni en ningún lugar sujeto a su jurisdicción habrá esclavitud ni servidumbre involuntaria, excepto como castigo de un delito del cual el responsable haya sido debidamente condenado.",
+      "author": "Abraham Lincoln",
+      "context": "Aunque la aprobación formal en el Congreso y el proceso de firma difirieron, el 6 de diciembre marca la fecha oficial de ratificación en 1865 de la 13.ª Enmienda, asegurando la abolición de la esclavitud en todo el país."
+    },
+    "motivationalQuote": {
+      "text": "Cae siete veces, levántate ocho.",
+      "author": "Proverbio japonés"
+    },
+    "births": [
+      {
+        "name": "Dave Brubeck",
+        "description": "Innovador pianista y compositor de jazz estadounidense, famoso por sus compases sofisticados y estándares atemporales como 'Take Five'.",
+        "year": "1920"
+      },
+      {
+        "name": "Ève Curie",
+        "description": "Célebre escritora, periodista y pianista franco-estadounidense que escribió una reconocida biografía de su madre, Marie Curie.",
+        "year": "1904"
+      },
+      {
+        "name": "Nick Park",
+        "description": "Aclamado animador y director inglés, famoso por crear entrañables personajes de animación en volumen como Wallace y Gromit.",
+        "year": "1958"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratificación de la 13.ª Enmienda",
+        "description": "Se ratificó oficialmente la Decimotercera Enmienda a la Constitución de los Estados Unidos, aboliendo legalmente la esclavitud en toda la nación.",
+        "year": "1865"
+      },
+      {
+        "title": "Declaración de la Independencia de Finlandia",
+        "description": "El Parlamento de Finlandia aprobó formalmente la Declaración de Independencia, estableciendo a la nación como una república soberana.",
+        "year": "1917"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de San Nicolás",
+      "teaser": "Tradicional festival cristiano celebrado en muchos países occidentales con entrega de regalos, niños que dejan sus zapatos para recibir golosinas y el recuerdo de actos de caridad."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Nicholas of Myra",
+        "type": "Bishop and Confessor",
+        "description": "A 4th-century bishop renowned for his extraordinary generosity to the poor and secret gift-giving, who serves as the historical basis for Santa Claus."
+      },
+      {
+        "name": "St. Abraham of Kratia",
+        "type": "Abbot",
+        "description": "A devout monk and monastery superior in Bithynia who was celebrated for his deep humility, prayerfulness, and pastoral care."
+      }
+    ],
+    "observances": [
+      {
+        "name": "St. Nicholas Day",
+        "description": "A traditional Christian festival celebrated in many Western countries with gift-giving, children leaving shoes out for treats, and remembering acts of charity."
+      },
+      {
+        "name": "Independence Day (Finland)",
+        "description": "A national holiday commemorating Finland's declaration of independence from Russia in 1917."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.",
+      "author": "Abraham Lincoln",
+      "context": "Though the formal congressional passage and signature process differed, December 6 marks the official 1865 ratification date of the 13th Amendment, securing the abolition of slavery nationwide."
+    },
+    "motivationalQuote": {
+      "text": "Fall seven times, stand up eight.",
+      "author": "Japanese Proverb"
+    },
+    "births": [
+      {
+        "name": "Dave Brubeck",
+        "description": "An innovative American jazz pianist and composer famous for sophisticated time signatures and timeless standards like 'Take Five'.",
+        "year": "1920"
+      },
+      {
+        "name": "Ève Curie",
+        "description": "A celebrated French-American writer, journalist, and pianist who wrote a renowned biography of her mother, Marie Curie.",
+        "year": "1904"
+      },
+      {
+        "name": "Nick Park",
+        "description": "An acclaimed English animator and director, famous for creating beloved stop-motion characters like Wallace and Gromit.",
+        "year": "1958"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratification of the 13th Amendment",
+        "description": "The Thirteenth Amendment to the United States Constitution was officially ratified, legally abolishing slavery throughout the nation.",
+        "year": "1865"
+      },
+      {
+        "title": "Finnish Independence Declared",
+        "description": "The Parliament of Finland formally approved the Declaration of Independence, establishing the nation as a sovereign republic.",
+        "year": "1917"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is St. Nicholas Day",
+      "teaser": "A traditional Christian festival celebrated in many Western countries with gift-giving, children leaving shoes out for treats, and remembering acts of charity."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Nicolau de Mira",
+        "type": "Bispo e Confessor",
+        "description": "Um bispo do século IV conhecido pela sua extraordinária generosidade para com os pobres e pela oferta secreta de presentes, que serve de base histórica para o Pai Natal."
+      },
+      {
+        "name": "São Abraão de Kratia",
+        "type": "Abade",
+        "description": "Um monge devoto e superior de um mosteiro na Bitínia que era celebrado pela sua profunda humildade, espírito de oração e cuidado pastoral."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de São Nicolau",
+        "description": "Uma festa cristã tradicional celebrada em muitos países ocidentais com a troca de presentes, crianças a deixarem os sapatos à porta para receber guloseimas e a lembrança de atos de caridade."
+      },
+      {
+        "name": "Dia da Independência (Finlândia)",
+        "description": "Feriado nacional que comemora a declaração de independência da Finlândia em relação à Rússia em 1917."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Não haverá nos Estados Unidos, nem em qualquer lugar sujeito à sua jurisdição, escravidão nem servidão involuntária, a não ser como punição de um crime pelo qual a parte tenha sido devidamente condenada.",
+      "author": "Abraham Lincoln",
+      "context": "Embora a aprovação formal no Congresso e o processo de assinatura tenham diferido, o dia 6 de dezembro marca a data oficial de ratificação em 1865 da 13ª Emenda, garantindo a abolição da escravatura em todo o país."
+    },
+    "motivationalQuote": {
+      "text": "Cai sete vezes, levanta-te oito.",
+      "author": "Provérbio Japonês"
+    },
+    "births": [
+      {
+        "name": "Dave Brubeck",
+        "description": "Um pianista e compositor de jazz americano inovador, famoso pelas suas fórmulas decompasso sofisticadas e standards intemporais como 'Take Five'.",
+        "year": "1920"
+      },
+      {
+        "name": "Ève Curie",
+        "description": "Uma célebre escritora, jornalista e pianista franco-americana que escreveu uma biografia de renome sobre a sua mãe, Marie Curie.",
+        "year": "1904"
+      },
+      {
+        "name": "Nick Park",
+        "description": "Um aclamado animador e realizador inglês, famoso por criar adoradas personagens de stop-motion como Wallace e Gromit.",
+        "year": "1958"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratificação da 13ª Emenda",
+        "description": "A Décima Terceira Emenda à Constituição dos Estados Unidos foi oficialmente ratificada, abolindo legalmente a escravatura em toda a nação.",
+        "year": "1865"
+      },
+      {
+        "title": "Declaração da Independência da Finlândia",
+        "description": "O Parlamento da Finlândia aprovou formalmente a Declaração de Independência, estabelecendo a nação como uma república soberana.",
+        "year": "1917"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia de São Nicolau",
+      "teaser": "Uma festa cristã tradicional celebrada em muitos países ocidentais com a troca de presentes, crianças a deixarem os sapatos à porta para receber guloseimas e a lembrança de atos de caridade."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Nicolau de Mira",
+        "type": "Bisbe i Confessor",
+        "description": "Un bisbe del segle IV reconegut per la seva extraordinària generositat envers els pobres i el costum de fer regals d'amagat, el qual serveix de base història per al Pare Noel."
+      },
+      {
+        "name": "Sant Abraham de Kratia",
+        "type": "Abat",
+        "description": "Un devot monjo i superior de monestir a Bitínia que va ser celebrat per la seva profunda humilitat, vida de pregària i cura pastoral."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de Sant Nicolau",
+        "description": "Una festivitat cristiana tradicional celebrada a molts països occidentals amb intercanvi de regals, infants que deixen les sabates fora per rebre llaminadures i el record d'actes de caritat."
+      },
+      {
+        "name": "Dia de la Independència (Finlàndia)",
+        "description": "Una festa nacional que commemora la declaració d'independència de Finlàndia respecte a Rússia el 1917."
+      }
+    ],
+    "historicalQuote": {
+      "text": "No existirà als Estats Units, ni en cap lloc subjecte a la seva jurisdicció, l'esclavitud ni la servitud involuntaria, llevat que sigui com a càstig per un delicte del qual la part hagi estat degudament condemnada.",
+      "author": "Abraham Lincoln",
+      "context": "Tot i que el procés formal de tramitació i signatura al Congrés va diferir, el 6 de desembre marca la data oficial de ratificació el 1865 de la 13a Esmena, garantint l'abolició de l'esclavitud a tot el país."
+    },
+    "motivationalQuote": {
+      "text": "Cau set vegades, aixeca't vuit.",
+      "author": "Proverbi japonès"
+    },
+    "births": [
+      {
+        "name": "Dave Brubeck",
+        "description": "Un innovador pianista i compositor de jazz estatunidenc, famós pels seus compassos sofisticats i estàndards intemporals com 'Take Five'.",
+        "year": "1920"
+      },
+      {
+        "name": "Ève Curie",
+        "description": "Una cèlebre escriptora, periodista i pianista francoestatunidenca que va escriure una biografia reconeguda de la seva mare, Marie Curie.",
+        "year": "1904"
+      },
+      {
+        "name": "Nick Park",
+        "description": "Un aclamat animador i director anglès, famós per crear personatges estimats d'animació en volum com Wallace i Gromit.",
+        "year": "1958"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratificació de la 13a Esmena",
+        "description": "Es va ratificar oficialment la Tretzena Esmena a la Constitució dels Estats Units, abolint legalment l'esclavitud a tot el país.",
+        "year": "1865"
+      },
+      {
+        "title": "Declaració de la Independència de Finlàndia",
+        "description": "El Parlament de Finlàndia va aprovar formalment la Declaració d'Independència, establint la nació com a república sobirana.",
+        "year": "1917"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia de Sant Nicolau",
+      "teaser": "Una festivitat cristiana tradicional celebrada a molts països occidentals amb intercanvi de regals, infants que deixen les sabates fora per rebre llaminadures i el record d'actes de caritat."
+    }
+  }
+}
