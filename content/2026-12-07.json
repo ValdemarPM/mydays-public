@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-07",
+  "es": {
+    "saints": [
+      {
+        "name": "San Ambrosio",
+        "type": "Obispo y Doctor de la Iglesia",
+        "description": "Uno de los cuatro Doctores originales de la Iglesia, sirvió como el influyente obispo de Milán y desempeñó un papel monumental en la configuración de la teología y la liturgia cristianas."
+      },
+      {
+        "name": "Santa María Josefa Rosello",
+        "type": "Virgen y Fundadora",
+        "description": "Una monja italiana que fundó las Hijas de Nuestra Señora de la Misericordia, dedicando su vida a la educación de la juventud y al cuidado de los enfermos y los pobres."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de la Aviación Civil Internacional",
+        "description": "Una conmemoración establecida por las Naciones Unidas para reconocer la importancia de la aviación civil internacional en el desarrollo social y económico."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ayer, 7 de diciembre de 1941 —una fecha que vivirá en la infamia—, los Estados Unidos de América fueron atacados repentina y deliberadamente por las fuerzas navales y aéreas del Imperio del Japón.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Pronunciado en un discurso ante el Congreso por el presidente de los Estados Unidos Franklin D. Roosevelt tras el ataque sorpresa a Pearl Harbor, alterando permanentemente el curso de la historia mundial el 7 de diciembre de 1941."
+    },
+    "motivationalQuote": {
+      "text": "En lo más profundo del invierno, finalmente aprendí que en mi interior habitaba un verano invencible.",
+      "author": "Albert Camus"
+    },
+    "births": [
+      {
+        "name": "Willa Cather",
+        "description": "Renombrada escritora estadounidense célebre por sus aclamadas novelas que retratan la vida fronteriza en las Grandes Llanuras, incluyendo 'O Pioneers!' y 'My Ántonia'.",
+        "year": "1873"
+      },
+      {
+        "name": "Gian Lorenzo Bernini",
+        "description": "Un preeminente escultor y arquitecto italiano que fue una figura líder en la evolución del arte y la arquitectura barrocos.",
+        "year": "1598"
+      },
+      {
+        "name": "Noam Chomsky",
+        "description": "Distinguido lingüista, filósofo y científico cognitivo estadounidense ampliamente reconocido como el padre de la lingüística moderna.",
+        "year": "1928"
+      }
+    ],
+    "events": [
+      {
+        "title": "Delaware ratifica la Constitución de los EE. UU.",
+        "description": "Delaware se convirtió oficialmente en el primer estado en ratificar la Constitución de los Estados Unidos, ganándose su orgulloso apodo de 'El Primer Estado'.",
+        "year": "1787"
+      },
+      {
+        "title": "Lanzamiento del Apolo 17",
+        "description": "La NASA lanzó con éxito el Apolo 17, la última misión tripulada del programa de exploración lunar Apolo, que capturó la icónica imagen de la Tierra 'Canica Azul'.",
+        "year": "1972"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de la Aviación Civil Internacional",
+      "teaser": "Una conmemoración establecida por las Naciones Unidas para reconocer la importancia de la aviación civil internacional en el desarrollo social y económico."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Ambrose",
+        "type": "Bishop and Doctor of the Church",
+        "description": "One of the four original Doctors of the Church, he served as the influential Bishop of Milan and played a monumental role in shaping Christian theology and liturgy."
+      },
+      {
+        "name": "St. Mary Joseph Rosello",
+        "type": "Virgin and Foundress",
+        "description": "An Italian nun who founded the Daughters of Our Lady of Mercy, dedicating her life to educating youth and caring for the sick and poor."
+      }
+    ],
+    "observances": [
+      {
+        "name": "International Civil Aviation Day",
+        "description": "An observance established by the United Nations to recognize the importance of international civil aviation in social and economic development."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Yesterday, December 7, 1941 — a date which will live in infamy — the United States of America was suddenly and deliberately attacked by naval and air forces of the Empire of Japan.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Delivered in an address to Congress by U.S. President Franklin D. Roosevelt following the surprise attack on Pearl Harbor, permanently altering the course of world history on December 7, 1941."
+    },
+    "motivationalQuote": {
+      "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+      "author": "Albert Camus"
+    },
+    "births": [
+      {
+        "name": "Willa Cather",
+        "description": "Renowned American writer celebrated for her acclaimed novels depicting frontier life on the Great Plains, including 'O Pioneers!' and 'My Ántonia'.",
+        "year": "1873"
+      },
+      {
+        "name": "Gian Lorenzo Bernini",
+        "description": "A preeminent Italian sculptor and architect who was a leading figure in the evolution of Baroque art and architecture.",
+        "year": "1598"
+      },
+      {
+        "name": "Noam Chomsky",
+        "description": "Distinguished American linguist, philosopher, and cognitive scientist widely recognized as the father of modern linguistics.",
+        "year": "1928"
+      }
+    ],
+    "events": [
+      {
+        "title": "Delaware Ratifies the U.S. Constitution",
+        "description": "Delaware officially became the very first state to ratify the United States Constitution, earning its proud nickname 'The First State'.",
+        "year": "1787"
+      },
+      {
+        "title": "Launch of Apollo 17",
+        "description": "NASA successfully launched Apollo 17, the final crewed mission of the Apollo lunar exploration program, which captured the iconic 'Blue Marble' image of Earth.",
+        "year": "1972"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is International Civil Aviation Day",
+      "teaser": "An observance established by the United Nations to recognize the importance of international civil aviation in social and economic development."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santo Ambrósio",
+        "type": "Bispo e Doutor da Igreja",
+        "description": "Um dos quatro Doutores originais da Igreja, serviu como o influente Bispo de Milão e desempenhou um papel monumental na formação da teologia e da liturgia cristãs."
+      },
+      {
+        "name": "Santa Maria Josefa Rosello",
+        "type": "Virgem e Fundadora",
+        "description": "Uma freira italiana que fundou as Filhas de Nossa Senhora da Misericórdia, dedicando a sua vida a educar a juventude e a cuidar dos doentes e dos pobres."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia da Aviação Civil Internacional",
+        "description": "Uma comemoração estabelecida pelas Nações Unidas para reconhecer a importância da aviação civil internacional no desenvolvimento social e económico."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ontem, 7 de dezembro de 1941 — uma data que viverá na infâmia —, os Estados Unidos da América foram súbita e deliberadamente atacados pelas forças navais e aéreas do Império do Japão.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Proferido num discurso ao Congresso pelo presidente dos EUA Franklin D. Roosevelt após o ataque surpresa a Pearl Harbor, alterando permanentemente o curso da história mundial a 7 de dezembro de 1941."
+    },
+    "motivationalQuote": {
+      "text": "No abismo do inverno, aprendi finalmente que dentro de mim residia um verão invencível.",
+      "author": "Albert Camus"
+    },
+    "births": [
+      {
+        "name": "Willa Cather",
+        "description": "Renomada escritora americana celebrada pelos seus aclamados romances que retratam a vida na fronteira das Grandes Planícies, incluindo 'O Pioneers!' e 'My Ántonia'.",
+        "year": "1873"
+      },
+      {
+        "name": "Gian Lorenzo Bernini",
+        "description": "Um preeminente escultor e arquiteto italiano que foi uma figura líder na evolução da arte e da arquitetura barrocas.",
+        "year": "1598"
+      },
+      {
+        "name": "Noam Chomsky",
+        "description": "Distinto linguista, filósofo e cientista cognitivo americano amplamente reconhecido como o pai da linguística moderna.",
+        "year": "1928"
+      }
+    ],
+    "events": [
+      {
+        "title": "Delaware ratifica a Constituição dos EUA",
+        "description": "Delaware tornou-se oficialmente no próprio primeiro estado a ratificar a Constituição dos Estados Unidos, ganhando o seu orgulhoso apelido 'O Primeiro Estado'.",
+        "year": "1787"
+      },
+      {
+        "title": "Lançamento da Apollo 17",
+        "description": "A NASA lançou com sucesso a Apollo 17, a última missão tripulada do programa de exploração lunar Apollo, que capturou a icónica imagem da Terra 'Bola de Gude Azul'.",
+        "year": "1972"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia da Aviação Civil Internacional",
+      "teaser": "Uma comemoração estabelecida pelas Nações Unidas para reconhecer a importância da aviação civil internacional no desenvolvimento social e económico."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Ambròs",
+        "type": "Bisbe i Doctor de l'Església",
+        "description": "Un dels quatre Doctors originals de l'Església, va exercir com a influent bisbe de Milà i va jugar un paper monumental en la conformació de la teologia i la litúrgia cristianes."
+      },
+      {
+        "name": "Santa Maria Josepa Rosello",
+        "type": "Verge i Fundadora",
+        "description": "Una monja italiana que va fundar les Filles de la Mare de Déu de la Mercè, dedicant la seva vida a educar els joves i a cuidar els malalts i els pobres."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de la Aviació Civil Internacional",
+        "description": "Una commemoració establerta per les Nacions Unides per reconèixer la importància de l'aviació civil internacional en el desenvolupament social i econòmic."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ahir, 7 de desembre de 1941 —una data queviurà en la infàmia—, els Estats Units d'Amèrica van ser atacats de manera sobtada i deliberada per les forces navals i aèries de l'Imperi del Japó.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Pronunciat en un discurs al Congrés pel president dels EUA Franklin D. Roosevelt arran de l'atac sorpresa a Pearl Harbor, alterant permanentment el curs de la història mundial el 7 de desembre de 1941."
+    },
+    "motivationalQuote": {
+      "text": "En el profund de l'hivern, finalment vaig aprendre que dins meu hi havia un estiu invencible.",
+      "author": "Albert Camus"
+    },
+    "births": [
+      {
+        "name": "Willa Cather",
+        "description": "Escriptora nord-americana de renom, celebrada per les seves aclamades novel·les que descriuen la vida a la frontera de les Grans Planes, incloent 'O Pioneers!' i 'My Ántonia'.",
+        "year": "1873"
+      },
+      {
+        "name": "Gian Lorenzo Bernini",
+        "description": "Un escultor i arquitecte italià preeminent que va ser una figura líder en l'evolució de l'art i l'arquitectura barroques.",
+        "year": "1598"
+      },
+      {
+        "name": "Noam Chomsky",
+        "description": "Distingit lingüista, filòsof i científic cognitiu nord-americà, reconegut àmpliament com el pare de la lingüística moderna.",
+        "year": "1928"
+      }
+    ],
+    "events": [
+      {
+        "title": "Delaware ratifica la Constitució dels EUA",
+        "description": "Delaware es va convertir oficialment en el primer estat a ratificar la Constitució dels Estats Units, guanyant-se el seu orgullós sobrenom de 'The First State'.",
+        "year": "1787"
+      },
+      {
+        "title": "Llançament de l'Apol·lo 17",
+        "description": "La NASA va llançar amb èxit l'Apol·lo 17, l'última missió tripulada del programa d'exploració lunar Apol·lo, que va capturar la icònica imatge de la Terra 'plica blava'.",
+        "year": "1972"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia de la Aviació Civil Internacional",
+      "teaser": "Una commemoració establerta per les Nacions Unides per reconèixer la importància de l'aviació civil internacional en el desenvolupament social i econòmic."
+    }
+  }
+}
