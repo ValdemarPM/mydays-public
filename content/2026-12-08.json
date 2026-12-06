@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-08",
+  "es": {
+    "saints": [
+      {
+        "name": "Santísima Virgen María",
+        "type": "Solemnidad",
+        "description": "La Fiesta de la Inmaculada Concepción conmemora la solemne creencia de que María fue preservada de la mancha del pecado original desde el primer instante de su concepción."
+      },
+      {
+        "name": "San Romarico",
+        "type": "Abad",
+        "description": "Un cortesano del rey Teodoberto II que se hizo monje, fundó el monasterio doble de Remiremont y pasó sus últimos años en profunda oración y ascetismo."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Inmaculada Concepción",
+        "description": "Una importante solemnidad cristiana celebrada a nivel mundial por los católicos en honor a la concepción sin pecado de la Virgen María."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ayer, 7 de diciembre de 1941 —una fecha que vivirá en la infamia—, los Estados Unidos de América fueron atacados de manera súbita y deliberada.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Pronunciado el 8 de diciembre de 1941, este poderoso discurso ante una sesión conjunta del Congreso condujo a la declaración oficial de guerra de EE. UU. contra Japón, ingresando formalmente a la nación en la Segunda Guerra Mundial."
+    },
+    "motivationalQuote": {
+      "text": "Somos como islas en el mar, separadas en la superficie pero conectadas en las profundidades.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Eli Whitney",
+        "description": "Un inventor estadounidense ampliamente conocido por inventar la desmotadora de algodón, lo que revolucionó la economía industrial del sur de Estados Unidos.",
+        "year": "1765"
+      },
+      {
+        "name": "Sammy Davis Jr.",
+        "description": "Un icónico cantante, bailarín, actor y comediante estadounidense reconocido como miembro clave del Rat Pack y un animador pionero.",
+        "year": "1925"
+      },
+      {
+        "name": "Jim Morrison",
+        "description": "Un influyente cantante, compositor y poeta estadounidense recordado principalmente como el legendario líder de la banda de rock The Doors.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "EE. UU. entra en la Segunda Guerra Mundial",
+        "description": "Tras el ataque a Pearl Harbor, el Congreso de los Estados Unidos declaró formalmente la guerra a Japón el 8 de diciembre de 1941, uniendo a la nación y cambiando el curso de la historia mundial.",
+        "year": "1941"
+      },
+      {
+        "title": "Hito comercial de SpaceX",
+        "description": "SpaceX se convirtió en la primera empresa comercial privada en lanzar, poner en órbita y recuperar con éxito una nave espacial, marcando un gran salto para la innovación aeroespacial privada.",
+        "year": "2010"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Inmaculada Concepción",
+      "teaser": "Una importante solemnidad cristiana celebrada a nivel mundial por los católicos en honor a la concepción sin pecado de la Virgen María."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "Blessed Virgin Mary",
+        "type": "Solemnity",
+        "description": "The Feast of the Immaculate Conception commemorates the solemn belief that Mary was preserved from the stain of original sin from the very first instant of her conception."
+      },
+      {
+        "name": "St. Romaric",
+        "type": "Abbot",
+        "description": "A courtier of King Theudebert II who became a monk, founded the double monastery of Remiremont, and spent his later years in profound prayer and asceticism."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Feast of the Immaculate Conception",
+        "description": "A major Christian solemnity celebrated globally by Catholics honoring the sinless conception of the Virgin Mary."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Yesterday, December 7, 1941—a date which will live in infamy—the United States of America was suddenly and deliberately attacked.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Delivered on December 8, 1941, this powerful address to a joint session of Congress led to the official U.S. declaration of war against Japan, formally entering the nation into World War II."
+    },
+    "motivationalQuote": {
+      "text": "We are like islands in the sea, separate on the surface but connected in the deep.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Eli Whitney",
+        "description": "An American inventor widely known for inventing the cotton gin, which revolutionized the industrial economy of the American South.",
+        "year": "1765"
+      },
+      {
+        "name": "Sammy Davis Jr.",
+        "description": "An iconic American singer, dancer, actor, and comedian renowned as a key member of the Rat Pack and a pioneering entertainer.",
+        "year": "1925"
+      },
+      {
+        "name": "Jim Morrison",
+        "description": "An influential American singer, songwriter, and poet best remembered as the legendary frontman of the rock band The Doors.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "U.S. Enters World War II",
+        "description": "Following the attack on Pearl Harbor, the U.S. Congress formally declared war on Japan on December 8, 1941, uniting the nation and shifting the course of global history.",
+        "year": "1941"
+      },
+      {
+        "title": "SpaceX Commercial Milestone",
+        "description": "SpaceX became the first privately held commercial enterprise to successfully launch, orbit, and safely recover a spacecraft, marking a giant leap for private aerospace innovation.",
+        "year": "2010"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Feast of the Immaculate Conception",
+      "teaser": "A major Christian solemnity celebrated globally by Catholics honoring the sinless conception of the Virgin Mary."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santíssima Virgem Maria",
+        "type": "Solenidade",
+        "description": "A Festa da Imaculada Conceição comemora a solene crença de que Maria foi preservada da mancha do pecado original desde o primeiro instante de sua concepção."
+      },
+      {
+        "name": "São Romarico",
+        "type": "Abade",
+        "description": "Um cortesão do rei Teodeberto II que se tornou monge, fundou o mosteiro duplo de Remiremont e passou seus últimos anos em profunda oração e ascetismo."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Imaculada Conceição",
+        "description": "Uma importante solenidade cristã celebrada globalmente pelos católicos em homenagem à concepção sem pecado da Virgem Maria."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ontem, 7 de dezembro de 1941 — uma data que viverá na infâmia —, os Estados Unidos da América foram súbita e deliberadamente atacados.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Proferido em 8 de dezembro de 1941, este poderoso discurso a uma sessão conjunta do Congresso levou à declaração oficial de guerra dos EUA contra o Japão, inserindo formalmente a nação na Segunda Guerra Mundial."
+    },
+    "motivationalQuote": {
+      "text": "Somos como ilhas no mar, separadas na superfície, mas conectadas nas profundezas.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Eli Whitney",
+        "description": "Um inventor americano amplamente conhecido por inventar o descaroçador de algodão, que revolucionou a economia industrial do Sul dos Estados Unidos.",
+        "year": "1765"
+      },
+      {
+        "name": "Sammy Davis Jr.",
+        "description": "Um icônico cantor, dançarino, ator e comediante americano renomado como um membro-chave do Rat Pack e um artista pioneiro.",
+        "year": "1925"
+      },
+      {
+        "name": "Jim Morrison",
+        "description": "Um influente cantor, compositor e poeta americano lembrado principalmente como o lendário vocalista da banda de rock The Doors.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "EUA entram na Segunda Guerra Mundial",
+        "description": "Após o ataque a Pearl Harbor, o Congresso dos EUA declarou formalmente guerra ao Japão em 8 de dezembro de 1941, unindo a nação e mudando o rumo da história mundial.",
+        "year": "1941"
+      },
+      {
+        "title": "Marco Comercial da SpaceX",
+        "description": "A SpaceX tornou-se a primeira empresa comercial privada a lançar, colocar em órbita e recuperar com sucesso uma espaçonave, marcando um salto gigante para a inovação aeroespacial privada.",
+        "year": "2010"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Imaculada Conceição",
+      "teaser": "Uma importante solenidade cristã celebrada globalmente pelos católicos em homenagem à concepção sem pecado da Virgem Maria."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santíssima Mare de Déu",
+        "type": "Solemnitat",
+        "description": "La festa de la Immaculada Concepció commemora la solemne creença que Maria va ser preservada de la taca del pecat original des del primer instant de la seva concepció."
+      },
+      {
+        "name": "Sant Romaric",
+        "type": "Abat",
+        "description": "Un cortesà del rei Teudobert II que es va fer monjo, va fundar el monestir doble de Remiremont i va passar els seus darrers anys en una profunda pregària i ascetisme."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festa de la Immaculada Concepció",
+        "description": "Una solemnitat cristiana important celebrada a tot el món pels catòlics en honor a la concepció sense pecat de la Verge Maria."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Ahir, 7 de desembre de 1941 —una data que viurà en la infàmia—, els Estats Units d'Amèrica van ser atacats de manera sobtada i deliberada.",
+      "author": "Franklin D. Roosevelt",
+      "context": "Pronunciat el 8 de desembre de 1941, aquest potent discurs davant d'una sessió conjunta del Congrés va portar a la declaració oficial de guerra dels EUA contra el Japó, fent entrar formalment la nació a la Segona Guerra Mundial."
+    },
+    "motivationalQuote": {
+      "text": "Som com illes al mar, separades a la superfície però connectades en la fondària.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Eli Whitney",
+        "description": "Un inventor nord-americà conegut arreu per haver inventat la desmotadora de cotó, que va revolucionar l'economia industrial del sud d'Amèrica.",
+        "year": "1765"
+      },
+      {
+        "name": "Sammy Davis Jr.",
+        "description": "Un icònic cantant, ballarí, actor i comediant nord-americà, famós per ser un membre clau del Rat Pack i un artista pioner.",
+        "year": "1925"
+      },
+      {
+        "name": "Jim Morrison",
+        "description": "Un influent cantant, compositor i poeta nord-americà, recordat principalment com el llegendari líder de la banda de rock The Doors.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "Els Estats Units entren a la Segona Guerra Mundial",
+        "description": "Després de l'atac a Pearl Harbor, el Congrés dels Estats Units va declarar formalment la guerra al Japó el 8 de desembre de 1941, unint la nació i canviant el curs de la història global.",
+        "year": "1941"
+      },
+      {
+        "title": "Fita comercial de SpaceX",
+        "description": "SpaceX es va convertir en la primera empresa comercial de propietat privada a llançar, posar en òrbita i recuperar amb èxit una nau espacial, marcant un gran salt per a la innovació aeroespacial privada.",
+        "year": "2010"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Festa de la Immaculada Concepció",
+      "teaser": "Una solemnitat cristiana important celebrada a tot el món pels catòlics en honor a la concepció sense pecat de la Verge Maria."
+    }
+  }
+}
