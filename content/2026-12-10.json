@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-10",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa Eulalia de Mérida",
+        "type": "Virgen y Mártir",
+        "description": "Una joven cristiana de la Hispania romana que sufrió el martirio alrededor del año 304 d. C. por negarse valientemente a sacrificar a ídolos paganos."
+      },
+      {
+        "name": "Nuestra Señora de Loreto",
+        "type": "Advocación Mariana",
+        "description": "Una memoria universal opuesta que conmemora la Santa Casa de Loreto, tradicionalmente considerada el hogar donde nació la Virgen María y donde tuvo lugar la Anunciación."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de los Derechos Humanos",
+        "description": "Un día internacional que conmemora la adopción de la Declaración Universal de los Derechos Humanos por parte de la Asamblea General de las Naciones Unidas en 1948."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Todos los seres humanos nacen libres e iguales en dignidad y derechos.",
+      "author": "Asamblea General de las Naciones Unidas",
+      "context": "Esta frase fundacional abre el Artículo 1 de la Declaración Universal de los Derechos Humanos, la cual fue formalmente adoptada por la Asamblea General de la ONU el 10 de diciembre de 1948."
+    },
+    "motivationalQuote": {
+      "text": "Somos como la flor de loto, nosotros también tenemos nuestras raíces en el fango; debemos crecer fuera de la suciedad, florecer hacia el mundo y convertir nuestras experiencias en sabiduría.",
+      "author": "Carl Jung"
+    },
+    "births": [
+      {
+        "name": "Emily Dickinson",
+        "description": "Una de las poetas más grandes y originales de Estados Unidos, conocida por su estilo único, su puntuación poco convencional y su profunda exploración de temas como la muerte y la inmortalidad.",
+        "year": "1830"
+      },
+      {
+        "name": "Ada Lovelace",
+        "description": "Matemática y escritora inglesa célebre por su trabajo pionero en la computadora mecánica de Charles Babbage, reconocida como la primera programadora informática de la historia.",
+        "year": "1815"
+      },
+      {
+        "name": "Melvil Dewey",
+        "description": "Influyente bibliotecario y educador estadounidense que inventó el ampliamente adoptado sistema de clasificación decimal de Dewey para la catalogación de bibliotecas.",
+        "year": "1851"
+      }
+    ],
+    "events": [
+      {
+        "title": "Inauguración de los Premios Nobel",
+        "description": "Se entregaron los primeros Premios Nobel en Estocolmo (Suecia), iniciando una prestigiosa tradición internacional que premia los logros en física, química, medicina, literatura y paz.",
+        "year": "1901"
+      },
+      {
+        "title": "Adopción de la Declaración Universal de los Derechos Humanos",
+        "description": "La Asamblea General de las Naciones Unidas adoptó este documento histórico, estableciendo derechos humanos fundamentales protegidos universalmente en todo el mundo.",
+        "year": "1948"
+      },
+      {
+        "title": "Admisión de Misisipi en la Unión",
+        "description": "Misisipi fue admitido oficialmente como el vigésimo estado de EE. UU., ampliando las fronteras de la nación y enriqueciendo su panorama cultural e histórico.",
+        "year": "1817"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de los Derechos Humanos",
+      "teaser": "Un día internacional que conmemora la adopción de la Declaración Universal de los Derechos Humanos por parte de la Asamblea General de las Naciones Unidas en 1948."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Eulalia of Mérida",
+        "type": "Virgin and Martyr",
+        "description": "A young Christian girl in Roman Spain who suffered martyrdom around 304 AD for bravely refusing to sacrifice to pagan idols."
+      },
+      {
+        "name": "Our Lady of Loreto",
+        "type": "Marian Title",
+        "description": "An optional universal memorial commemorating the Holy House of Loreto, traditionally believed to be the home where the Virgin Mary was born and where the Annunciation took place."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Human Rights Day",
+        "description": "An international day commemorating the adoption of the Universal Declaration of Human Rights by the United Nations General Assembly in 1948."
+      }
+    ],
+    "historicalQuote": {
+      "text": "All human beings are born free and equal in dignity and rights.",
+      "author": "United Nations General Assembly",
+      "context": "This foundational sentence opens Article 1 of the Universal Declaration of Human Rights, which was formally adopted by the UN General Assembly on December 10, 1948."
+    },
+    "motivationalQuote": {
+      "text": "We are like the lotus flower, we too have our roots in the mud; we must grow out of the dirt, bloom into the world, and turn our experiences into wisdom.",
+      "author": "Carl Jung"
+    },
+    "births": [
+      {
+        "name": "Emily Dickinson",
+        "description": "One of America's greatest and most original poets, known for her unique style, unconventional punctuation, and deep exploration of themes like death and immortality.",
+        "year": "1830"
+      },
+      {
+        "name": "Ada Lovelace",
+        "description": "An English mathematician and writer celebrated for her pioneering work on Charles Babbage's mechanical computer, recognized as history's first computer programmer.",
+        "year": "1815"
+      },
+      {
+        "name": "Melvil Dewey",
+        "description": "An influential American librarian and educator who invented the widely adopted Dewey Decimal Classification system for library cataloging.",
+        "year": "1851"
+      }
+    ],
+    "events": [
+      {
+        "title": "Inauguration of the Nobel Prizes",
+        "description": "The very first Nobel Prizes were awarded in Stockholm, Sweden, beginning a prestigious international tradition honoring achievements in physics, chemistry, medicine, literature, and peace.",
+        "year": "1901"
+      },
+      {
+        "title": "Adoption of the Universal Declaration of Human Rights",
+        "description": "The United Nations General Assembly adopted this landmark document, establishing fundamental human rights universally protected across the globe.",
+        "year": "1948"
+      },
+      {
+        "title": "Admission of Mississippi to the Union",
+        "description": "Mississippi was officially admitted as the 20th U.S. state, expanding the nation's borders and enriching its cultural and historical landscape.",
+        "year": "1817"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Human Rights Day",
+      "teaser": "An international day commemorating the adoption of the Universal Declaration of Human Rights by the United Nations General Assembly in 1948."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santa Eulália de Mérida",
+        "type": "Virgem e Mártir",
+        "description": "Uma jovem cristã na Espanha romana que sofreu o martírio por volta de 304 d.C. por se recusar corajosamente a sacrificar a ídolos pagãos."
+      },
+      {
+        "name": "Nossa Senhora de Loreto",
+        "type": "Título Mariano",
+        "description": "Uma memória universal facultativa que comemora a Santa Casa de Loreto, tradicionalmente considerada a casa onde a Virgem Maria nasceu e onde ocorreu a Anunciação."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia dos Direitos Humanos",
+        "description": "Um dia internacional que comemora a adoção da Declaração Universal dos Direitos Humanos pela Assembleia Geral das Nações Unidas em 1948."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Todas as pessoas nasce livres e iguais em dignidade e direitos.",
+      "author": "Assembleia Geral das Nações Unidas",
+      "context": "Esta frase fundamental abre o Artigo 1 da Declaração Universal dos Direitos Humanos, que foi formalmente adotada pela Assembleia Geral da ONU em 10 de dezembro de 1948."
+    },
+    "motivationalQuote": {
+      "text": "Somos como a flor de lótus, nós também temos nossas raízes na lama; devemos crescer para fora da sujeira, florescer para o mundo e transformar nossas experiências em sabedoria.",
+      "author": "Carl Jung"
+    },
+    "births": [
+      {
+        "name": "Emily Dickinson",
+        "description": "Uma das maiores e mais originais poetas da América, conhecida por seu estilo único, pontuação não convencional e profunda exploração de temas como a morte e a imortalidade.",
+        "year": "1830"
+      },
+      {
+        "name": "Ada Lovelace",
+        "description": "Matemática e escritora inglesa celebrada por seu trabalho pioneiro no computador mecânico de Charles Babbage, reconhecida como a primeira programadora de computadores da história.",
+        "year": "1815"
+      },
+      {
+        "name": "Melvil Dewey",
+        "description": "Um influente bibliotecário e educador americano que inventou o amplamente adotado sistema de Classificação Decimal de Dewey para catalogação de bibliotecas.",
+        "year": "1851"
+      }
+    ],
+    "events": [
+      {
+        "title": "Inauguração dos Prêmios Nobel",
+        "description": "Os primeiros Prêmios Nobel foram entregues em Estocolmo, na Suécia, iniciando uma prestigiada tradição internacional que homenageia realizações em física, química, medicina, literatura e paz.",
+        "year": "1901"
+      },
+      {
+        "title": "Adoção da Declaração Universal dos Direitos Humanos",
+        "description": "A Assembleia Geral das Nações Unidas adotou este documento histórico, estabelecendo direitos humanos fundamentais protegidos universalmente em todo o globo.",
+        "year": "1948"
+      },
+      {
+        "title": "Admissão do Mississippi à União",
+        "description": "O Mississippi foi oficialmente admitido como o 20º estado dos EUA, expandindo as fronteiras da nação e enriquecendo seu panorama cultural e histórico.",
+        "year": "1817"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia dos Direitos Humanos",
+      "teaser": "Um dia internacional que comemora a adoção da Declaração Universal dos Direitos Humanos pela Assembleia Geral das Nações Unidas em 1948."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santa Eulàlia de Mèrida",
+        "type": "Verge i Màrtir",
+        "description": "Una jove cristiana de la Hispània romana que va patir el martiri al voltant de l'any 304 dC per haver-se negat amb valentia a sacrificar als ídols pagans."
+      },
+      {
+        "name": "Mare de Déu de Loreto",
+        "type": "Advocació Mariana",
+        "description": "Una memòria universal facultativa que commemora la Santa Casa de Loreto, tradicionalment considerada la llar on va néixer la Verge Maria i on va tenir lloc l'Anunciació."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia dels Drets Humans",
+        "description": "Una jornada internacional que commemora l'adopció de la Declaració Universal dels Drets Humans per part de l'Assemblea General de les Nacions Unides el 1948."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Tots els éssers humans neixen lliures i iguals en dignitat i en drets.",
+      "author": "Assemblea General de les Nacions Unides",
+      "context": "Aquesta frase fundacional encapçala l'article 1 de la Declaració Universal dels Drets Humans, adoptada formalment per l'Assemblea General de l'ONU el 10 de desembre de 1948."
+    },
+    "motivationalQuote": {
+      "text": "Som com la flor de lotus, nosaltres també tenim les arrels al fang; hem de créixer fora de la brutícia, florir al món i transformar les nostres experiències en saviesa.",
+      "author": "Carl Jung"
+    },
+    "births": [
+      {
+        "name": "Emily Dickinson",
+        "description": "Una de les poetes més grans i originals d'Amèrica, coneguda pel seu estil únic, la seva puntuació poc convencional i la profunda exploració de temes com la mort i la immortalitat.",
+        "year": "1830"
+      },
+      {
+        "name": "Ada Lovelace",
+        "description": "Matemàtica i escriptora anglesa cèlebre pel seu treball pioner en l'ordinador mecànic de Charles Babbage, reconeguda com la primera programadora d'ordinadors de la història.",
+        "year": "1815"
+      },
+      {
+        "name": "Melvil Dewey",
+        "description": "Un bibliotecari i educador nord-americà influent que va inventar el sistema de classificació decimal de Dewey, àmpliament adoptat per a la catalogació bibliotecària.",
+        "year": "1851"
+      }
+    ],
+    "events": [
+      {
+        "title": "Inauguració dels Premis Nobel",
+        "description": "Es van lliurar els primers Premis Nobel a Estocolm (Suècia), donant inici a una prestigiosa tradició internacional que ret homenatge a les fites en física, química, medicina, literatura i pau.",
+        "year": "1901"
+      },
+      {
+        "title": "Adopció de la Declaració Universal dels Drets Humans",
+        "description": "L'Assemblea General de les Nacions Unides va adoptar aquest document històric, establint uns drets humans fonamentals protegits universalment a tot el globus.",
+        "year": "1948"
+      },
+      {
+        "title": "Admissió de Mississipí a la Unió",
+        "description": "Mississipí va ser admès oficialment com el 20è estat dels Estats Units, ampliant les fronteres de la nació i enriquint el seu paisatge cultural i històric.",
+        "year": "1817"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia dels Drets Humans",
+      "teaser": "Una jornada internacional que commemora l'adopció de la Declaració Universal dels Drets Humans per part de l'Assemblea General de les Nacions Unides el 1948."
+    }
+  }
+}
