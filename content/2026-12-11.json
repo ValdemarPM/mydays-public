@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-11",
+  "es": {
+    "saints": [
+      {
+        "name": "Papa San Dámaso I",
+        "type": "Papa y Confesor",
+        "description": "Un papa del siglo IV que defendió firmemente la ortodoxia católica contra las herejías, fomentó la devoción a los primeros mártires cristianos y encargó a San Jerónimo la traducción de la Biblia Vulgata latina."
+      },
+      {
+        "name": "San Daniel el Estilita",
+        "type": "Ermitaño y Monje",
+        "description": "Un renombrado asceta oriental del siglo V que vivió sobre una columna durante décadas, ofreciendo consejo espiritual, oración y sabiduría a innumerables peregrinos."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Internacional de las Montañas",
+        "description": "Una conmemoración anual de las Naciones Unidas establecida para crear conciencia global sobre el papel fundamental que desempeñan las montañas en el apoyo a la vida, la protección de los ecosistemas y el mantenimiento del desarrollo sostenible."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La verdadera paz no es meramente la ausencia de tensión: es la presencia de justicia.",
+      "author": "Martin Luther King Jr.",
+      "context": "El 11 de diciembre de 1964, el líder de los derechos civiles Martin Luther King Jr. pronunció su inspirador discurso de aceptación del Premio Nobel de la Paz en Oslo, Noruega, abogando por la resistencia noviolenta y la solidaridad mundial contra la pobreza y la injusticia."
+    },
+    "motivationalQuote": {
+      "text": "La curiosidad es una de las características permanentes y ciertas de un intelecto vigoroso.",
+      "author": "Samuel Johnson"
+    },
+    "births": [
+      {
+        "name": "George Mason",
+        "description": "Un patriota estadounidense y Padre Fundador, conocido como el padre de la Declaración de Derechos de EE. UU. por ser el autor de la Declaración de Derechos de Virginia.",
+        "year": "1725"
+      },
+      {
+        "name": "Naguib Mahfuz",
+        "description": "Un célebre novelista egipcio y el primer escritor en lengua árabe en recibir el Premio Nobel de Literatura.",
+        "year": "1911"
+      },
+      {
+        "name": "Rita Moreno",
+        "description": "Una legendaria actriz, bailarina y cantante pionera, que es una de las raras artistas en alcanzar el estatus EGOT.",
+        "year": "1931"
+      }
+    ],
+    "events": [
+      {
+        "title": "Indiana es admitida en la Unión",
+        "description": "Indiana se unió oficialmente a los Estados Unidos como el 19.º estado, abriendo el camino para un crecimiento vibrante y el desarrollo comunitario en el Medio Oeste.",
+        "year": "1816"
+      },
+      {
+        "title": "La Gran Muralla China es declarada Patrimonio de la Humanidad",
+        "description": "La UNESCO reconoció oficialmente a la Gran Muralla China como Patrimonio de la Humanidad, celebrando su arquitectura monumental y su testimonio perdurable de la perseverancia humana.",
+        "year": "1987"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Internacional de las Montañas",
+      "teaser": "Una conmemoración anual de las Naciones Unidas establecida para crear conciencia global sobre el papel fundamental que desempeñan las montañas en el apoyo a la vida, la protección de los ecosistemas y el mantenimiento del desarrollo sostenible."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "Pope St. Damasus I",
+        "type": "Pope and Confessor",
+        "description": "A 4th-century Pope who staunchly defended Catholic orthodoxy against heresies, fostered devotion to early Christian martyrs, and commissioned St. Jerome to translate the Latin Vulgate Bible."
+      },
+      {
+        "name": "St. Daniel the Stylite",
+        "type": "Hermit and Monk",
+        "description": "A renowned 5th-century ascetic in the East who lived atop a pillar for decades, offering spiritual counsel, prayer, and wisdom to countless pilgrims."
+      }
+    ],
+    "observances": [
+      {
+        "name": "International Mountain Day",
+        "description": "An annual United Nations observance established to raise global awareness about the critical role mountains play in supporting life, protecting ecosystems, and sustaining sustainable development."
+      }
+    ],
+    "historicalQuote": {
+      "text": "True peace is not merely the absence of tension: it is the presence of justice.",
+      "author": "Martin Luther King Jr.",
+      "context": "On December 11, 1964, civil rights leader Martin Luther King Jr. delivered his inspiring acceptance speech for the Nobel Peace Prize in Oslo, Norway, championing nonviolent resistance and global solidarity against poverty and injustice."
+    },
+    "motivationalQuote": {
+      "text": "Curiosity is one of the permanent and certain characteristics of a vigorous intellect.",
+      "author": "Samuel Johnson"
+    },
+    "births": [
+      {
+        "name": "George Mason",
+        "description": "An American patriot and Founding Father known as the father of the U.S. Bill of Rights for authoring the Virginia Declaration of Rights.",
+        "year": "1725"
+      },
+      {
+        "name": "Naguib Mahfouz",
+        "description": "A celebrated Egyptian novelist and the first Arabic-language writer to be awarded the Nobel Prize in Literature.",
+        "year": "1911"
+      },
+      {
+        "name": "Rita Moreno",
+        "description": "A legendary trailblazing actress, dancer, and singer who is one of the rare artists to achieve EGOT status.",
+        "year": "1931"
+      }
+    ],
+    "events": [
+      {
+        "title": "Indiana Admitted to the Union",
+        "description": "Indiana officially joined the United States as the 19th U.S. state, paving the way for vibrant growth and community development in the Midwest.",
+        "year": "1816"
+      },
+      {
+        "title": "Great Wall of China Designated World Heritage Site",
+        "description": "UNESCO officially recognized the Great Wall of China as a World Heritage site, celebrating its monumental architecture and enduring testament to human perseverance.",
+        "year": "1987"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is International Mountain Day",
+      "teaser": "An annual United Nations observance established to raise global awareness about the critical role mountains play in supporting life, protecting ecosystems, and sustaining sustainable development."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Papa São Dâmaso I",
+        "type": "Papa e Confessor",
+        "description": "Um papa do século IV que defendeu firmemente a ortodoxia católica contra as heresias, promoveu a devoção aos primeiros mártires cristãos e encarregou São Jerônimo de traduzir a Bíblia Vulgata latina."
+      },
+      {
+        "name": "São Daniel Estilita",
+        "type": "Ermitão e Monge",
+        "description": "Um renomado asceta oriental do século V que viveu no topo de uma coluna durante décadas, oferecendo conselho espiritual, oração e sabedoria a incontáveis peregrinos."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Internacional das Montanhas",
+        "description": "Uma observância anual das Nações Unidas estabelecida para conscientizar o mundo sobre o papel fundamental que as montanhas desempenham no apoio à vida, na proteção dos ecossistemas e na sustentação do desenvolvimento sustentável."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A verdadeira paz não é meramente a ausência de tensão: é a presença da justiça.",
+      "author": "Martin Luther King Jr.",
+      "context": "Em 11 de dezembro de 1964, o líder dos direitos civis Martin Luther King Jr. proferiu seu inspirador discurso de aceitação do Prêmio Nobel da Paz em Oslo, na Noruega, defendendo a resistência não violenta e a solidariedade global contra a pobreza e a injustiça."
+    },
+    "motivationalQuote": {
+      "text": "A curiosidade é uma das características permanentes e certas de um intelecto vigoroso.",
+      "author": "Samuel Johnson"
+    },
+    "births": [
+      {
+        "name": "George Mason",
+        "description": "Um patriota americano e Pai Fundador conhecido como o pai da Declaração de Direitos dos EUA por ter escrito a Declaração de Direitos da Virgínia.",
+        "year": "1725"
+      },
+      {
+        "name": "Naguib Mahfouz",
+        "description": "Um célebre romancista egípcio e o primeiro escritor de língua árabe a receber o Prêmio Nobel de Literatura.",
+        "year": "1911"
+      },
+      {
+        "name": "Rita Moreno",
+        "description": "Uma lendária atriz, dançarina e cantora pioneira que é uma das raras artistas a alcançar o status EGOT.",
+        "year": "1931"
+      }
+    ],
+    "events": [
+      {
+        "title": "Indiana Admitida à União",
+        "description": "Indiana juntou-se oficialmente aos Estados Unidos como o 19.º estado americano, abrindo caminho para um crescimento vibrante e desenvolvimento comunitário no Centro-Oeste.",
+        "year": "1816"
+      },
+      {
+        "title": "Grande Muralha da China Designada Patrimônio Mundial",
+        "description": "A UNESCO reconheceu oficialmente a Grande Muralha da China como Patrimônio Mundial, celebrando sua arquitetura monumental e seu testemunho duradouro da perseverança humana.",
+        "year": "1987"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Internacional das Montanhas",
+      "teaser": "Uma observância anual das Nações Unidas estabelecida para conscientizar o mundo sobre o papel fundamental que as montanhas desempenham no apoio à vida, na proteção dos ecossistemas e na sustentação do desenvolvimento sustentável."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Papa Sant Damas I",
+        "type": "Papa i Confessor",
+        "description": "Un papa del segle IV que va defensar amb fermesa l'ortodòxia catòlica contra les heretgies, va fomentar la devoció als primers màrtirs cristians i va encarregar a Sant Jeroni la traducció de la Bíblia Vulgata llatina."
+      },
+      {
+        "name": "Sant Daniel Estilita",
+        "type": "Ermitaño i Monjo",
+        "description": "Un cèlebre asceta oriental del segle V que va viure dalt d'una columna durant dècades, oferint consell espiritual, pregària i saviesa a incomptables pelegrins."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Internacional de les Muntanyes",
+        "description": "Una observança anual de les Nacions Unides establerta per conscienciar a nivell global sobre el paper crucial que juguen les muntanyes en el suport a la vida, la protecció dels ecosistemes i el sosteniment del desenvolupament sostenible."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La pau vertadera no és merament l'absència de tensió: és la presència de la justícia.",
+      "author": "Martin Luther King Jr.",
+      "context": "L'11 de desembre de 1964, el líder pels drets civils Martin Luther King Jr. va pronunciar el seu inspirador discurs d'acceptació del Premi Nobel de la Pau a Oslo, Noruega, defensant la resistència no violenta i la solidaritat global contra la pobresa i la injustícia."
+    },
+    "motivationalQuote": {
+      "text": "La curiositat és una de les característiques permanents i certes d'un intelecte vigorós.",
+      "author": "Samuel Johnson"
+    },
+    "births": [
+      {
+        "name": "George Mason",
+        "description": "Un patriota nord-americà i Pare Fundador conegut com el pare de la Declaració de Drets dels Estats Units per ser l'autor de la Declaració de Drets de Virgínia.",
+        "year": "1725"
+      },
+      {
+        "name": "Naguib Mahfouz",
+        "description": "Un cèlebre novel·listatge egipci i el primer escriptor de llengua àrab a rebre el Premi Nobel de Literatura.",
+        "year": "1911"
+      },
+      {
+        "name": "Rita Moreno",
+        "description": "Una llegendària actriu, ballarina i cantant pionera que és un dels pocs artistes a aconseguir l'estatus EGOT.",
+        "year": "1931"
+      }
+    ],
+    "events": [
+      {
+        "title": "Indiana admesa a la Unió",
+        "description": "Indiana es va unir oficialment als Estats Units com el 19è estat nord-americà, obrint el camí per a un creixement vibrant i un desenvolupament comunitari al Mitjà Oest.",
+        "year": "1816"
+      },
+      {
+        "title": "La Gran Muralla Xina designada Patrimoni de la Humanitat",
+        "description": "La UNESCO va reconèixer oficialment la Gran Muralla Xina com a lloc Patrimoni de la Humanitat, celebrant la seva arquitectura monumental i el seu testimoni perdurable de la perseverança humana.",
+        "year": "1987"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Internacional de les Muntanyes",
+      "teaser": "Una observança anual de les Nacions Unides establerta per conscienciar a nivell global sobre el paper crucial que juguen les muntanyes en el suport a la vida, la protecció dels ecosistemes i el sosteniment del desenvolupament sostenible."
+    }
+  }
+}
