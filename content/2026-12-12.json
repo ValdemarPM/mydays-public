@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-12",
+  "es": {
+    "saints": [
+      {
+        "name": "Nuestra Señora de Guadalupe",
+        "type": "Aparición mariana / Patrona",
+        "description": "Conmemora las apariciones milagrosas de la Virgen María a San Juan Diego en México en 1531, inspirando una fe profunda y unidad en toda América."
+      },
+      {
+        "name": "San Espiridón de Trimitunte",
+        "type": "Obispo y Taumaturgo",
+        "description": "Obispo del siglo IV en Chipre, reconocido por su profunda humildad, su defensa de la ortodoxia cristiana en el Primer Concilio de Nicea y sus numerosos actos de caridad."
+      },
+      {
+        "name": "San Finnian de Clonard",
+        "type": "Obispo y Abad",
+        "description": "Líder monástico irlandés del siglo VI conocido como el 'Tutor de los Santos de Irlanda', que fundó un importante monasterio donde se formaron muchos de los primeros misioneros celtas."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Fiesta de Nuestra Señora de Guadalupe",
+        "description": "Una importante celebración religiosa y cultural en México y en toda América que honra a la patrona de las Américas con música tradicional, danzas y peregrinaciones."
+      },
+      {
+        "name": "Día Internacional de la Neutralidad",
+        "description": "Una conmemoración de las Naciones Unidas que destaca la importancia de una política de neutralidad para fortalecer la paz y la seguridad internacionales."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La gloria más grande en la vida no consiste en no caer nunca, sino en levantarse cada vez que caemos.",
+      "author": "Guglielmo Marconi",
+      "context": "Marconi recibió con éxito la primera señal de radio inalámbrica transatlántica el 12 de diciembre de 1901, superando el escepticismo generalizado para revolucionar las comunicaciones globales."
+    },
+    "motivationalQuote": {
+      "text": "Mantén tu rostro hacia el lado soleado y no podrás ver ninguna sombra.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Gustave Flaubert",
+        "description": "Influyente novelista francés célebre por su obra maestra Madame Bovary y su rigurosa dedicación al realismo literario y la precisión estilística.",
+        "year": "1821"
+      },
+      {
+        "name": "Frank Sinatra",
+        "description": "Legendario cantante y actor estadounidense cuya voz atemporal y actuaciones carismáticas lo convirtieron en uno de los artistas más emblemáticos del siglo XX.",
+        "year": "1915"
+      },
+      {
+        "name": "John Jay",
+        "description": "Estadista, patriota, diplomático estadounidense y el primer presidente de la Corte Suprema de los Estados Unidos que ayudó a dar forma al sistema legal inicial de la nación.",
+        "year": "1745"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primera señal inalámbrica transatlántica",
+        "description": "Guglielmo Marconi recibió con éxito la primera transmisión de radio transatlántica desde Inglaterra hasta Terranova, abriendo una nueva era en las telecomunicaciones globales.",
+        "year": "1901"
+      },
+      {
+        "title": "Kenia alcanza su independencia",
+        "description": "Kenia obtuvo su independencia del Reino Unido, marcando un hito triunfal de autodeterminación y soberanía nacional.",
+        "year": "1963"
+      },
+      {
+        "title": "Adopción del Acuerdo de París",
+        "description": "Las naciones del mundo se unieron cerca de París para adoptar un tratado internacional histórico destinado a combatir el cambio climático y avanzar hacia un futuro sostenible.",
+        "year": "2015"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Fiesta de Nuestra Señora de Guadalupe",
+      "teaser": "Una importante celebración religiosa y cultural en México y en toda América que honra a la patrona de las Américas con música tradicional, danzas y peregrinaciones."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "Our Lady of Guadalupe",
+        "type": "Marian Apparition / Patroness",
+        "description": "Commemorates the miraculous appearances of the Virgin Mary to St. Juan Diego in Mexico in 1531, inspiring deep faith and unity across the Americas."
+      },
+      {
+        "name": "St. Spyridon of Trimythus",
+        "type": "Bishop and Wonderworker",
+        "description": "A fourth-century bishop in Cyprus renowned for his profound humility, defense of Christian orthodoxy at the First Council of Nicaea, and numerous acts of charity."
+      },
+      {
+        "name": "St. Finnian of Clonard",
+        "type": "Bishop and Abbot",
+        "description": "A sixth-century Irish monastic leader known as the 'Tutor of the Saints of Ireland,' who established a major monastery that trained many early Celtic missionaries."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Feast of Our Lady of Guadalupe",
+        "description": "A major religious and cultural celebration in Mexico and throughout the Americas honoring the patroness of the Americas with traditional music, dances, and pilgrimages."
+      },
+      {
+        "name": "International Neutrality Day",
+        "description": "A United Nations observance highlighting the importance of a policy of neutrality in strengthening international peace and security."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+      "author": "Guglielmo Marconi",
+      "context": "Marconi successfully received the first transatlantic wireless radio signal on December 12, 1901, overcoming widespread skepticism to revolutionize global communication."
+    },
+    "motivationalQuote": {
+      "text": "Keep your face to the sunny side and you will cannot see a shadow.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Gustave Flaubert",
+        "description": "Influential French novelist celebrated for his masterpiece Madame Bovary and his rigorous dedication to literary realism and stylistic precision.",
+        "year": "1821"
+      },
+      {
+        "name": "Frank Sinatra",
+        "description": "Legendary American singer and actor whose timeless voice and charismatic performances made him one of the most iconic entertainers of the 20th century.",
+        "year": "1915"
+      },
+      {
+        "name": "John Jay",
+        "description": "American statesman, patriot, diplomat, and the first Chief Justice of the United States Supreme Court who helped shape the nation's early legal system.",
+        "year": "1745"
+      }
+    ],
+    "events": [
+      {
+        "title": "First Transatlantic Wireless Signal",
+        "description": "Guglielmo Marconi successfully received the first transatlantic radio transmission from England to Newfoundland, opening a new era of global telecommunications.",
+        "year": "1901"
+      },
+      {
+        "title": "Kenya Achieves Independence",
+        "description": "Kenya gained its independence from the United Kingdom, marking a triumphant milestone of self-determination and national sovereignty.",
+        "year": "1963"
+      },
+      {
+        "title": "Adoption of the Paris Agreement",
+        "description": "Nations of the world united near Paris to adopt a landmark international treaty aimed at combating climate change and steering toward a sustainable future.",
+        "year": "2015"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Feast of Our Lady of Guadalupe",
+      "teaser": "A major religious and cultural celebration in Mexico and throughout the Americas honoring the patroness of the Americas with traditional music, dances, and pilgrimages."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Nossa Senhora de Guadalupe",
+        "type": "Aparição Mariana / Padroeira",
+        "description": "Comemora as aparições milagrosas da Virgem Maria a São João Diego no México em 1531, inspirando profunda fé e unidade em todas as Américas."
+      },
+      {
+        "name": "São Espiridão de Trimitunte",
+        "type": "Bispo e Taumaturgo",
+        "description": "Um bispo do século IV em Chipre, conhecido pela sua profunda humildade, defesa da ortodoxia cristã no Primeiro Concílio de Niceia e numerosos atos de caridade."
+      },
+      {
+        "name": "São Finnian de Clonard",
+        "type": "Bispo e Abade",
+        "description": "Um líder monástico irlandês do século VI conhecido como o 'Tutor dos Santos da Irlanda', que estabeleceu um grande mosteiro que formou muitos missionários celtas primitivos."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festa de Nossa Senhora de Guadalupe",
+        "description": "Uma importante celebração religiosa e cultural no México e em todas as Américas que homenageia a padroeira das Américas com música tradicional, danças e peregrinações."
+      },
+      {
+        "name": "Dia Internacional da Neutralidade",
+        "description": "Uma comemoração das Nações Unidas que destaca a importância de uma política de neutralidade no fortalecimento da paz e da segurança internacionais."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A maior glória de viver não está em nunca cair, mas em levantar-se cada vez que caímos.",
+      "author": "Guglielmo Marconi",
+      "context": "Marconi recebeu com sucesso o primeiro sinal de rádio sem fios transatlântico em 12 de dezembro de 1901, superando o ceticismo generalizado para revolucionar as comunicações globais."
+    },
+    "motivationalQuote": {
+      "text": "Mantenha o seu rosto virado para o lado ensolarado e não conseguirá ver nenhuma sombra.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Gustave Flaubert",
+        "description": "Influente romancista francês celebrado pela sua obra-prima Madame Bovary e pela sua rigorosa dedicação ao realismo literário e à precisão estilística.",
+        "year": "1821"
+      },
+      {
+        "name": "Frank Sinatra",
+        "description": "Lendário cantor e ator americano cuja voz intemporal e actuações carismáticas o tornaram num dos artistas mais emblemáticos do século XX.",
+        "year": "1915"
+      },
+      {
+        "name": "John Jay",
+        "description": "Estadista, patriota, diplomata americano e o primeiro presidente do Supremo Tribunal dos Estados Unidos que ajudou a moldar o sistema jurídico inicial da nação.",
+        "year": "1745"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primeiro sinal sem fios transatlântico",
+        "description": "Guglielmo Marconi recebeu com sucesso a primeira transmissão de rádio transatlântica de Inglaterra para Terra Nova, abrindo uma nova era de telecomunicações globais.",
+        "year": "1901"
+      },
+      {
+        "title": "Quénia alcança a independência",
+        "description": "O Quénia obteve a sua independência do Reino Unido, marcando um marco triunfante de autodeterminação e soberania nacional.",
+        "year": "1963"
+      },
+      {
+        "title": "Adoção do Acordo de Paris",
+        "description": "As nações do mundo uniram-se perto de Paris para adotar um tratado internacional histórico destinado a combater as alterações climáticas e a caminhar para um futuro sustentável.",
+        "year": "2015"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Festa de Nossa Senhora de Guadalupe",
+      "teaser": "Uma importante celebração religiosa e cultural no México e em todas as Américas que homenageia a padroeira das Américas com música tradicional, danças e peregrinações."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Mare de Déu de Guadalupe",
+        "type": "Aparició Mariana / Patrona",
+        "description": "Commemora les aparicions miraculoses de la Mare de Déu a sant Joan Diego a Mèxic el 1531, inspirant una fe profunda i unitat a tot el continent americà."
+      },
+      {
+        "name": "Sant Espiridó de Tremitunt",
+        "type": "Bisbe i Taumaturg",
+        "description": "Un bisbe del segle iv a Xipre cèlebre per la seva profunda humilitat, la defensa de l'ortodòxia cristiana al Primer Concili de Nicea i nombrosos actes de caritat."
+      },
+      {
+        "name": "Sant Finnian de Clonard",
+        "type": "Bisbe i Abat",
+        "description": "Un líder monàstic irlandès del segle vi conegut com el «Tutor dels Sants d'Irlanda», que va establir un important monestir on es van formar molts dels primers missioners cèltics."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festivitat de la Mare de Déu de Guadalupe",
+        "description": "Una celebració religiosa i cultural important a Mèxic i arreu d'Amèrica que ret homenatge a la patrona d'Amèrica amb música tradicional, danses i pelegrinatges."
+      },
+      {
+        "name": "Dia Internacional de la Neutralitat",
+        "description": "Una commemoració de les Nacions Unides que destaca la importància d'una política de neutralitat en el reforçament de la pau i la seguretat internacionals."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La glòria més gran de viure no consisteix a no caure mai, sinó a aixecar-se cada vegada que caiem.",
+      "author": "Guglielmo Marconi",
+      "context": "Marconi va rebre amb èxit el desembre del 1901 el primer senyal de ràdio sense fil transatlàntic, superant l'escepticisme generalitzat per revolucionar la comunicació global."
+    },
+    "motivationalQuote": {
+      "text": "Mantén la teva cara cap al cantó assolellat i no veuràs cap ombra.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Gustave Flaubert",
+        "description": "Escriptor francès influent cèlebre per la seva obra mestra Madame Bovary i la seva rigorosa dedicació al realisme literari i a la precisió estilitzàstica.",
+        "year": "1821"
+      },
+      {
+        "name": "Frank Sinatra",
+        "description": "Llegendari cantant i actor nord-americà la veu atemporal i les actuacions carismàtiques del qual el van convertir en un dels artistes més icònics del segle xx.",
+        "year": "1915"
+      },
+      {
+        "name": "John Jay",
+        "description": "Estista, patriota, diplomàtic nord-americà i primer president del Tribunal Suprem dels Estats Units que va ajudar a configurar el sistema jurídic primitiu de la nació.",
+        "year": "1745"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primer Senyal Sense Fil Transatlàntic",
+        "description": "Guglielmo Marconi va rebre amb èxit la primera transmissió de ràdio transatlàntica des d'Anglaterra fins a Terranova, obrint una nova era de les telecomunicacions globals.",
+        "year": "1901"
+      },
+      {
+        "title": "Kenya Assoleix la Independència",
+        "description": "Kenya va aconseguir la seva independència del Regne Unit, marcant una fita triomfal d'autodeterminació i sobirania nacional.",
+        "year": "1963"
+      },
+      {
+        "title": "Adopció de l'Acord de París",
+        "description": "Les nacions del món es van unir a prop de París per adoptar un tractat internacional històric destinat a combatre el canvi climàtic i orientar-se cap a un futur sostenible.",
+        "year": "2015"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Festivitat de la Mare de Déu de Guadalupe",
+      "teaser": "Una celebració religiosa i cultural important a Mèxic i arreu d'Amèrica que ret homenatge a la patrona d'Amèrica amb música tradicional, danses i pelegrinatges."
+    }
+  }
+}
