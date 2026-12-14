@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-16",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa Adelaida de Italia",
+        "type": "Emperatriz y Viuda",
+        "description": "Nacida princesa de Borgoña, fue conocida por su excepcional piedad, su influencia política y sus obras de caridad en toda Europa como emperatriz del Sacro Imperio Romano Germánico."
+      },
+      {
+        "name": "San Ado de Vienne",
+        "type": "Arzobispo y Erudito",
+        "description": "Reformador formado en el benedictinismo y arzobispo que dedicó su vida a la erudición eclesiástica, la educación y el fortalecimiento de la administración de la Iglesia."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de la Reconciliación",
+        "description": "Día festivo oficial en Sudáfrica que se celebra para fomentar la unidad nacional y la reconciliación."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La música es una revelación más alta que toda la sabiduría y la filosofía.",
+      "author": "Ludwig van Beethoven",
+      "context": "El legendario compositor Ludwig van Beethoven fue bautizado el 17 de diciembre de 1770, y su nacimiento se celebra tradicionalmente en todo el mundo el 16 de diciembre."
+    },
+    "motivationalQuote": {
+      "text": "Empieza por hacer lo necesario; luego haz lo posible; y de repente estarás haciendo lo imposible.",
+      "author": "Francisco de Asís"
+    },
+    "births": [
+      {
+        "name": "Jane Austen",
+        "description": "Reconocida novelista inglesa célebre por su ingenio, su crítica social y sus obras maestras clásicas como Orgullo y prejuicio.",
+        "year": "1775"
+      },
+      {
+        "name": "Arthur C. Clarke",
+        "description": "Celebrado autor británico de ciencia ficción, inventor y futurista, conocido sobre todo por coescribir 2001: Odisea en el espacio.",
+        "year": "1917"
+      },
+      {
+        "name": "Margaret Mead",
+        "description": "Influyente antropóloga cultural estadounidense cuyos innovadores estudios sobre el desarrollo humano transformaron las ciencias sociales modernas.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Publicación de El cuento de Perico, el conejo travieso",
+        "description": "El entrañable libro infantil de Beatrix Potter fue publicado formalmente, brindando alegría atemporal a generaciones de jóvenes lectores en todo el mundo.",
+        "year": "1901"
+      },
+      {
+        "title": "Inauguración del Monumento a los Voortrekkers",
+        "description": "Un sitio patrimonial monumental que honra la historia y la arquitectura pioneras fue inaugurado oficialmente en Pretoria, atrayendo concentraciones culturales.",
+        "year": "1949"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de la Reconciliación",
+      "teaser": "Día festivo oficial en Sudáfrica que se celebra para fomentar la unidad nacional y la reconciliación."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Adelaide of Italy",
+        "type": "Empress and Widow",
+        "description": "Born a Burgundian princess, she was known for her exceptional piety, political influence, and charitable works across Europe as Holy Roman Empress."
+      },
+      {
+        "name": "St. Ado of Vienne",
+        "type": "Archbishop and Scholar",
+        "description": "A Benedictine-trained reformer and archbishop who dedicated his life to ecclesiastical scholarship, education, and strengthening church administration."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Day of Reconciliation",
+        "description": "A public holiday in South Africa observed to foster national unity and reconciliation."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Music is a higher revelation than all wisdom and philosophy.",
+      "author": "Ludwig van Beethoven",
+      "context": "The legendary composer Ludwig van Beethoven was baptized on December 17, 1770, and his birth is traditionally celebrated worldwide on December 16."
+    },
+    "motivationalQuote": {
+      "text": "Start by doing what's necessary; then do what's possible; and suddenly you are doing the impossible.",
+      "author": "Francis of Assisi"
+    },
+    "births": [
+      {
+        "name": "Jane Austen",
+        "description": "Renowned English novelist celebrated for her wit, social commentary, and classic masterpieces like Pride and Prejudice.",
+        "year": "1775"
+      },
+      {
+        "name": "Arthur C. Clarke",
+        "description": "Celebrated British science fiction author, inventor, and futurist best known for co-writing 2001: A Space Odyssey.",
+        "year": "1917"
+      },
+      {
+        "name": "Margaret Mead",
+        "description": "Influential American cultural anthropologist whose groundbreaking studies on human development transformed modern social sciences.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Publication of The Tale of Peter Rabbit",
+        "description": "Beatrix Potter's beloved children's book was formally published, bringing timeless joy to generations of young readers worldwide.",
+        "year": "1901"
+      },
+      {
+        "title": "Inauguration of the Voortrekker Monument",
+        "description": "A monumental heritage site honoring pioneer history and architecture was officially opened in Pretoria, drawing cultural gatherings.",
+        "year": "1949"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Day of Reconciliation",
+      "teaser": "A public holiday in South Africa observed to foster national unity and reconciliation."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santa Adelaide da Itália",
+        "type": "Imperatriz e Viúva",
+        "description": "Nascida princesa da Borgonha, era conhecida por sua piedade excepcional, influência política e obras de caridade por toda a Europa como Imperatriz do Sacro Império Romano-Germânico."
+      },
+      {
+        "name": "São Ado de Vienne",
+        "type": "Arcebispo e Erudito",
+        "description": "Um reformador formado pelos beneditinos e arcebispo que dedicou sua vida à erudição eclesiástica, à educação e ao fortalecimento da administração da Igreja."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia da Reconciliação",
+        "description": "Um feriado nacional na África do Sul observado para promover a unidade nacional e a reconciliação."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A música é uma revelação mais alta do que toda a sabedoria e filosofia.",
+      "author": "Ludwig van Beethoven",
+      "context": "O lendário compositor Ludwig van Beethoven foi batizado em 17 de dezembro de 1770, e seu nascimento é tradicionalmente celebrado em todo o mundo em 16 de dezembro."
+    },
+    "motivationalQuote": {
+      "text": "Comece fazendo o que é necessário; depois faça o que é possível; e de repente você estará fazendo o impossível.",
+      "author": "Francisco de Assis"
+    },
+    "births": [
+      {
+        "name": "Jane Austen",
+        "description": "Renomada romancista inglesa celebrada por sua sagacidade, comentário social e obras-primas clássicas como Orgulho e Preconceito.",
+        "year": "1775"
+      },
+      {
+        "name": "Arthur C. Clarke",
+        "description": "Celebrado autor britânico de ficção científica, inventor e futurista, mais conhecido por coescrever 2001: Uma Odisseia no Espaço.",
+        "year": "1917"
+      },
+      {
+        "name": "Margaret Mead",
+        "description": "Influente antropóloga cultural americana cujos estudos pioneiros sobre o desenvolvimento humano transformaram as ciências sociais modernas.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Publicação de The Tale of Peter Rabbit",
+        "description": "O amado livro infantil de Beatrix Potter foi formalmente publicado, trazendo alegria intemporal a gerações de jovens leitores em todo o mundo.",
+        "year": "1901"
+      },
+      {
+        "title": "Inauguração do Monumento aos Voortrekkers",
+        "description": "Um local de patrimônio monumental que homenageia a história e a arquitetura pioneiras foi inaugurado oficialmente em Pretória, atraindo reuniões culturais.",
+        "year": "1949"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia da Reconciliação",
+      "teaser": "Um feriado nacional na África do Sul observado para promover a unidade nacional e a reconciliação."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santa Adelaida d'Itàlia",
+        "type": "Emperadriu i Vídua",
+        "description": "Nascuda com a princesa de Borgonya, va ser coneguda per la seva pietat excepcional, la seva influència política i les seves obres de caritat a tot Europa com a emperadriu del Sacre Germànic Imperi."
+      },
+      {
+        "name": "Sant Ado de Viena",
+        "type": "Arquebisbe i Erudit",
+        "description": "Un reformador format amb els benedictins i arquebisbe que va dedicar la seva vida a l'erudició eclesiàstica, l'educació i l'enfortiment de l'administració de l'església."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de la Reconciliació",
+        "description": "Un dia festiu a Sud-àfrica observat per fomentar la unitat nacional i la reconciliació."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La música és una revelació més alta que tota la saviesa i la filosofia.",
+      "author": "Ludwig van Beethoven",
+      "context": "El llegendari compositor Ludwig van Beethoven va ser batejat el 17 de desembre de 1770, i el seu naixement es celebra tradicionalment a tot el món el 16 de desembre."
+    },
+    "motivationalQuote": {
+      "text": "Comença per fer el que és necessari; després fes el que és possible; i de sobte estaràs fent l'impossible.",
+      "author": "Francesc d'Assís"
+    },
+    "births": [
+      {
+        "name": "Jane Austen",
+        "description": "Reconeguda novel·lista anglesa celebrada pel seu enginy, la seva crítica social i obres mestres clàssiques com Orgull i prejudici.",
+        "year": "1775"
+      },
+      {
+        "name": "Arthur C. Clarke",
+        "description": "Celebrat autor britànic de ciència-ficció, inventor i futurista, conegut sobretot per coescriure 2001: una odissea de l'espai.",
+        "year": "1917"
+      },
+      {
+        "name": "Margaret Mead",
+        "description": "Influència antropòloga cultural nord-americana els estudis pioners de la qual sobre el desenvolupament humà van transformar les ciències socials modernes.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Publicació de El conte de Pere Rabasser",
+        "description": "El estimat llibre infantil de Beatrix Potter va ser publicat formalment, aportant alegria atemporal a generacions de joves lectors de tot el món.",
+        "year": "1901"
+      },
+      {
+        "title": "Inauguració del Monument als Voortrekkers",
+        "description": "Un lloc patrimonial monumental que honora la història i l'arquitectura dels pioners es va inaugurar oficialment a Pretòria, atraient concentracions culturals.",
+        "year": "1949"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia de la Reconciliació",
+      "teaser": "Un dia festiu a Sud-àfrica observat per fomentar la unitat nacional i la reconciliació."
+    }
+  }
+}
