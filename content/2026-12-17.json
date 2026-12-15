@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-17",
+  "es": {
+    "saints": [
+      {
+        "name": "San Lázaro de Betania",
+        "type": "Discípulo y Obispo",
+        "description": "El hermano de Marta y María a quien Jesús resucitó milagrosamente, venerado posteriormente según la tradición como el primer obispo de Chipre."
+      },
+      {
+        "name": "Santa Olimpia",
+        "type": "Diaconisa y Abadesa",
+        "description": "Una noble de Constantinopla célebre por sus inmensas obras de caridad, su profunda piedad y su firme apoyo a San Juan Crisóstomo en tiempos de persecución."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de los Hermanos Wright",
+        "description": "Una conmemoración nacional de los Estados Unidos que recuerda el aniversario de los primeros vuelos exitosos, sostenidos y propulsados realizados por Orville y Wilbur Wright en 1903."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Éxito cuatro vuelos jueves por la mañana todos contra viento de veintiuna millas despegado desde nivel solo con potencia de motor velocidad media en el aire treinta y una millas el más largo 57 segundos avisen a la prensa vuelta a casa por Navidad.",
+      "author": "Orville Wright",
+      "context": "Este telegrama fue enviado por Orville Wright a su padre el 17 de diciembre de 1903 para anunciar los primeros vuelos de la historia de un avión propulsado y controlado más pesado que el aire, cerca de Kitty Hawk, Carolina del Norte."
+    },
+    "motivationalQuote": {
+      "text": "Nos enfrentamos continuamente a una serie de grandes oportunidades brillantemente disfrazadas de problemas insolubles.",
+      "author": "John W. Gardner"
+    },
+    "births": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "Un influyente compositor y pianista alemán cuyas obras maestras, que puentean el clasicismo y el romanticismo, siguen siendo un pilar de la cultura musical occidental.",
+        "year": "1770"
+      },
+      {
+        "name": "Papa Francisco",
+        "description": "Nacido como Jorge Mario Bergoglio, es la cabeza de la Iglesia Católica y un defensor global de la misericordia, el cuidado del medio ambiente y los pobres.",
+        "year": "1936"
+      },
+      {
+        "name": "Sarah Paulson",
+        "description": "Una aclamada actriz estadounidense conocida por sus interpretaciones versátiles y galardonadas en televisión, cine y teatro.",
+        "year": "1974"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primer vuelo de un avión propulsado",
+        "description": "Orville y Wilbur Wright lograron con éxito el primer vuelo controlado, sostenido y propulsado del mundo de una aeronave más pesada que el aire en Kitty Hawk, Carolina del Norte.",
+        "year": "1903"
+      },
+      {
+        "title": "Francia reconoce la independencia americana",
+        "description": "El Reino de Francia reconoció formalmente la independencia de los Estados Unidos de América, fortaleciendo la causa revolucionaria estadounidense.",
+        "year": "1777"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de los Hermanos Wright",
+      "teaser": "Una conmemoración nacional de los Estados Unidos que recuerda el aniversario de los primeros vuelos exitosos, sostenidos y propulsados realizados por Orville y Wilbur Wright en 1903."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Lazarus of Bethany",
+        "type": "Disciple and Bishop",
+        "description": "The brother of Martha and Mary whom Jesus famously raised from the dead, later traditionally venerated as the first Bishop of Cyprus."
+      },
+      {
+        "name": "St. Olympias",
+        "type": "Deaconess and Abbess",
+        "description": "A noblewoman of Constantinople renowned for her immense charitable works, deep piety, and steadfast support of St. John Chrysostom during times of persecution."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Wright Brothers Day",
+        "description": "A United States national observance commemorating the anniversary of the first successful sustained powered flights by Orville and Wilbur Wright in 1903."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Success four flights Thursday morning all against twenty one mile wind started from level with engine power alone average speed through air thirty one miles longest 57 seconds inform Press home Christmas.",
+      "author": "Orville Wright",
+      "context": "This telegram was sent by Orville Wright to his father on December 17, 1903, to announce humanity's first successful powered, controlled heavier-than-air airplane flights near Kitty Hawk, North Carolina."
+    },
+    "motivationalQuote": {
+      "text": "We are continually faced with a series of great opportunities brilliantly disguised as unsolvable problems.",
+      "author": "John W. Gardner"
+    },
+    "births": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "A seminal German composer and pianist whose classical-to-romantic masterpieces remain a cornerstone of Western musical culture.",
+        "year": "1770"
+      },
+      {
+        "name": "Pope Francis",
+        "description": "Born Jorge Mario Bergoglio, he is the head of the Catholic Church and a global advocate for mercy, environmental stewardship, and the poor.",
+        "year": "1936"
+      },
+      {
+        "name": "Sarah Paulson",
+        "description": "An acclaimed American actress known for her versatile and award-winning performances across television, film, and theater.",
+        "year": "1974"
+      }
+    ],
+    "events": [
+      {
+        "title": "First Powered Airplane Flight",
+        "description": "Orville and Wilbur Wright successfully achieved the world's first controlled, sustained, heavier-than-air powered flight at Kitty Hawk, North Carolina.",
+        "year": "1903"
+      },
+      {
+        "title": "France Recognizes American Independence",
+        "description": "The Kingdom of France formally recognized the independence of the United States of America, bolstering the American revolutionary cause.",
+        "year": "1777"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Wright Brothers Day",
+      "teaser": "A United States national observance commemorating the anniversary of the first successful sustained powered flights by Orville and Wilbur Wright in 1903."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Lázaro de Betânia",
+        "type": "Discípulo e Bispo",
+        "description": "O irmão de Marta e Maria a quem Jesus ressuscitou famosamente dos mortos, mais tarde tradicionalmente venerado como o primeiro Bispo de Chipre."
+      },
+      {
+        "name": "Santa Olímpia",
+        "type": "Diaconisa e Abadessa",
+        "description": "Uma nobre de Constantinopla famosa por suas imensas obras de caridade, profunda piedade e firme apoio a São João Crisóstomo em tempos de perseguição."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia dos Irmãos Wright",
+        "description": "Uma observância nacional dos Estados Unidos que comemora o aniversário dos primeiros voos motorizados sustentados bem-sucedidos realizados por Orville e Wilbur Wright em 1903."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Sucesso quatro voos quinta-feira de manhã todos contra vento de vinte e uma milhas partido do nível apenas com força do motor velocidade média no ar trinta e uma milhas o mais longo 57 segundos informem a imprensa em casa no Natal.",
+      "author": "Orville Wright",
+      "context": "Este telegrama foi enviado por Orville Wright ao seu pai em 17 de dezembro de 1903 para anunciar os primeiros voos bem-sucedidos da humanidade de um aeroplano motorizado e controlado mais pesado que o ar perto de Kitty Hawk, Carolina do Norte."
+    },
+    "motivationalQuote": {
+      "text": "Somos continuamente confrontados com uma série de grandes oportunidades brilhantemente disfarçadas de problemas insolúveis.",
+      "author": "John W. Gardner"
+    },
+    "births": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "Um compositor e pianista alemão seminal cujas obras-primas do período clássico ao romântico continuam a ser um pilar da cultura musical ocidental.",
+        "year": "1770"
+      },
+      {
+        "name": "Papa Francisco",
+        "description": "Nascido Jorge Mario Bergoglio, ele é o chefe da Igreja Católica e um defensor global da misericórdia, da gestão ambiental e dos pobres.",
+        "year": "1936"
+      },
+      {
+        "name": "Sarah Paulson",
+        "description": "Uma aclamada atriz americana conhecida por suas atuações versáteis e premiadas na televisão, cinema e teatro.",
+        "year": "1974"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primeiro Voo de Avião Motorizado",
+        "description": "Orville e Wilbur Wright alcançaram com sucesso o primeiro voo motorizado controlado, sustentado e mais pesado que o ar do mundo em Kitty Hawk, Carolina do Norte.",
+        "year": "1903"
+      },
+      {
+        "title": "França Reconhece a Independência Americana",
+        "description": "O Reino da França reconheceu formalmente a independência dos Estados Unidos da América, fortalecendo a causa revolucionária americana.",
+        "year": "1777"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia dos Irmãos Wright",
+      "teaser": "Uma observância nacional dos Estados Unidos que comemora o aniversário dos primeiros voos motorizados sustentados bem-sucedidos realizados por Orville e Wilbur Wright em 1903."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Llàtzer de Betània",
+        "type": "ixeble i Bisbe",
+        "description": "El germà de Marta i Maria que Jesús va ressuscitar cèlebrement d'entre els morts, venerat tradicionalment més tard com el primer bisbe de Xipre."
+      },
+      {
+        "name": "Santa Olímpia",
+        "type": "Diaconessa i Abadessa",
+        "description": "Una noble de Constantinoble famosa per les seves immenses obres de caritat, la seva profunda pietat i el seu ferm suport a Sant Joan Crisòstom durant els temps de persecució."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia dels Germans Wright",
+        "description": "Una commemoració nacional dels Estats Units que commemora l'aniversari dels primers vols motoritzats sostinguts amb èxit per Orville i Wilbur Wright el 1903."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Èxit quatre vols dijous al matí tots contra vent de vint-i-una milles iniciats des de terra només amb potència del motor velocitat mitjana a l'aire trenta-una milles el més llarg 57 segons informeu la premsa a casa per Nadal.",
+      "author": "Orville Wright",
+      "context": "Aquest telegrama va ser enviat per Orville Wright al seu pare el 17 de desembre de 1903 per anunciar els primers vols d'avió amb motor i controlats més pesants que l'aire de la humanitat prop de Kitty Hawk, Carolina del Nord."
+    },
+    "motivationalQuote": {
+      "text": "Ens enfrontem contínuament a una sèrie de grans oportunitats brillantment disfressades de problemes insolubles.",
+      "author": "John W. Gardner"
+    },
+    "births": [
+      {
+        "name": "Ludwig van Beethoven",
+        "description": "Un compositor i pianista alemany fonamental les obres mestres del qual, del classicisme al romanticisme, segueixen sent un pilar de la cultura musical occidental.",
+        "year": "1770"
+      },
+      {
+        "name": "Papa Francesc",
+        "description": "Nat Jorge Mario Bergoglio, és el cap de l'Església catòlica i un defensor global de la misericòrdia, la gestió ambiental i els pobres.",
+        "year": "1936"
+      },
+      {
+        "name": "Sarah Paulson",
+        "description": "Una aclamada actriu nord-americana coneguda per les seves interpretacions versàtils i guardonades a la televisió, el cinema i el teatre.",
+        "year": "1974"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primer vol d'un avió amb motor",
+        "description": "Orville i Wilbur Wright van aconseguir amb èxit el primer vol motoritzat, controlat i sostingut més pesat que l'aire del món a Kitty Hawk, Carolina del Nord.",
+        "year": "1903"
+      },
+      {
+        "title": "França reconeix la independència americana",
+        "description": "El Regne de França va reconèixer formalment la independència dels Estats Units d'Amèrica, reforçant la causa revolucionària americana.",
+        "year": "1777"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia dels Germans Wright",
+      "teaser": "Una commemoració nacional dels Estats Units que commemora l'aniversari dels primers vols motoritzats sostinguts amb èxit per Orville i Wilbur Wright el 1903."
+    }
+  }
+}
