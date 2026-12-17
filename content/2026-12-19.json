@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-19",
+  "es": {
+    "saints": [
+      {
+        "name": "Papa San Anastasio I",
+        "type": "Papa y Confesor",
+        "description": "Sirvió como Papa desde el 399 hasta el 401 d.C., recordado por San Jerónimo como un hombre de gran santidad y rico en pobreza apostólica."
+      },
+      {
+        "name": "Beato Urbano V",
+        "type": "Papa",
+        "description": "Monje benedictino y sumo pontífice conocido por su profunda piedad, la reforma de la disciplina eclesiástica y sus esfuerzos por promover la paz."
+      },
+      {
+        "name": "San Nemesio de Alejandría",
+        "type": "Mártir",
+        "description": "Mártir egipcio que sufrió una intensa persecución y testimonio por su fe durante el reinado del emperador Decio."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de la Liberación de Goa",
+        "description": "Conmemora la liberación de Goa del dominio portugués en 1961, celebrando la soberanía, la unidad y la libertad regional."
+      }
+    ],
+    "historicalQuote": {
+      "text": "No creas en nada, sin importar dónde lo leas o quién lo haya dicho... a menos que esté de acuerdo con tu propia razón y tu propio sentido común.",
+      "author": "Gautama Buda",
+      "context": "Aunque la cronología histórica exacta de Buda abarca eras antiguas, el 19 de diciembre se destaca históricamente en varios calendarios para reflexiones culturales y filosóficas sobre la sabiduría, la perspicacia y el despertar humano."
+    },
+    "motivationalQuote": {
+      "text": "Mantén tu rostro hacia el lado soleado y no podrás ver ninguna sombra.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Jake Gyllenhaal",
+        "description": "Aclamado actor estadounidense conocido por sus memorables actuaciones en películas que van desde Donnie Darko hasta Brokeback Mountain.",
+        "year": "1980"
+      },
+      {
+        "name": "Edith Piaf",
+        "description": "Legendaria cantante francesa reconocida como un icono nacional y una de las mayores estrellas internacionales de Francia.",
+        "year": "1915"
+      },
+      {
+        "name": "Carter G. Woodson",
+        "description": "Historiador, escritor y periodista estadounidense pionero que ayudó a impulsar el Mes de la Historia Negra.",
+        "year": "1875"
+      }
+    ],
+    "events": [
+      {
+        "title": "Liberación de Goa",
+        "description": "Las operaciones militares indias ponen fin con éxito a 451 años de dominio colonial portugués, uniendo a Goa con la República de la India.",
+        "year": "1961"
+      },
+      {
+        "title": "Estreno de La naranja mecánica",
+        "description": "La icónica y provocadora obra maestra cinematográfica de Stanley Kubrick se estrenó en los cines, redefiniendo la historia del cine moderno.",
+        "year": "1971"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de la Liberación de Goa",
+      "teaser": "Conmemora la liberación de Goa del dominio portugués en 1961, celebrando la soberanía, la unidad y la libertad regional."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "Pope St. Anastasius I",
+        "type": "Pope and Confessor",
+        "description": "He served as Pope from 399 to 401 AD, remembered by St. Jerome as a man of great holiness and rich in apostolic poverty."
+      },
+      {
+        "name": "Blessed Urban V",
+        "type": "Pope",
+        "description": "A Benedictine monk and supreme pontiff known for his deep piety, reform of church discipline, and efforts to promote peace."
+      },
+      {
+        "name": "St. Nemesius of Alexandria",
+        "type": "Martyr",
+        "description": "An Egyptian martyr who suffered intense persecution and witness for his faith during the reign of Emperor Decius."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Liberation Day in Goa",
+        "description": "Commemorates the liberation of Goa from Portuguese rule in 1961, celebrating sovereignty, unity, and regional freedom."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Believe nothing, no matter where you read it, or who said it... unless it agrees with your own reason and your own common sense.",
+      "author": "Gautama Buddha",
+      "context": "Though the exact historical timeline of the Buddha spans ancient eras, December 19 is historically noted in various calendars for cultural and philosophical reflections on wisdom, insight, and human awakening."
+    },
+    "motivationalQuote": {
+      "text": "Keep your face to the sunny side and you cannot see a shadow.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Jake Gyllenhaal",
+        "description": "Acclaimed American actor known for his memorable performances in films ranging from Donnie Darko to Brokeback Mountain.",
+        "year": "1980"
+      },
+      {
+        "name": "Edith Piaf",
+        "description": "Legendary French chanteuse recognized as a national icon and one of France's greatest international stars.",
+        "year": "1915"
+      },
+      {
+        "name": "Carter G. Woodson",
+        "description": "Pioneering American historian, author, and journalist who helped launch Black History Month.",
+        "year": "1875"
+      }
+    ],
+    "events": [
+      {
+        "title": "Liberation of Goa",
+        "description": "Indian military operations successfully end 451 years of Portuguese colonial rule, uniting Goa with the Republic of India.",
+        "year": "1961"
+      },
+      {
+        "title": "Premiere of A Clockwork Orange",
+        "description": "Stanley Kubrick's iconic, thought-provoking cinematic masterpiece premiered in theaters, reshaping modern film history.",
+        "year": "1971"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Liberation Day in Goa",
+      "teaser": "Commemorates the liberation of Goa from Portuguese rule in 1961, celebrating sovereignty, unity, and regional freedom."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Papa São Anastácio I",
+        "type": "Papa e Confessor",
+        "description": "Serviu como Papa de 399 a 401 d.C., lembrado por São Jerônimo como um homem de grande santidade e rico em pobreza apostólica."
+      },
+      {
+        "name": "Beato Urbano V",
+        "type": "Papa",
+        "description": "Um monge beneditino e sumo pontífice conhecido por sua profunda piedade, reforma da disciplina eclesiástica e esforços para promover a paz."
+      },
+      {
+        "name": "São Némésio de Alexandria",
+        "type": "Mártir",
+        "description": "Um mártir egípcio que sofreu intensa perseguição e testemunho por sua fé durante o reinado do imperador Décio."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia da Libertação de Goa",
+        "description": "Conmemora a libertação de Goa do domínio português em 1961, celebrando a soberania, a unidade e a liberdade regional."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Não acredite em nada, não importa onde você o leia, ou quem o tenha dito... a menos que concorde com sua própria razão e seu próprio bom senso.",
+      "author": "Gautama Buda",
+      "context": "Embora a cronologia histórica exata de Buda abranja eras antigas, o 19 de dezembro é historicamente observado em vários calendários para reflexões culturais e filosóficas sobre a sabedoria, a perspicácia e o despertar humano."
+    },
+    "motivationalQuote": {
+      "text": "Mantenha seu rosto voltado para o lado ensolarado e você não poderá ver nenhuma sombra.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Jake Gyllenhaal",
+        "description": "Aclamado ator americano conhecido por suas atuações memoráveis em filmes que vão desde Donnie Darko até Brokeback Mountain.",
+        "year": "1980"
+      },
+      {
+        "name": "Edith Piaf",
+        "description": "Lendária cantora francesa reconhecida como um ícone nacional e uma das maiores estrelas internacionais da França.",
+        "year": "1915"
+      },
+      {
+        "name": "Carter G. Woodson",
+        "description": "Historiador, autor e jornalista americano pioneiro que ajudou a lançar o Mês da História Negra.",
+        "year": "1875"
+      }
+    ],
+    "events": [
+      {
+        "title": "Libertação de Goa",
+        "description": "Operações militares indianas encerram com sucesso 451 anos de domínio colonial português, unindo Goa à República da Índia.",
+        "year": "1961"
+      },
+      {
+        "title": "Estreia de Laranja Mecânica",
+        "description": "A icônica e instigante obra-prima cinematográfica de Stanley Kubrick estreou nos cinemas, remodelando a história do cinema moderno.",
+        "year": "1971"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia da Libertação de Goa",
+      "teaser": "Conmemora a libertação de Goa do domínio português em 1961, celebrando a soberania, a unidade e a liberdade regional."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Papa Sant Anastasi I",
+        "type": "Papa i Confessor",
+        "description": "Va servir com a papa del 399 al 401 dC, recordat per Sant Jeroni com un home de gran santedat i ric en pobresa apostòlica."
+      },
+      {
+        "name": "Beat Urbà V",
+        "type": "Papa",
+        "description": "Un monjo benedictí i pontífex màxim conegut per la seva profunda pietat, la reforma de la disciplina eclesiàstica i els esforços per promoure la pau."
+      },
+      {
+        "name": "Sant Nemesi d'Alexandria",
+        "type": "Màrtir",
+        "description": "Un màrtir egipci que va patir una intensa persecució i testimoni per la seva fe durant el regnat de l'emperador Deci."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de l'Alliberament de Goa",
+        "description": "Commemora l'alliberament de Goa del domini portuguès el 1961, celebrant la sobirania, la unitat i la llibertat regional."
+      }
+    ],
+    "historicalQuote": {
+      "text": "No creguis res, per molt que ho hagis llegit enlloc, o qui que ho hagi dit... tret que coincideixi amb la teva pròpia raó i el teu propi sentit comú.",
+      "author": "Gautama Buddha",
+      "context": "Tot i que la cronologia històrica exacta del Buddha abasta eres antigues, el 19 de desembre s'assenyala històricament en diversos calendaris per a reflexions culturals i filosòfiques sobre la saviesa, la perspicàcia i el despertar humà."
+    },
+    "motivationalQuote": {
+      "text": "Mantén la cara cap al costat assolellat i no veuràs cap ombra.",
+      "author": "Helen Keller"
+    },
+    "births": [
+      {
+        "name": "Jake Gyllenhaal",
+        "description": "Aclamat actor nord-americà conegut per les seves memorables interpretacions en pel·lícules que van des de Donnie Darko fins a Brokeback Mountain.",
+        "year": "1980"
+      },
+      {
+        "name": "Edith Piaf",
+        "description": "Legendària cantant francesa reconeguda com a icona nacional i una de les estrelles internacionals més grans de França.",
+        "year": "1915"
+      },
+      {
+        "name": "Carter G. Woodson",
+        "description": "Historiador, escriptor i periodista nord-americà pioner que va ajudar a llançar el Mes de la Història Negra.",
+        "year": "1875"
+      }
+    ],
+    "events": [
+      {
+        "title": "Alliberament de Goa",
+        "description": "Les operacions militars índies posen fi amb èxit a 451 anys de domini colonial portuguès, unint Goa amb la República de l'Índia.",
+        "year": "1961"
+      },
+      {
+        "title": "Estrena de La taronja mecànica",
+        "description": "La icònica i suggeridora obra mestra cinematogràfica de Stanley Kubrick es va estrenar als cinemes, remodelant la història del cinema modern.",
+        "year": "1971"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia de l'Alliberament de Goa",
+      "teaser": "Commemora l'alliberament de Goa del domini portuguès el 1961, celebrant la sobirania, la unitat i la llibertat regional."
+    }
+  }
+}
