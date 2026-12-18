@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-20",
+  "es": {
+    "saints": [
+      {
+        "name": "Santo Domingo de Silos",
+        "type": "Abad",
+        "description": "Abad benedictino español del siglo XI, célebre por su piedad, sus amplias obras de caridad y por rescatar a cautivos cristianos de los moros."
+      },
+      {
+        "name": "San Vicente Romano",
+        "type": "Sacerdote",
+        "description": "Sacerdote parroquial italiano conocido como el «constructor de la ciudad», quien dedicó su vida a reconstruir su comunidad devastada por un terremoto y a educar a la juventud."
+      },
+      {
+        "name": "San Filogonio de Antioquía",
+        "type": "Obispo",
+        "description": "Abogado y hombre de familia del siglo IV que fue elegido inesperadamente obispo de Antioquía, manteniéndose firme contra el arrianismo antes de su muerte."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Nacional del Re-regalo",
+        "description": "Una festividad moderna y divertida que anima a las personas a regalar obsequios navideños no deseados a alguien que pueda apreciarlos."
+      },
+      {
+        "name": "Día Internacional de la Solidaridad Humana",
+        "description": "Una conmemoración de las Naciones Unidas que destaca la importancia de la solidaridad en la labor por erradicar la pobreza mundial y promover el desarrollo humano."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Se completa la Compra de Luisiana en una ceremonia en Nueva Orleans, transfiriendo 828 000 millas cuadradas de territorio de Francia a los Estados Unidos.",
+      "author": "Gobierno de los Estados Unidos",
+      "context": "El 20 de diciembre de 1803 tuvo lugar la transferencia formal del territorio de Luisiana en Nueva Orleans, configurando fundamentalmente la expansión geográfica y el futuro de la nación."
+    },
+    "motivationalQuote": {
+      "text": "No somos seres humanos que tienen una experiencia espiritual. Somos seres espirituales que tienen una experiencia humana.",
+      "author": "Pierre Teilhard de Chardin"
+    },
+    "births": [
+      {
+        "name": "Harvey Firestone",
+        "description": "Industrial estadounidense y fundador de Firestone Tire and Rubber Company, que revolucionó la industria del transporte automotriz.",
+        "year": "1868"
+      },
+      {
+        "name": "Dick Wolf",
+        "description": "Aclamado productor de televisión estadounidense, conocido sobre todo por crear la longeva franquicia Law & Order.",
+        "year": "1946"
+      },
+      {
+        "name": "Jonah Hill",
+        "description": "Exitoso actor, guionista y cineasta estadounidense, reconocido por sus papeles cómicos y dramáticos en importantes películas.",
+        "year": "1983"
+      }
+    ],
+    "events": [
+      {
+        "title": "Finalización de la Compra de Luisiana",
+        "description": "La ceremonia formal de entrega tuvo lugar en Nueva Orleans en 1803, duplicando pacíficamente el tamaño de los Estados Unidos y abriendo vastas nuevas fronteras.",
+        "year": "1803"
+      },
+      {
+        "title": "Transferencia de la soberanía de Macao",
+        "description": "En 1999, Portugal transfirió la gobernanza de Macao a la República Popular China, concluyendo con éxito siglos de administración portuguesa bajo el pacífico marco de «un país, dos sistemas».",
+        "year": "1999"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Nacional del Re-regalo",
+      "teaser": "Una festividad moderna y divertida que anima a las personas a regalar obsequios navideños no deseados a alguien que pueda apreciarlos."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Dominic of Silos",
+        "type": "Abbot",
+        "description": "An 11th-century Spanish Benedictine abbot renowned for his piety, extensive works of charity, and rescuing Christian captives from the Moors."
+      },
+      {
+        "name": "St. Vincent Romano",
+        "type": "Priest",
+        "description": "An Italian parish priest known as the 'builder of the city' who dedicated his life to rebuilding his earthquake-devastated community and educating youth."
+      },
+      {
+        "name": "St. Philogonius of Antioch",
+        "type": "Bishop",
+        "description": "A 4th-century lawyer and family man who was unexpectedly elected Bishop of Antioch, standing firm against Arianism before his death."
+      }
+    ],
+    "observances": [
+      {
+        "name": "National Re-Gifting Day",
+        "description": "A playful modern observance encouraging people to pass along unwanted holiday gifts to someone who might appreciate them."
+      },
+      {
+        "name": "International Human Solidarity Day",
+        "description": "A United Nations observance highlighting the importance of solidarity in working to eradicate global poverty and promote human development."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The Louisiana Purchase is completed at a ceremony in New Orleans, transferring 828,000 square miles of territory from France to the United States.",
+      "author": "United States Government",
+      "context": "On December 20, 1803, the formal transfer of the Louisiana Territory took place in New Orleans, fundamentally shaping the geographic expansion and future of the nation."
+    },
+    "motivationalQuote": {
+      "text": "We are not human beings having a spiritual experience. We are spiritual beings having a human experience.",
+      "author": "Pierre Teilhard de Chardin"
+    },
+    "births": [
+      {
+        "name": "Harvey Firestone",
+        "description": "American industrialist and founder of the Firestone Tire and Rubber Company, revolutionizing the automotive transportation industry.",
+        "year": "1868"
+      },
+      {
+        "name": "Dick Wolf",
+        "description": "Acclaimed American television producer best known for creating the enduring Law & Order franchise.",
+        "year": "1946"
+      },
+      {
+        "name": "Jonah Hill",
+        "description": "Accomplished American actor, writer, and filmmaker recognized for comedic and dramatic roles in major motion pictures.",
+        "year": "1983"
+      }
+    ],
+    "events": [
+      {
+        "title": "Completion of the Louisiana Purchase",
+        "description": "The formal handover ceremony took place in New Orleans in 1803, peacefully doubling the size of the United States and opening vast new frontiers.",
+        "year": "1803"
+      },
+      {
+        "title": "Transfer of Sovereignty over Macau",
+        "description": "In 1999, Portugal transferred governance of Macau to the People's Republic of China, successfully concluding centuries of Portuguese administration under a peaceful 'one country, two systems' framework.",
+        "year": "1999"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is National Re-Gifting Day",
+      "teaser": "A playful modern observance encouraging people to pass along unwanted holiday gifts to someone who might appreciate them."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Domingos de Silos",
+        "type": "Abade",
+        "description": "Abade beneditino espanhol do século XI, célebre pela sua piedade, extensas obras de caridade e por resgatar cativos cristãos dos mouros."
+      },
+      {
+        "name": "São Vicente Romano",
+        "type": "Sacerdote",
+        "description": "Pároco italiano conhecido como o «construtor da cidade», que dedicou a sua vida a reconstruir a sua comunidade devastada por um terramoto e a educar a juventude."
+      },
+      {
+        "name": "São Filogónio de Antioquia",
+        "type": "Bispo",
+        "description": "Advogado e pai de família do século IV que foi inesperadamente eleito Bispo de Antioquia, mantendo-se firme contra o arianismo antes da sua morte."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Nacional da Reoferta",
+        "description": "Uma comemoração moderna e lúdica que incentiva as pessoas a repassarem presentes indesejados de feriados para alguém que possa apreciá-los."
+      },
+      {
+        "name": "Dia Internacional da Solidariedade Humana",
+        "description": "Uma comemoração das Nações Unidas que destaca a importância da solidariedade no trabalho para erradicar a pobreza global e promover o desenvolvimento humano."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A Compra da Luisiana é concluída numa cerimónia em Nova Orleães, transferindo 828.000 milhas quadradas de território da França para os Estados Unidos.",
+      "author": "Governo dos Estados Unidos",
+      "context": "A 20 de dezembro de 1803, ocorreu a transferência formal do território da Luisiana em Nova Orleães, moldando fundamentalmente a expansão geográfica e o futuro da nação."
+    },
+    "motivationalQuote": {
+      "text": "Não somos seres humanos a ter uma experiência espiritual. Somos seres espirituais a ter uma experiência humana.",
+      "author": "Pierre Teilhard de Chardin"
+    },
+    "births": [
+      {
+        "name": "Harvey Firestone",
+        "description": "Industrial americano e fundador da Firestone Tire and Rubber Company, revolucionando a indústria de transporte automóvel.",
+        "year": "1868"
+      },
+      {
+        "name": "Dick Wolf",
+        "description": "Aclamado produtor de televisão americano, mais conhecido por criar a duradoura franquia Law & Order.",
+        "year": "1946"
+      },
+      {
+        "name": "Jonah Hill",
+        "description": "Reconhecido ator, argumentista e cineasta americano, conhecido por papéis cómicos e dramáticos em grandes filmes.",
+        "year": "1983"
+      }
+    ],
+    "events": [
+      {
+        "title": "Conclusão da Compra da Luisiana",
+        "description": "A cerimónia formal de entrega teve lugar em Nova Orleães em 1803, duplicando pacificamente o tamanho dos Estados Unidos e abrindo vastas novas fronteiras.",
+        "year": "1803"
+      },
+      {
+        "title": "Transferência de Soberania sobre Macau",
+        "description": "Em 1999, Portugal transferiu a governação de Macau para a República Popular da China, concluindo com sucesso séculos de administração portuguesa sob o âmbito pacífico de «um país, dois sistemas».",
+        "year": "1999"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Nacional da Reoferta",
+      "teaser": "Uma comemoração moderna e lúdica que incentiva as pessoas a repassarem presentes indesejados de feriados para alguém que possa apreciá-los."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Domènec de Silos",
+        "type": "Abat",
+        "description": "Abat benedictí espanyol del segle XI, reconegut per la seva pietat, àmplies obres de caritat i per rescatar captius cristians dels moros."
+      },
+      {
+        "name": "Sant Vicenç Romano",
+        "type": "Senyor",
+        "description": "Pàrrocu italià conegut com el 'constructor de la ciutat' que va dedicar la seva vida a reconstruir la seva comunitat devastada pel terratrèmol i a educar els joves."
+      },
+      {
+        "name": "Sant Filogoni d'Antioquia",
+        "type": "Bisbe",
+        "description": "Advocat i pare de família del segle IV que va ser elegit inesperadament bisbe d'Antioquia, mantenint-se ferm contra l'arrianisme abans de la seva mort."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Nacional del Regal Rebut",
+        "description": "Una celebració moderna i lúdica que anima la gent a passar els regals nadalencs no desitjats a algú que els pugui apreciar."
+      },
+      {
+        "name": "Dia Internacional de la Solidaritat Humana",
+        "description": "Una commemoració de les Nacions Unides que destaca la importància de la solidaritat per erradicar la pobresa global i promoure el desenvolupament humà."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La Compra de Louisiana es completa en una cerimònia a Nova Orleans, transferint 828.000 milles quadrades de territori de França als Estats Units.",
+      "author": "Govern dels Estats Units",
+      "context": "El 20 de desembre de 1803, va tenir lloc a Nova Orleans la transferència formal del territori de Louisiana, configurant fonamentalment l'expansió geogràfica i el futur de la nació."
+    },
+    "motivationalQuote": {
+      "text": "No som éssers humans que tenen una experiència espiritual. Som éssers espirituals que tenen una experiència humana.",
+      "author": "Pierre Teilhard de Chardin"
+    },
+    "births": [
+      {
+        "name": "Harvey Firestone",
+        "description": "Industrial nord-americà i fundador de la Firestone Tire and Rubber Company, que va revolucionar la indústria del transport d'automòbils.",
+        "year": "1868"
+      },
+      {
+        "name": "Dick Wolf",
+        "description": "Aclamat productor de televisió nord-americà, conegut sobretot per crear la perdurable franquícia Llei i ordre.",
+        "year": "1946"
+      },
+      {
+        "name": "Jonah Hill",
+        "description": "Reconegut actor, escriptor i cineasta nord-americà, destacat pels seus papers còmics i dramàtics en pel·lícules importants.",
+        "year": "1983"
+      }
+    ],
+    "events": [
+      {
+        "title": "Finalització de la Compra de Louisiana",
+        "description": "La cerimònia formal de traspàs va tenir lloc a Nova Orleans el 1803, duplicant pacíficament la mida dels Estats Units i obrint noves i vastes fronteres.",
+        "year": "1803"
+      },
+      {
+        "title": "Transferència de Sobirania sobre Macau",
+        "description": "El 1999, Portugal va transferir la governança de Macau a la República Popular de Xina, concloent amb èxit segles d'administració portuguesa sota un marc pacífic de 'un país, dos sistemes'.",
+        "year": "1999"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Nacional del Regal Rebut",
+      "teaser": "Una celebració moderna i lúdica que anima la gent a passar els regals nadalencs no desitjats a algú que els pugui apreciar."
+    }
+  }
+}
