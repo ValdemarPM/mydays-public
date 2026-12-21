@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-23",
+  "es": {
+    "saints": [
+      {
+        "name": "San Juan de Kety",
+        "type": "Sacerdote y Erudito",
+        "description": "Un brillante teólogo y físico polaco de la Universidad de Cracovia, ampliamente reconocido por su profunda humildad intelectual, su profunda piedad y su extraordinaria generosidad hacia los pobres."
+      },
+      {
+        "name": "San Torlak Thorhallsson",
+        "type": "Obispo",
+        "description": "El santo patrón de Islandia que sirvió como obispo de Skálholt, trabajando incansablemente por la renovación de la Iglesia y la reforma del derecho canónico durante el siglo XII."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festivus",
+        "description": "Una popular festividad laica alternativa celebrada como respuesta a las presiones y al comercialismo de la temporada navideña, popularizada por la serie de televisión Seinfeld."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Las fuerzas estadounidenses están completamente desmovilizadas. Mis valientes y fieles camaradas, me despido de vosotros con una expresión final de mi gratitud y afecto.",
+      "author": "George Washington",
+      "context": "El 23 de diciembre de 1783, George Washington compareció ante el Congreso en Annapolis, Maryland, para renunciar a su cargo de comandante en jefe del Ejército Continental, regresando con alegría a la vida civil en Mount Vernon."
+    },
+    "motivationalQuote": {
+      "text": "No pierdas más tiempo discutiendo sobre cómo debe ser un hombre bueno. Sé uno.",
+      "author": "Marco Aurelio"
+    },
+    "births": [
+      {
+        "name": "Jean-François Champollion",
+        "description": "Un erudito y filólogo francés que logró el gran avance histórico al descifrar la piedra de Rosetta egipcia, fundando así la egiptología moderna.",
+        "year": "1790"
+      },
+      {
+        "name": "Akihito",
+        "description": "El 125.º emperador de Japón, cuyo reinado Heisei enfatizó la paz, la modernización y la reconciliación a nivel mundial.",
+        "year": "1933"
+      },
+      {
+        "name": "Robert Kahn",
+        "description": "Un ingeniero eléctrico e informático estadounidense que codiseñó los revolucionarios protocolos de red TCP/IP que forman la base del Internet moderno.",
+        "year": "1938"
+      }
+    ],
+    "events": [
+      {
+        "title": "George Washington renuncia a su comisión militar",
+        "description": "Demostrando un profundo compromiso con el gobierno civil democrático, George Washington renunció formalmente a su mando militar ante el Congreso de la Confederación en 1783.",
+        "year": "1783"
+      },
+      {
+        "title": "Descubrimiento de Rea, satélite de Saturno",
+        "description": "El astrónomo Giovanni Cassini descubrió Rea, la segunda luna más grande de Saturno, ampliando la temprana exploración y cartografía del sistema solar por parte de la humanidad.",
+        "year": "1672"
+      },
+      {
+        "title": "Invención del transistor",
+        "description": "John Bardeen, Walter Brattain y William Shockley probaron con éxito el primer transistor operativo en los Laboratorios Bell en 1947, desencadenando toda la revolución de la electrónica y la informática digital.",
+        "year": "1947"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Festivus",
+      "teaser": "Una popular festividad laica alternativa celebrada como respuesta a las presiones y al comercialismo de la temporada navideña, popularizada por la serie de televisión Seinfeld."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. John of Kanty",
+        "type": "Priest and Scholar",
+        "description": "A brilliant Polish theologian and physicist at the University of Kraków who was widely renowned for his profound intellectual humility, deep piety, and extraordinary generosity toward the poor."
+      },
+      {
+        "name": "St. Thorlak Thorhallsson",
+        "type": "Bishop",
+        "description": "The patron saint of Iceland who served as Bishop of Skálholt, tirelessly working for church renewal and canon law reform during the 12th century."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festivus",
+        "description": "A popular secular mock-holiday celebrated as an alternative to the pressures and commercialism of the holiday season, popularized by the television show Seinfeld."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The U.S. forces are fully demobilized. My brave and faithful comrades, I take my leave of you with a final expression of my gratitude and affection.",
+      "author": "George Washington",
+      "context": "On December 23, 1783, George Washington appeared before Congress in Annapolis, Maryland, to resign his commission as commander-in-chief of the Continental Army, returning gladly to civilian life at Mount Vernon."
+    },
+    "motivationalQuote": {
+      "text": "Waste no more time arguing about what a good man should be. Be one.",
+      "author": "Marcus Aurelius"
+    },
+    "births": [
+      {
+        "name": "Jean-François Champollion",
+        "description": "A French scholar and philologist who achieved history's breakthrough by deciphering the Egyptian Rosetta Stone, thereby founding modern Egyptology.",
+        "year": "1790"
+      },
+      {
+        "name": "Akihito",
+        "description": "The 125th Emperor of Japan whose Heisei reign emphasized peace, modernization, and reconciliation globally.",
+        "year": "1933"
+      },
+      {
+        "name": "Robert Kahn",
+        "description": "An American electrical engineer and computer scientist who co-developed the revolutionary TCP/IP networking protocols that form the foundation of the modern Internet.",
+        "year": "1938"
+      }
+    ],
+    "events": [
+      {
+        "title": "George Washington Resigns Military Commission",
+        "description": "Demonstrating profound commitment to democratic civilian rule, George Washington formally resigned his military command to the Congress of the Confederation in 1783.",
+        "year": "1783"
+      },
+      {
+        "title": "Discovery of Saturn's Moon Rhea",
+        "description": "Astronomer Giovanni Cassini discovered Rhea, the second-largest moon of Saturn, expanding humanity's early exploration and mapping of the solar system.",
+        "year": "1672"
+      },
+      {
+        "title": "Invention of the Transistor",
+        "description": "John Bardeen, Walter Brattain, and William Shockley successfully tested the first working transistor at Bell Labs in 1947, sparking the entire electronics and digital computer revolution.",
+        "year": "1947"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Festivus",
+      "teaser": "A popular secular mock-holiday celebrated as an alternative to the pressures and commercialism of the holiday season, popularized by the television show Seinfeld."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São João de Câncio",
+        "type": "Sacerdote e Erudito",
+        "description": "Um brilhante teólogo e físico polaco da Universidade de Cracóvia, amplamente conhecido pela sua profunda humildade intelectual, profunda piedade e extraordinária generosidade para com os pobres."
+      },
+      {
+        "name": "São Thorlak Thorhallsson",
+        "type": "Bispo",
+        "description": "O santo padroeiro da Islândia que serviu como Bispo de Skálholt, trabalhando incansavelmente pela renovação da Igreja e pela reforma do direito canónico durante o século XII."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festivus",
+        "description": "Um feriado secular popular e irónico celebrado como alternativa às pressões e ao comercialismo da época festiva, popularizado pela série de televisão Seinfeld."
+      }
+    ],
+    "historicalQuote": {
+      "text": "As forças dos EUA estão totalmente desmobilizadas. Meus corajosos e fiéis camaradas, despede-me de vós com uma expressão final da minha gratidão e afeto.",
+      "author": "George Washington",
+      "context": "A 23 de dezembro de 1783, George Washington compareceu perante o Congresso em Annapolis, Maryland, para renunciar ao seu cargo de comandante-em-chefe do Exército Continental, regressando alegremente à vida civil em Mount Vernon."
+    },
+    "motivationalQuote": {
+      "text": "Não percas mais tempo a discutir sobre como deve ser um homem bom. Sê um.",
+      "author": "Marco Aurélio"
+    },
+    "births": [
+      {
+        "name": "Jean-François Champollion",
+        "description": "Um estudioso e filólogo francês que alcançou o feito histórico de decifrar a Pedra de Roseta egípcia, fundando assim a egiptologia moderna.",
+        "year": "1790"
+      },
+      {
+        "name": "Akihito",
+        "description": "O 125.º Imperador do Japão, cujo reinado Heisei enfatizou a paz, a modernização e a reconciliação global.",
+        "year": "1933"
+      },
+      {
+        "name": "Robert Kahn",
+        "description": "Um engenheiro eletrotécnico e cientista da computação americano que co-desenvolveu os revolucionários protocolos de rede TCP/IP que formam a base da Internet moderna.",
+        "year": "1938"
+      }
+    ],
+    "events": [
+      {
+        "title": "George Washington renuncia à comissão militar",
+        "description": "Demonstrando um profundo compromisso com o governo civil democrático, George Washington renunciou formalmente ao seu comando militar perante o Congresso da Confederação em 1783.",
+        "year": "1783"
+      },
+      {
+        "title": "Descoberta de Reia, lua de Saturno",
+        "description": "O astrónomo Giovanni Cassini descobriu Reia, a segunda maior lua de Saturno, expandindo a exploração e o mapeamento pioneiros do sistema solar por parte da humanidade.",
+        "year": "1672"
+      },
+      {
+        "title": "Invenção do transístor",
+        "description": "John Bardeen, Walter Brattain e William Shockley testaram com sucesso o primeiro transístor funcional nos Laboratórios Bell em 1947, desencadeando toda a revolução da eletrónica e da computação digital.",
+        "year": "1947"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Festivus",
+      "teaser": "Um feriado secular popular e irónico celebrado como alternativa às pressões e ao comercialismo da época festiva, popularizado pela série de televisão Seinfeld."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Joan de Kęty",
+        "type": "Sacerdot i erudit",
+        "description": "Un brillant teòleg i físic polonès de la Universitat de Cracòvia, molt reconegut per la seva profunda humilitat intel·lectual, la seva gran pietat i la seva extraordinària generositat amb els pobres."
+      },
+      {
+        "name": "Sant Thorlak Thorhallsson",
+        "type": "Bisbe",
+        "description": "El patró d'Islàndia, que va exercir de bisbe de Skálholt i va treballar incansablement per a la renovació de l'Església i la reforma del dret canònic durant el segle XII."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festivus",
+        "description": "Una popular festa laica i paròdica celebrada com a alternativa a les pressions i el consumisme de la temporada nadalenca, popularitzada per la sèrie de televisió Seinfeld."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Les forces dels EUA estan totalment desmobilitzades. Benvolguts i fidels companys, m'acomiado de vosaltres amb una darrera expressió de gratitud i afecte.",
+      "author": "George Washington",
+      "context": "El 23 de desembre de 1783, George Washington va comparèixer davant el Congrés a Annapolis, Maryland, per renunciar al seu càrrec de comandant en cap de l'Exèrcit Continental, retornant amb alegria a la vida civil a Mount Vernon."
+    },
+    "motivationalQuote": {
+      "text": "No perdis més temps discutint com ha de ser un home bo. Sigues-ho.",
+      "author": "Marc Aureli"
+    },
+    "births": [
+      {
+        "name": "Jean-François Champollion",
+        "description": "Erudit i filòleg francès que va aconseguir la fita històrica de desxifrar la pedra de Rosetta egípcia, fundant així l'egiptologia moderna.",
+        "year": "1790"
+      },
+      {
+        "name": "Akihito",
+        "description": "El 125è emperador del Japó, el regnat Heisei del qual va posar èmfasi en la pau, la modernització i la reconciliació a nivell global.",
+        "year": "1933"
+      },
+      {
+        "name": "Robert Kahn",
+        "description": "Enginyer elèctric i científic computacional nord-americà que va co-desarrollar els protocols de xarxa TCP/IP revolucionaris que formen la base d'Internet.",
+        "year": "1938"
+      }
+    ],
+    "events": [
+      {
+        "title": "George Washington renuncia a la seva comissió militar",
+        "description": "Demonstrant un profund compromís amb el govern civil democràtic, George Washington va renunciar formalment al seu comandament militar davant del Congrés de la Confederació el 1783.",
+        "year": "1783"
+      },
+      {
+        "title": "Descobriment de Rea, satèl·lit de Saturn",
+        "description": "L'astrònom Giovanni Cassini va descobrir Rea, el segon satèl·lit més gran de Saturn, ampliant l'exploració i la cartografia inicials del sistema solar per part de la humanitat.",
+        "year": "1672"
+      },
+      {
+        "title": "Invenció del transistor",
+        "description": "John Bardeen, Walter Brattain i William Shockley van provar amb èxit el primer transistor funcional als laboratoris Bell el 1947, desencadenant tota la revolució de l'electrònica i de la computació digital.",
+        "year": "1947"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Festivus",
+      "teaser": "Una popular festa laica i paròdica celebrada com a alternativa a les pressions i el consumisme de la temporada nadalenca, popularitzada per la sèrie de televisió Seinfeld."
+    }
+  }
+}
