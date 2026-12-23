@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-25",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa Anastasia de Sirmio",
+        "type": "Mártir",
+        "description": "Una noble romana y mártir que sufrió enormemente por su fe durante la persecución bajo Diocleciano y es conmemorada el 25 de diciembre."
+      },
+      {
+        "name": "Santa Eugenia de Roma",
+        "type": "Virgen y Mártir",
+        "description": "Una noble mujer romana que decidió renunciar a la riqueza y al estatus para seguir a Cristo, recordada por su fe inquebrantable y su valor."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de Navidad (La Natividad del Señor)",
+        "description": "Una festividad cristiana global que conmemora el nacimiento de Jesucristo."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La naturaleza y las leyes de la naturaleza yacían ocultas en la noche; Dios dijo: «Hágase Newton» y todo fue luz.",
+      "author": "Alexander Pope",
+      "context": "Este famoso tributo celebra el monumental intelecto científico de Sir Isaac Newton, quien nació el 25 de diciembre de 1642."
+    },
+    "motivationalQuote": {
+      "text": "Damos forma a nuestros edificios; a partir de entonces, nuestros edificios nos dan forma a nosotros.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "Físico, matemático y astrónomo inglés ampliamente reconocido como uno de los científicos más influyentes de todos los tiempos.",
+        "year": "1642"
+      },
+      {
+        "name": "Clara Barton",
+        "description": "Enfermera estadounidense pionera que fundó la Cruz Roja Americana y arriesgó su vida para proporcionar ayuda durante la Guerra Civil.",
+        "year": "1821"
+      },
+      {
+        "name": "Humphrey Bogart",
+        "description": "Legendario actor estadounidense cuyas icónicas actuaciones en el cine clásico le otorgaron el estatus de icono cultural.",
+        "year": "1899"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primera celebración registrada de la Navidad en Roma",
+        "description": "La Iglesia romana registró oficialmente la celebración de la Fiesta de la Natividad el 25 de diciembre, estableciendo una tradición histórica de paz y comunidad.",
+        "year": "336"
+      },
+      {
+        "title": "Primera interpretación de «Noche de paz»",
+        "description": "El amado villancico navideño «Noche de paz» fue interpretado por primera vez en la iglesia parroquial de San Nicolás en Oberndorf, Austria.",
+        "year": "1818"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de Navidad (La Natividad del Señor)",
+      "teaser": "Una festividad cristiana global que conmemora el nacimiento de Jesucristo."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Anastasia of Sirmium",
+        "type": "Martyr",
+        "description": "A Roman noblewoman and martyr who suffered greatly for her faith during the persecution under Diocletian and is commemorated on December 25."
+      },
+      {
+        "name": "St. Eugenia of Rome",
+        "type": "Virgin and Martyr",
+        "description": "A noble Roman woman who chose to renounce wealth and status to follow Christ, remembered for her unwavering faith and courage."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Christmas Day (The Nativity of the Lord)",
+        "description": "A global Christian holiday commemorating the birth of Jesus Christ."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Nature and nature's laws lay hid in night; God said 'Let Newton be' and all was light.",
+      "author": "Alexander Pope",
+      "context": "This famous tribute celebrates the monumental scientific intellect of Sir Isaac Newton, who was born on December 25, 1642."
+    },
+    "motivationalQuote": {
+      "text": "We shape our buildings; thereafter our buildings shape us.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "English physicist, mathematician, and astronomer widely recognized as one of the most influential scientists of all time.",
+        "year": "1642"
+      },
+      {
+        "name": "Clara Barton",
+        "description": "Pioneering American nurse who founded the American Red Cross and risked her life to supply aid during the Civil War.",
+        "year": "1821"
+      },
+      {
+        "name": "Humphrey Bogart",
+        "description": "Legendary American actor whose iconic performances in classic cinema earned him status as a cultural icon.",
+        "year": "1899"
+      }
+    ],
+    "events": [
+      {
+        "title": "First Recorded Celebration of Christmas in Rome",
+        "description": "The Roman Church officially recorded the celebration of the Feast of the Nativity on December 25, laying down a historic tradition of peace and community.",
+        "year": "336"
+      },
+      {
+        "title": "First Performance of 'Silent Night'",
+        "description": "The beloved Christmas carol 'Silent Night' was performed for the very first time at St. Nicholas parish church in Oberndorf, Austria.",
+        "year": "1818"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Christmas Day (The Nativity of the Lord)",
+      "teaser": "A global Christian holiday commemorating the birth of Jesus Christ."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santa Anastácia de Sírmio",
+        "type": "Mártir",
+        "description": "Uma nobre romana e mártir que sofreu muito por sua fé durante a perseguição sob Diocleciano e é comemorada em 25 de dezembro."
+      },
+      {
+        "name": "Santa Eugénia de Roma",
+        "type": "Virgem e Mártir",
+        "description": "Uma nobre mulher romana que escolheu renunciar à riqueza e ao estatuto para seguir a Cristo, lembrada pela sua fé inabalável e coragem."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de Natal (A Natividade do Senhor)",
+        "description": "Um feriado cristão global que comemora o nascimento de Jesus Cristo."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A natureza e as leis da natureza jaziam ocultas na noite; Deus disse: «Faça-se Newton» e tudo se fez luz.",
+      "author": "Alexander Pope",
+      "context": "Esta famosa homenagem celebra o monumental intelecto científico de Sir Isaac Newton, que nasceu em 25 de dezembro de 1642."
+    },
+    "motivationalQuote": {
+      "text": "Nós moldamos os nossos edifícios; a partir daí, os nossos edifícios moldam-nos a nós.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "Físico, matemático e astrónomo inglês amplamente reconhecido como um dos cientistas mais influentes de todos os tempos.",
+        "year": "1642"
+      },
+      {
+        "name": "Clara Barton",
+        "description": "Enfermeira americana pioneira que fundou a Cruz Vermelha Americana e arriscou a sua vida para fornecer ajuda durante a Guerra Civil.",
+        "year": "1821"
+      },
+      {
+        "name": "Humphrey Bogart",
+        "description": "Lendário ator americano cujas atuações icónicas no cinema clássico lhe valeram o estatuto de ícone cultural.",
+        "year": "1899"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primeira Celebração Registada do Natal em Roma",
+        "description": "A Igreja Romana registou oficialmente a celebração da Festa da Natividade em 25 de dezembro, estabelecendo uma tradição histórica de paz e comunidade.",
+        "year": "336"
+      },
+      {
+        "title": "Primeira Apresentação de 'Noite Feliz'",
+        "description": "A amada canção de Natal 'Noite Feliz' foi interpretada pela primeira vez na igreja paroquial de São Nicolau em Oberndorf, na Áustria.",
+        "year": "1818"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia de Natal (A Natividade do Senhor)",
+      "teaser": "Um feriado cristão global que comemora o nascimento de Jesus Cristo."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santa Anastàsia de Sírmium",
+        "type": "Màrtir",
+        "description": "Una noble romana i màrtir que va patir molt per la seva fe durant la persecució sota Diocleci i és commemorada el 25 de desembre."
+      },
+      {
+        "name": "Santa Eugènia de Roma",
+        "type": "Verge i màrtir",
+        "description": "Una noble romana que va triar renunciar a la riquesa i a l'estatus per seguir Crist, recordada per la seva fe incombustible i coratge."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Nadal (La Nativitat del Senyor)",
+        "description": "Una festa cristiana global que commemora el naixement de Jesucrist."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La natura i les lleis de la natura jeien amagades en la nit; Déu va dir «Que sigui Newton» i tot fou llum.",
+      "author": "Alexander Pope",
+      "context": "Aquest famós tribut celebra la monumental intel·ligència científica de Sir Isaac Newton, que va néixer el 25 de desembre de 1642."
+    },
+    "motivationalQuote": {
+      "text": "Nosaltres modeleu els nostres edificis; després els nostres edificis ens modelen a nosaltres.",
+      "author": "Winston Churchill"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "Físic, matemàtic i astrònom anglès reconegut àmpliament com un dels científics més influents de tots els temps.",
+        "year": "1642"
+      },
+      {
+        "name": "Clara Barton",
+        "description": "Infermera nord-americana pionera que va fundar la Creu Roja Americana i va arriscar la seva vida per subministrar ajuda durant la Guerra Civil.",
+        "year": "1821"
+      },
+      {
+        "name": "Humphrey Bogart",
+        "description": "Llegendari actor nord-americà les icòniques interpretacions del qual al cinema clàssic li van valer l'estatus d'icona cultural.",
+        "year": "1899"
+      }
+    ],
+    "events": [
+      {
+        "title": "Primera celebració registrada del Nadal a Roma",
+        "description": "L'Església romana va registrar oficialment la celebració de la festa de la Nativitat el 25 de desembre, establint una tradició històrica de pau i comunitat.",
+        "year": "336"
+      },
+      {
+        "title": "Primera interpretació de «Nit de pau»",
+        "description": "L'estimada nadala «Nit de pau» va ser interpretada per primera vegada a l'església parroquial de Sant Nicolau a Oberndorf, Àustria.",
+        "year": "1818"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Nadal (La Nativitat del Senyor)",
+      "teaser": "Una festa cristiana global que commemora el naixement de Jesucrist."
+    }
+  }
+}
