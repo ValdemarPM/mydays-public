@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-26",
+  "es": {
+    "saints": [
+      {
+        "name": "San Esteban mártir",
+        "type": "Diácono y primer mártir cristiano",
+        "description": "Es venerado como el protomártir del cristianismo, conocido por su profunda fe, su poderosa predicación y el perdón a sus perseguidores."
+      },
+      {
+        "name": "Papa San Zósimo",
+        "type": "Obispo de Roma y Papa",
+        "description": "Sirvió como Papa de la Iglesia Católica en el siglo V, guiando a la comunidad cristiana primitiva a través de desafíos doctrinales."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de las Cajas",
+        "description": "Una festividad tradicional celebrada en muchos países de habla inglesa, enfocada históricamente en la entrega de regalos y servicios a los menos afortunados."
+      },
+      {
+        "name": "Kwanzaa",
+        "description": "Una celebración anual de una semana de duración que se lleva a cabo en los Estados Unidos y otras naciones de la diáspora africana para honrar la herencia y la cultura africanas."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Estos son los tiempos que ponen a prueba las almas de los hombres.",
+      "author": "Thomas Paine",
+      "context": "Los escritos revolucionarios de Thomas Paine elevaron el ánimo de los estadounidenses durante campañas invernales cruciales, alineándose estrechamente con el resiliente giro táctico logrado por George Washington tras su famoso cruce el 26 de diciembre de 1776."
+    },
+    "motivationalQuote": {
+      "text": "Conquistar el miedo es el principio de la sabiduría.",
+      "author": "Bertrand Russell"
+    },
+    "births": [
+      {
+        "name": "Charles Babbage",
+        "description": "Un matemático, filósofo e ingeniero mecánico inglés que originó el concepto de una computadora programable.",
+        "year": "1791"
+      },
+      {
+        "name": "Mao Zedong",
+        "description": "Un revolucionario comunista chino que se convirtió en el padre fundador de la República Popular China.",
+        "year": "1893"
+      },
+      {
+        "name": "Jared Leto",
+        "description": "Un aclamado actor y músico estadounidense conocido por ganar un premio Óscar y liderar la banda de rock Thirty Seconds to Mars.",
+        "year": "1971"
+      }
+    ],
+    "events": [
+      {
+        "title": "La Batalla de Trenton",
+        "description": "El general George Washington dirigió al Ejército Continental a través del helado río Delaware para asegurar una victoria crucial y estimulante para la moral contra las fuerzas hessianas.",
+        "year": "1776"
+      },
+      {
+        "title": "Celebración inaugural del Kwanzaa",
+        "description": "La primera celebración oficial del Kwanzaa se organizó y llevó a cabo en los Estados Unidos, estableciendo una tradición cultural duradera centrada en la comunidad y la herencia.",
+        "year": "1966"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de las Cajas",
+      "teaser": "Una festividad tradicional celebrada en muchos países de habla inglesa, enfocada históricamente en la entrega de regalos y servicios a los menos afortunados."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Stephen the Martyr",
+        "type": "Deacon and First Christian Martyr",
+        "description": "He is venerated as the protomartyr of Christianity, known for his deep faith, powerful preaching, and forgiveness of his persecutors."
+      },
+      {
+        "name": "Pope St. Zosimus",
+        "type": "Bishop of Rome and Pope",
+        "description": "He served as the Pope of the Catholic Church in the 5th century, guiding the early Christian community through doctrinal challenges."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Boxing Day",
+        "description": "A traditional holiday celebrated in many English-speaking countries, historically focused on giving gifts and service to the less fortunate."
+      },
+      {
+        "name": "Kwanzaa",
+        "description": "A week-long annual celebration held in the United States and other nations of the African diaspora to honor African heritage and culture."
+      }
+    ],
+    "historicalQuote": {
+      "text": "These are the times that try men's souls.",
+      "author": "Thomas Paine",
+      "context": "Thomas Paine's revolutionary writings rallied American spirits during pivotal winter campaigns, closely aligning with the resilient tactical turnaround achieved by George Washington following his famous crossing on December 26, 1776."
+    },
+    "motivationalQuote": {
+      "text": "To conquer fear is the beginning of wisdom.",
+      "author": "Bertrand Russell"
+    },
+    "births": [
+      {
+        "name": "Charles Babbage",
+        "description": "An English mathematician, philosopher, and mechanical engineer who originated the concept of a programmable computer.",
+        "year": "1791"
+      },
+      {
+        "name": "Mao Zedong",
+        "description": "A Chinese communist revolutionary who became the founding father of the People's Republic of China.",
+        "year": "1893"
+      },
+      {
+        "name": "Jared Leto",
+        "description": "An acclaimed American actor and musician known for winning an Academy Award and fronting the rock band Thirty Seconds to Mars.",
+        "year": "1971"
+      }
+    ],
+    "events": [
+      {
+        "title": "The Battle of Trenton",
+        "description": "General George Washington led the Continental Army across the icy Delaware River to secure a crucial and morale-boosting victory against Hessian forces.",
+        "year": "1776"
+      },
+      {
+        "title": "Inaugural Celebration of Kwanzaa",
+        "description": "The first official Kwanzaa celebration was organized and held in the United States, establishing a lasting cultural tradition centered on community and heritage.",
+        "year": "1966"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Boxing Day",
+      "teaser": "A traditional holiday celebrated in many English-speaking countries, historically focused on giving gifts and service to the less fortunate."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santo Estêvão Mártir",
+        "type": "Diácono e Primeiro Mártir Cristão",
+        "description": "Ele é venerado como o protomártir do cristianismo, conhecido por sua profunda fé, pregação poderosa e pelo perdão aos seus perseguidores."
+      },
+      {
+        "name": "Papa São Zózimo",
+        "type": "Bispo de Roma e Papa",
+        "description": "Serviu como Papa da Igreja Católica no século V, guiando a comunidade cristã primitiva através de desafios doutrinários."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Boxing Day",
+        "description": "Um feriado tradicional celebrado em muitos países de língua inglesa, historicamente focado na entrega de presentes e serviços aos menos afortunados."
+      },
+      {
+        "name": "Kwanzaa",
+        "description": "Uma celebração anual de uma semana de duração realizada nos Estados Unidos e em outras nações da diáspora africana para honrar a herança e a cultura africanas."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Estes são os tempos que põem à prova as almas dos homens.",
+      "author": "Thomas Paine",
+      "context": "Os escritos revolucionários de Thomas Paine uniram os espíritos americanos durante campanhas cruciais de inverno, alinhando-se estreitamente com a resiliente reviravolta tática alcançada por George Washington após a sua famosa travessia em 26 de dezembro de 1776."
+    },
+    "motivationalQuote": {
+      "text": "Conquistar o medo é o começo da sabedoria.",
+      "author": "Bertrand Russell"
+    },
+    "births": [
+      {
+        "name": "Charles Babbage",
+        "description": "Um matemático, filósofo e engenheiro mecânico inglês que concebeu o conceito de um computador programável.",
+        "year": "1791"
+      },
+      {
+        "name": "Mao Zedong",
+        "description": "Um revolucionário comunista chinês que se tornou o pai fundador da República Popular da China.",
+        "year": "1893"
+      },
+      {
+        "name": "Jared Leto",
+        "description": "Um aclamado ator e músico americano conhecido por ganhar um Oscar e liderar a banda de rock Thirty Seconds to Mars.",
+        "year": "1971"
+      }
+    ],
+    "events": [
+      {
+        "title": "A Batalha de Trenton",
+        "description": "O general George Washington liderou o Exército Continental através do rio Delaware gelado para garantir uma vitória crucial e revigorante para o moral contra as forças hessianas.",
+        "year": "1776"
+      },
+      {
+        "title": "Celebração Inaugural do Kwanzaa",
+        "description": "A primeira celebração oficial do Kwanzaa foi organizada e realizada nos Estados Unidos, estabelecendo uma tradição cultural duradoura centrada na comunidade e na herança.",
+        "year": "1966"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Boxing Day",
+      "teaser": "Um feriado tradicional celebrado em muitos países de língua inglesa, historicamente focado na entrega de presentes e serviços aos menos afortunados."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Esteve Màrtir",
+        "type": "Diaca i primer màrtir cristià",
+        "description": "És venerat com el protomàrtir del cristianisme, conegut per la seva fe profunda, la seva predicació potent i el perdó als seus perseguidors."
+      },
+      {
+        "name": "Papa Sant Zòsim",
+        "type": "Bisbe de Roma i Papa",
+        "description": "Va ser papa de l'Església Catòlica al segle V, guiant la comunitat cristiana primitiva a través de reptes doctrinals."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Sant Esteve",
+        "description": "Una festa tradicional celebrada a molts països de parla anglesa i de tradició catalana, històricament centrada a donar regals i servei als menys afavorits."
+      },
+      {
+        "name": "Kwanzaa",
+        "description": "Una celebració anual d'una setmana de durada que se celebra als Estats Units i altres nacions de la diàspora africana per honorar l'herència i la cultura africanes."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Aquests són els temps que posen a prova les ànimes dels homes.",
+      "author": "Thomas Paine",
+      "context": "Els escrits revolucionaris de Thomas Paine van animar els cors nord-americans durant campanyes hivernals decisives, alineant-se estretament amb la resilient recuperació tàctica aconseguida per George Washington després del seu famós creuament el 26 de desembre de 1776."
+    },
+    "motivationalQuote": {
+      "text": "Conquerir la por és el principi de la saviesa.",
+      "author": "Bertrand Russell"
+    },
+    "births": [
+      {
+        "name": "Charles Babbage",
+        "description": "Un matemàtic, filòsof i enginyer mecànic anglès que va originar el concepte d'un ordinador programable.",
+        "year": "1791"
+      },
+      {
+        "name": "Mao Zedong",
+        "description": "Un revolucionari comunista xinès que es va convertir en el pare fundador de la República Popular de la Xina.",
+        "year": "1893"
+      },
+      {
+        "name": "Jared Leto",
+        "description": "Un aclamat actor i músic estatunidenc conegut per guanyar un premi Oscar i liderar la banda de rock Thirty Seconds to Mars.",
+        "year": "1971"
+      }
+    ],
+    "events": [
+      {
+        "title": "La batalla de Trenton",
+        "description": "El general George Washington va conduir l'exèrcit continental a través del riu Delaware gelat per assegurar una victòria crucial i d'elevada moral contra les forces hessianes.",
+        "year": "1776"
+      },
+      {
+        "title": "Celebració inaugural del Kwanzaa",
+        "description": "La primera celebració oficial del Kwanzaa es va organitzar i celebrar als Estats Units, establint una tradició cultural duradora centrada en la comunitat i el patrimoni.",
+        "year": "1966"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Sant Esteve",
+      "teaser": "Una festa tradicional celebrada a molts països de parla anglesa i de tradició catalana, històricament centrada a donar regals i servei als menys afavorits."
+    }
+  }
+}
