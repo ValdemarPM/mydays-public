@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-27",
+  "es": {
+    "saints": [
+      {
+        "name": "San Juan Apóstol y Evangelista",
+        "type": "Apóstol y Mártir",
+        "description": "El hijo de Zebedeo y autor del Cuarto Evangelio, celebrado durante la octava de Navidad como el discípulo a quien Jesús amaba."
+      },
+      {
+        "name": "Santa Fabiola",
+        "type": "Matrona y Asceta",
+        "description": "Una noble romana que renunció a las comodidades mundanas para dedicar su vida al cuidado de los enfermos y los necesitados."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Tercer Día de Navidad (Fiesta de San Juan)",
+        "description": "Una celebración cristiana internacional en honor a la festividad de San Juan Apóstol durante la temporada navideña."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La imaginación debe dar alas a nuestros pensamientos, pero siempre necesitamos pruebas experimentales decisivas, y cuando llega el momento de sacar conclusiones e interpretar las observaciones reunidas, la imaginación debe ser comprobada y documentada por los resultados factuales del experimento.",
+      "author": "Louis Pasteur",
+      "context": "Louis Pasteur, el legendario químico y microbiólogo francés que revolucionó la ciencia médica, nació el 27 de diciembre de 1822."
+    },
+    "motivationalQuote": {
+      "text": "La curiosidad es la mecha en la vela del aprendizaje.",
+      "author": "William Arthur Ward"
+    },
+    "births": [
+      {
+        "name": "Johannes Kepler",
+        "description": "Astrónomo y matemático alemán que formuló las leyes fundamentales del movimiento planetario.",
+        "year": "1571"
+      },
+      {
+        "name": "Louis Pasteur",
+        "description": "Reconocido químico y microbiólogo francés famoso por inventar la pasteurización y vacunas pioneras.",
+        "year": "1822"
+      },
+      {
+        "name": "Marlene Dietrich",
+        "description": "Icónica actriz y cantante germano-estadounidense que se convirtió en una figura legendaria del cine y del apoyo humanitario.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consagración de Santa Sofía",
+        "description": "La magnífica maravilla arquitectónica y gran catedral fue inaugurada oficialmente en Constantinopla, estableciendo una cúspide para la ingeniería y el diseño humanos.",
+        "year": "537"
+      },
+      {
+        "title": "Estreno de Peter Pan",
+        "description": "La obra atemporal y mágica de J.M. Barrie se estrenó en Londres, cautivando los corazones de audiencias de todo el mundo con temas de imaginación juvenil.",
+        "year": "1904"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Tercer Día de Navidad (Fiesta de San Juan)",
+      "teaser": "Una celebración cristiana internacional en honor a la festividad de San Juan Apóstol durante la temporada navideña."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. John the Apostle and Evangelist",
+        "type": "Apostle and Martyr",
+        "description": "The son of Zebedee and author of the Fourth Gospel, celebrated during the Christmas octave as the disciple whom Jesus loved."
+      },
+      {
+        "name": "St. Fabiola",
+        "type": "Matron and Ascetic",
+        "description": "A Roman noblewoman who renounced worldly comforts to devote her life to caring for the sick and impoverished."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Third Day of Christmas (Feast of St. John)",
+        "description": "An international Christian observance honoring the feast day of Saint John the Apostle during the Christmas season."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Imagination should give wings to our thoughts but we always need decisive experimental proof, and when the moment comes to draw conclusions and to interpret the gathered observations, imagination must be checked and documented by the factual results of the experiment.",
+      "author": "Louis Pasteur",
+      "context": "Louis Pasteur, the legendary French chemist and microbiologist who revolutionized medical science, was born on December 27, 1822."
+    },
+    "motivationalQuote": {
+      "text": "Curiosity is the wick in the candle of learning.",
+      "author": "William Arthur Ward"
+    },
+    "births": [
+      {
+        "name": "Johannes Kepler",
+        "description": "German astronomer and mathematician who formulated the fundamental laws of planetary motion.",
+        "year": "1571"
+      },
+      {
+        "name": "Louis Pasteur",
+        "description": "Renowned French chemist and microbiologist famous for inventing pasteurization and breakthrough vaccines.",
+        "year": "1822"
+      },
+      {
+        "name": "Marlene Dietrich",
+        "description": "Iconic German-American actress and singer who became a legendary figure of cinema and humanitarian support.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consecration of the Hagia Sophia",
+        "description": "The magnificent architectural marvel and great cathedral was officially inaugurated in Constantinople, setting a pinnacle for human engineering and design.",
+        "year": "537"
+      },
+      {
+        "title": "Premiere of Peter Pan",
+        "description": "J.M. Barrie's timeless and magical play premiered in London, capturing the hearts of audiences worldwide with themes of youthful imagination.",
+        "year": "1904"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Third Day of Christmas (Feast of St. John)",
+      "teaser": "An international Christian observance honoring the feast day of Saint John the Apostle during the Christmas season."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São João Apóstolo e Evangelista",
+        "type": "Apóstolo e Mártir",
+        "description": "O filho de Zebedeu e autor do Quarto Evangelho, celebrado durante a oitava do Natal como o discípulo a quem Jesus amava."
+      },
+      {
+        "name": "Santa Fabíola",
+        "type": "Matrona e Asceta",
+        "description": "Uma nobre romana que renunciou aos confortos mundanos para dedicar sua vida ao cuidado dos doentes e empobrecidos."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Terceiro Dia de Natal (Festa de São João)",
+        "description": "Uma celebração cristã internacional que homenageia o dia festivo de São João Apóstolo durante a temporada de Natal."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A imaginação deve dar asas aos nossos pensamentos, mas precisamos sempre de provas experimentais decisivas, e quando chega o momento de tirar conclusões e interpretar as observações recolhidas, a imaginação deve ser verificada e documentada pelos resultados factuais da experiência.",
+      "author": "Louis Pasteur",
+      "context": "Louis Pasteur, o lendário químico e microbiólogo francês que revolucionou a ciência médica, nasceu em 27 de dezembro de 1822."
+    },
+    "motivationalQuote": {
+      "text": "A curiosidade é o pavio na vela da aprendizagem.",
+      "author": "William Arthur Ward"
+    },
+    "births": [
+      {
+        "name": "Johannes Kepler",
+        "description": "Astrónomo e matemático alemão que formulou as leis fundamentais do movimento planetário.",
+        "year": "1571"
+      },
+      {
+        "name": "Louis Pasteur",
+        "description": "Renomado químico e microbiólogo francês famoso por inventar a pasteurização e vacinas revolucionárias.",
+        "year": "1822"
+      },
+      {
+        "name": "Marlene Dietrich",
+        "description": "Icónica atriz e cantora germano-americana que se tornou uma figura lendária do cinema e do apoio humanitário.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consagração de Santa Sofia",
+        "description": "A magnífica maravilha arquitetónica e grande catedral foi oficialmente inaugurada em Constantinopla, estabelecendo um pináculo para a engenharia e o design humanos.",
+        "year": "537"
+      },
+      {
+        "title": "Estreia de Peter Pan",
+        "description": "A peça intemporal e mágica de J.M. Barrie estreou em Londres, conquistando os corações de públicos em todo o mundo com temas de imaginação juvenil.",
+        "year": "1904"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Terceiro Dia de Natal (Festa de São João)",
+      "teaser": "Uma celebração cristã internacional que homenageia o dia festivo de São João Apóstolo durante a temporada de Natal."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Joan Apòstol i Evangelista",
+        "type": "Apòstol i Màrtir",
+        "description": "El fill de Zebedeu i autor del Quart Evangeli, celebrat durant l'octava de Nadal com el deixeble que Jesús estimava."
+      },
+      {
+        "name": "Santa Fabiola",
+        "type": "Matrona i Asceta",
+        "description": "Una noble romana que va renunciar a les comoditats mundanes per dedicar la seva vida a cuidar els malalts i els necessitats."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Tercer Dia de Nadal (Festa de Sant Joan)",
+        "description": "Una celebració cristiana internacional que commemora la festivitat de Sant Joan Apòstol durant el període nadalenc."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La imaginació ha de donar ales als nostres pensaments, però sempre necessitem proves experimentals decisives, i quan arriba el moment de treure conclusions i interpretar les observacions recollides, la imaginació s'ha de comprovar i documentar amb els resultats reals de l'experiment.",
+      "author": "Louis Pasteur",
+      "context": "Louis Pasteur, el llegendari químic i microbiòleg francès que va revolucionar la ciència mèdica, va néixer el 27 de desembre de 1822."
+    },
+    "motivationalQuote": {
+      "text": "La curiositat és la metxa de l'espelma de l'aprenentatge.",
+      "author": "William Arthur Ward"
+    },
+    "births": [
+      {
+        "name": "Johannes Kepler",
+        "description": "Astrònom i matemàtic alemany que va formular les lleis fonamentals del moviment planetari.",
+        "year": "1571"
+      },
+      {
+        "name": "Louis Pasteur",
+        "description": "Reconegut químic i microbiòleg francès famós per inventar la pasteurització i vacunes revolucionàries.",
+        "year": "1822"
+      },
+      {
+        "name": "Marlene Dietrich",
+        "description": "Icònica actriu i cantant germanoamericana que es va convertir en una figura llegendària del cinema i del suport humanitari.",
+        "year": "1901"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consagració de Santa Sofia",
+        "description": "La magnífica meravella arquitectònica i gran catedral va ser inaugurada oficialment a Constantinoble, establint un cim per a l'enginyeria i el disseny humans.",
+        "year": "537"
+      },
+      {
+        "title": "Estrena de Peter Pan",
+        "description": "L'obra atemporal i màgica de J.M. Barrie es va estrenar a Londres, captivant els cors del públic de tot el món amb temes d'imaginació juvenil.",
+        "year": "1904"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Tercer Dia de Nadal (Festa de Sant Joan)",
+      "teaser": "Una celebració cristiana internacional que commemora la festivitat de Sant Joan Apòstol durant el període nadalenc."
+    }
+  }
+}
