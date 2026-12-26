@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-28",
+  "es": {
+    "saints": [
+      {
+        "name": "Los Santos Inocentes",
+        "type": "Mártires",
+        "description": "Los niños pequeños de Belén asesinados por el rey Herodes en su intento de eliminar al niño Jesús, honrados por la Iglesia cristiana como los primeros mártires."
+      },
+      {
+        "name": "San Antonio de Lérins",
+        "type": "Ermitaño y Monje",
+        "description": "Un asceta del siglo V que pasó gran parte de su vida en profunda soledad y silencio en una isla cerca del lago Como, inspirando a muchos a través de su dedicación a la oración."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día de los Santos Inocentes",
+        "description": "Un día cristiano tradicional que conmemora a los niños pequeños ejecutados por el rey Herodes en Belén."
+      },
+      {
+        "name": "Día de los Santos Inocentes",
+        "description": "Una festividad cultural celebrada en España y América Latina que combina el recuerdo religioso con bromas ligeras similares al Día de los Inocentes."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El mundo debe hacerse seguro para la democracia.",
+      "author": "Woodrow Wilson",
+      "context": "Woodrow Wilson, el 28.º presidente de los Estados Unidos, quien defendió frecuentemente los ideales democráticos globales y la diplomacia internacional, nació el 28 de diciembre de 1856."
+    },
+    "motivationalQuote": {
+      "text": "En medio de la dificultad reside la oportunidad.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Woodrow Wilson",
+        "description": "Político y académico estadounidense que sirvió como el 28.º presidente de los Estados Unidos y guio a la nación a través de la Primera Guerra Mundial.",
+        "year": "1856"
+      },
+      {
+        "name": "John von Neumann",
+        "description": "Matemático y polímata húngaro-estadounidense que hizo contribuciones fundamentales a la mecánica cuántica, la teoría de juegos y la arquitectura de ordenadores.",
+        "year": "1903"
+      },
+      {
+        "name": "Stan Lee",
+        "description": "Legendario escritor, editor y editor de cómics estadounidense que co-creó superhéroes icónicos como Spider-Man, los X-Men y los Vengadores.",
+        "year": "1922"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consagración de la Abadía de Westminster",
+        "description": "La histórica Abadía de Westminster fue oficialmente consagrada, estableciendo un pilar fundamental de la historia, la arquitectura y la tradición real británica.",
+        "year": "1065"
+      },
+      {
+        "title": "Iowa alcanza la condición de estado",
+        "description": "Iowa fue admitido oficialmente en los Estados Unidos como el 29.º estado, expandiendo la nación hacia el oeste.",
+        "year": "1846"
+      },
+      {
+        "title": "Promulgación de la Ley de Especies en Peligro de Extinción",
+        "description": "El presidente estadounidense Richard Nixon promulgó la emblemática Ley de Especies en Peligro de Extinción, proporcionando protecciones de conservación críticas para la vida silvestre vulnerable.",
+        "year": "1973"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día de los Santos Inocentes",
+      "teaser": "Un día cristiano tradicional que conmemora a los niños pequeños ejecutados por el rey Herodes en Belén."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "The Holy Innocents",
+        "type": "Martyrs",
+        "description": "The young children of Bethlehem slain by King Herod in his attempt to eliminate the infant Jesus, honored by the Christian church as the earliest martyrs."
+      },
+      {
+        "name": "St. Anthony of Lérins",
+        "type": "Hermit and Monk",
+        "description": "A 5th-century ascetic who spent much of his life in profound solitude and silence on an island near Lake Como, inspiring many through his dedication to prayer."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Childermas (Feast of the Holy Innocents)",
+        "description": "A traditional Christian day commemorating the young children executed by King Herod in Bethlehem."
+      },
+      {
+        "name": "Día de los Santos Inocentes",
+        "description": "A festive cultural holiday celebrated in Spain and Latin America blending religious remembrance with lighthearted pranks similar to April Fools' Day."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The world must be made safe for democracy.",
+      "author": "Woodrow Wilson",
+      "context": "Woodrow Wilson, the 28th U.S. President who frequently championed global democratic ideals and international diplomacy, was born on December 28, 1856."
+    },
+    "motivationalQuote": {
+      "text": "In the middle of difficulty lies opportunity.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Woodrow Wilson",
+        "description": "American politician and academic who served as the 28th President of the United States and led the nation through World War I.",
+        "year": "1856"
+      },
+      {
+        "name": "John von Neumann",
+        "description": "Hungarian-American mathematician and polymath who made fundamental contributions to quantum mechanics, game theory, and computer architecture.",
+        "year": "1903"
+      },
+      {
+        "name": "Stan Lee",
+        "description": "Legendary American comic book writer, editor, and publisher who co-created iconic superheroes such as Spider-Man, the X-Men, and the Avengers.",
+        "year": "1922"
+      }
+    ],
+    "events": [
+      {
+        "title": "Westminster Abbey Consecrated",
+        "description": "The historic Westminster Abbey was officially consecrated, establishing a cornerstone of British history, architecture, and royal tradition.",
+        "year": "1065"
+      },
+      {
+        "title": "Iowa Achieves Statehood",
+        "description": "Iowa was officially admitted to the United States as the 29th U.S. state, expanding the nation westward.",
+        "year": "1846"
+      },
+      {
+        "title": "Enactment of the Endangered Species Act",
+        "description": "U.S. President Richard Nixon signed the landmark Endangered Species Act into law, providing critical conservation protections for vulnerable wildlife.",
+        "year": "1973"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Childermas (Feast of the Holy Innocents)",
+      "teaser": "A traditional Christian day commemorating the young children executed by King Herod in Bethlehem."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Os Santos Inocentes",
+        "type": "Mártires",
+        "description": "As crianças pequenas de Belém mortas pelo rei Herodes na sua tentativa de eliminar o menino Jesus, honradas pela Igreja cristã como os primeiros mártires."
+      },
+      {
+        "name": "São António de Lérins",
+        "type": "Ermita e Monge",
+        "description": "Um asceta do século V que passou grande parte da sua vida em profunda solidão e silêncio numa ilha perto do Lago Como, inspirando muitos através da sua dedicação à oração."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia dos Santos Inocentes",
+        "description": "Um dia cristão tradicional que comemora as crianças pequenas executadas pelo rei Herodes em Belém."
+      },
+      {
+        "name": "Dia dos Santos Inocentes",
+        "description": "Uma festividade cultural celebrada em Espanha e na América Latina que mistura a lembrança religiosa com partidas leves semelhantes ao Dia das Mentiras."
+      }
+    ],
+    "historicalQuote": {
+      "text": "O mundo deve ser tornado seguro para a democracia.",
+      "author": "Woodrow Wilson",
+      "context": "Woodrow Wilson, o 28.º presidente dos Estados Unidos, que frequentemente defendeu os ideais democráticos globais e a diplomacia internacional, nasceu a 28 de dezembro de 1856."
+    },
+    "motivationalQuote": {
+      "text": "No meio da dificuldade reside a oportunidade.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Woodrow Wilson",
+        "description": "Político e académico americano que serviu como o 28.º Presidente dos Estados Unidos e liderou a nação através da Primeira Guerra Mundial.",
+        "year": "1856"
+      },
+      {
+        "name": "John von Neumann",
+        "description": "Matemático e polímata húngaro-americano que deu contributos fundamentais para a mecânica quântica, a teoria dos jogos e a arquitetura de computadores.",
+        "year": "1903"
+      },
+      {
+        "name": "Stan Lee",
+        "description": "Lendário escritor, editor e publicista de banda desenhada americano que co-criou super-heróis icónicos como o Homem-Aranha, os X-Men e os Vingadores.",
+        "year": "1922"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consagração da Abadia de Westminster",
+        "description": "A histórica Abadía de Westminster foi oficialmente consagrada, estabelecendo uma pedra angular da história, arquitetura e tradição real britânicas.",
+        "year": "1065"
+      },
+      {
+        "title": "Iowa Atinge o Estatuto de Estado",
+        "description": "Iowa foi oficialmente admitido nos Estados Unidos como o 29.º estado norte-americano, expandindo a nação para oeste.",
+        "year": "1846"
+      },
+      {
+        "title": "Promulgação da Lei das Espécies Ameaçadas",
+        "description": "O presidente dos EUA Richard Nixon promulgou a histórica Lei das Espécies Ameaçadas, fornecendo proteções de conservação cruciais para a vida selvagem vulnerável.",
+        "year": "1973"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia dos Santos Inocentes",
+      "teaser": "Um dia cristão tradicional que comemora as crianças pequenas executadas pelo rei Herodes em Belém."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Els Sants Innocents",
+        "type": "Màrtirs",
+        "description": "Els infants de Betlem assassinat pel rei Herodes en el seu intent d'eliminar el Nen Jesús, honrats per l'església cristiana com els primers màrtirs."
+      },
+      {
+        "name": "Sant Antoni de Lérins",
+        "type": "Ermità i Monjo",
+        "description": "Un asceta del segle V que va passar gran part de la seva vida en profunda solitud i silenci en una illa prop del llac de Como, inspirant molts a través de la seva dedicació a la pregaria."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia dels Innocents (Festa dels Sants Innocents)",
+        "description": "Una diada cristiana tradicional que commemora els infants executats pel rei Herodes a Betlem."
+      },
+      {
+        "name": "Dia dels Sants Innocents",
+        "description": "Una festivitat cultural celebrada a Espanya i Llatinoamèrica que combina el record religiós amb bromes lleugeres similars al Dia dels Àngels."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El món s'ha de fer segur per a la democràcia.",
+      "author": "Woodrow Wilson",
+      "context": "Woodrow Wilson, el 28è president dels Estats Units que va defensar freqüentment els ideals democràtics globals i la diplomàcia internacional, va néixer el 28 de desembre de 1856."
+    },
+    "motivationalQuote": {
+      "text": "Enmig de la dificultat hi ha l'oportunitat.",
+      "author": "Albert Einstein"
+    },
+    "births": [
+      {
+        "name": "Woodrow Wilson",
+        "description": "Polític i acadèmic nord-americà que va ser el 28è president dels Estats Units i va liderar la nació durant la Primera Guerra Mundial.",
+        "year": "1856"
+      },
+      {
+        "name": "John von Neumann",
+        "description": "Matemàtic i polígraf hongarès-americà que va fer contribucions fonamentals a la mecànica quàntica, la teoria de jocs i l'arquitectura d'ordinadors.",
+        "year": "1903"
+      },
+      {
+        "name": "Stan Lee",
+        "description": "Llegendari escriptor, editor i editor de còmics nord-americà que va co-crear superherois icònics com Spider-Man, els X-Men i els Avengers.",
+        "year": "1922"
+      }
+    ],
+    "events": [
+      {
+        "title": "Consagració de l'Abadia de Westminster",
+        "description": "La històrica Abadia de Westminster va ser consagrada oficialment, establint una pedra angular de la història, l'arquitectura i la tradició reial britàniques.",
+        "year": "1065"
+      },
+      {
+        "title": "Iowa aconsegueix l'estatut d'estat",
+        "description": "Iowa va ser admesa oficialment als Estats Units com el 29è estat nord-americà, expandint la nació cap a l'oest.",
+        "year": "1846"
+      },
+      {
+        "title": "Promulgació de la Llei d'Espècies en Perill d'Extinció",
+        "description": "El president dels Estats Units Richard Nixon va promulgar la fita històrica de la Llei d'Espècies en Perill d'Extinció, proporcionant proteccions de conservació crítiques per a la fauna vulnerable.",
+        "year": "1973"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia dels Innocents (Festa dels Sants Innocents)",
+      "teaser": "Una diada cristiana tradicional que commemora els infants executats pel rei Herodes a Betlem."
+    }
+  }
+}
