@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-31",
+  "es": {
+    "saints": [
+      {
+        "name": "San Silvestre I",
+        "type": "Papa",
+        "description": "Fue papa desde el año 314 hasta su muerte en el 335, guiando a la Iglesia cristiana durante la época del emperador Constantino, cuando el culto público floreció y se construyeron grandes basílicas."
+      },
+      {
+        "name": "Santa Melania la Joven",
+        "type": "Matrona y Monja",
+        "description": "Una rica aristócrata romana que, junto a su esposo Piniano, renunció a grandes riquezas para dedicar su vida al ascetismo intenso, la oración y la fundación de monasterios."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Nochevieja (Víspera de Año Nuevo)",
+        "description": "El último día del año del calendario gregoriano, celebrado ampliamente en todo el mundo con reuniones festivas, cuentas regresivas y reflexiones sobre el año que termina."
+      },
+      {
+        "name": "Hogmanay",
+        "description": "La palabra escocesa para el último día del año, caracterizada por tradiciones históricas, canciones y la acogida de amigos y extraños con hospitalidad."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La luz está bajo control... y el invento está completo.",
+      "author": "Thomas Edison",
+      "context": "El 31 de diciembre de 1879, Thomas Edison realizó la primera demostración pública de su revolucionario sistema de iluminación eléctrica incandescente en Menlo Park, Nueva Jersey."
+    },
+    "motivationalQuote": {
+      "text": "Deja de enamorarte de tus problemas y enamórate de tus posibilidades.",
+      "author": "Earl Nightingale"
+    },
+    "births": [
+      {
+        "name": "Henri Matisse",
+        "description": "Reconocido artista francés que lideró el movimiento fauvista y es célebre por su fluida maestría en el uso expresivo del color y la forma.",
+        "year": "1869"
+      },
+      {
+        "name": "Sir Anthony Hopkins",
+        "description": "Aclamado actor galés de teatro y cine conocido por sus interpretaciones profundamente poderosas en películas como El silencio de los corderos.",
+        "year": "1937"
+      },
+      {
+        "name": "Sir Ben Kingsley",
+        "description": "Célebre actor inglés elogiado internacionalmente por su icónica interpretación de Mahatma Gandhi, galardonada con el Óscar.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "Demostración pública de iluminación incandescente",
+        "description": "Thomas Edison iluminó Menlo Park con sus prácticas lámparas incandescentes, alumbrando el camino hacia la infraestructura eléctrica moderna.",
+        "year": "1879"
+      },
+      {
+        "title": "Primera celebración de Nochevieja en Times Square",
+        "description": "La ciudad de Nueva York acogió su primera gran celebración pública en Times Square, dando inicio a una perdurable tradición global.",
+        "year": "1904"
+      },
+      {
+        "title": "Conclusión oficial de las hostilidades de la Segunda Guerra Mundial",
+        "description": "El presidente de los Estados Unidos, Harry S. Truman, proclamó formalmente el fin oficial de las hostilidades de la Segunda Guerra Mundial, marcando un paso histórico hacia la paz mundial.",
+        "year": "1946"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Nochevieja (Víspera de Año Nuevo)",
+      "teaser": "El último día del año del calendario gregoriano, celebrado ampliamente en todo el mundo con reuniones festivas, cuentas regresivas y reflexiones sobre el año que termina."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Sylvester I",
+        "type": "Pope",
+        "description": "He served as Pope from 314 until his death in 335, guiding the Christian Church during the era of Emperor Constantine when public worship flourished and major basilicas were built."
+      },
+      {
+        "name": "St. Melania the Younger",
+        "type": "Matron and Nun",
+        "description": "A wealthy Roman noblewoman who, alongside her husband Pinian, renounced great riches to devote her life to intense asceticism, prayer, and founding monasteries."
+      }
+    ],
+    "observances": [
+      {
+        "name": "New Year's Eve (Sylvester Night)",
+        "description": "The final day of the Gregorian calendar year, widely celebrated globally with festive gatherings, countdowns, and reflections on the passing year."
+      },
+      {
+        "name": "Hogmanay",
+        "description": "The Scottish word for the last day of the year, marked by historic traditions, singing, and welcoming friends and strangers with hospitality."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The light is under control... and the invention is complete.",
+      "author": "Thomas Edison",
+      "context": "On December 31, 1879, Thomas Edison gave the first public demonstration of his revolutionary incandescent electric lighting system at Menlo Park, New Jersey."
+    },
+    "motivationalQuote": {
+      "text": "Fall out of love with your problems and fall in love with your possibilities.",
+      "author": "Earl Nightingale"
+    },
+    "births": [
+      {
+        "name": "Henri Matisse",
+        "description": "Renowned French artist who led the Fauvist movement and is celebrated for his fluid mastery of expressive color and form.",
+        "year": "1869"
+      },
+      {
+        "name": "Sir Anthony Hopkins",
+        "description": "Acclaimed Welsh actor of stage and screen known for deeply powerful performances in films like The Silence of the Lambs.",
+        "year": "1937"
+      },
+      {
+        "name": "Sir Ben Kingsley",
+        "description": "Celebrated English actor internationally praised for his iconic, Academy Award-winning portrayal of Mahatma Gandhi.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "Public Demonstration of Incandescent Lighting",
+        "description": "Thomas Edison lit up Menlo Park with his practical incandescent lamps, illuminating a path toward modern electrical infrastructure.",
+        "year": "1879"
+      },
+      {
+        "title": "First New Year's Eve Celebration in Times Square",
+        "description": "New York City hosted its inaugural grand public celebration in Times Square, beginning an enduring global tradition.",
+        "year": "1904"
+      },
+      {
+        "title": "Official Conclusion of World War II Hostilities",
+        "description": "U.S. President Harry S. Truman formally proclaimed the official end of hostilities of World War II, marking a historic step toward global peace.",
+        "year": "1946"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is New Year's Eve (Sylvester Night)",
+      "teaser": "The final day of the Gregorian calendar year, widely celebrated globally with festive gatherings, countdowns, and reflections on the passing year."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Silvestre I",
+        "type": "Papa",
+        "description": "Serviu como Papa de 314 até a sua morte em 335, guiando a Igreja cristã durante a era do imperador Constantino, quando o culto público floresceu e grandes basílicas foram construídas."
+      },
+      {
+        "name": "Santa Melânia, a Jovem",
+        "type": "Matrona e Freira",
+        "description": "Uma rica aristocrata romana que, juntamente com o seu marido Piniano, renunciou a grandes riquezas para dedicar a sua vida ao ascetismo intenso, à oração e à fundação de mosteiros."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Véspera de Ano Novo",
+        "description": "O último dia do ano do calendário gregoriano, amplamente celebrado a nível global com reuniões festivas, contagens decrescentes e reflexões sobre o ano que passa."
+      },
+      {
+        "name": "Hogmanay",
+        "description": "A palavra escocesa para o último dia do ano, marcada por tradições históricas, cantos e a receção de amigos e estranhos com hospitalidade."
+      }
+    ],
+    "historicalQuote": {
+      "text": "A luz está sob controlo... e a invenção está completa.",
+      "author": "Thomas Edison",
+      "context": "A 31 de dezembro de 1879, Thomas Edison deu a primeira demonstração pública do seu revolucionário sistema de iluminação elétrica incandescente em Menlo Park, Nova Jérsia."
+    },
+    "motivationalQuote": {
+      "text": "Deixe de se apaixonar pelos seus problemas e apaixone-se pelas suas possibilidades.",
+      "author": "Earl Nightingale"
+    },
+    "births": [
+      {
+        "name": "Henri Matisse",
+        "description": "Renomado artista francês que liderou o movimento fauvista e é celebrado pela sua fluida maestria da cor e forma expressivas.",
+        "year": "1869"
+      },
+      {
+        "name": "Sir Anthony Hopkins",
+        "description": "Aclamado ator galês de palco e ecrã conhecido pelas suas interpretações profundamente poderosas em filmes como O Silêncio dos Inocentes.",
+        "year": "1937"
+      },
+      {
+        "name": "Sir Ben Kingsley",
+        "description": "Celebrado ator inglês internacionalmente elogiado pela sua icónica interpretação de Mahatma Gandhi, vencedora de um Óscar.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "Demonstração Pública de Iluminação Incandescente",
+        "description": "Thomas Edison iluminou Menlo Park com as suas lâmpadas incandescentes práticas, iluminando o caminho para a infraestrutura elétrica moderna.",
+        "year": "1879"
+      },
+      {
+        "title": "Primeira Celebração de Véspera de Ano Novo na Times Square",
+        "description": "Nova Iorque acolheu a sua primeira grande celebração pública na Times Square, dando início a uma duradoura tradição global.",
+        "year": "1904"
+      },
+      {
+        "title": "Conclusão Oficial das Hostilidades da Segunda Guerra Mundial",
+        "description": "O Presidente dos EUA, Harry S. Truman, proclamou formalmente o fim oficial das hostilidades da Segunda Guerra Mundial, marcando um passo histórico em direção à paz global.",
+        "year": "1946"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Véspera de Ano Novo",
+      "teaser": "O último dia do ano do calendário gregoriano, amplamente celebrado a nível global com reuniões festivas, contagens decrescentes e reflexões sobre o ano que passa."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Silvestre I",
+        "type": "Papa",
+        "description": "Va ser papa des del 314 fins a la seva mort el 335, guiant l'Església cristiana durant l'època de l'emperador Constantí, quan el culte públic va florir i es van construir grans basíliques."
+      },
+      {
+        "name": "Santa Melània la Jove",
+        "type": "Matrona i monja",
+        "description": "Una rica noble romana que, juntament amb el seu marit Pinià, va renunciar a grans riqueses per dedicar la seva vida a l'ascetisme intens, a la pregària i a la fundació de monestirs."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Cap d'Any (Nit de Sant Silvestre)",
+        "description": "L'últim dia de l'any del calendari gregorià, celebrat àmpliament a tot el món amb reunions festives, comptes enrere i reflexions sobre l'any que s'acaba."
+      },
+      {
+        "name": "Hogmanay",
+        "description": "La paraula escocesa per al darrer dia de l'any, marcada per tradicions històriques, cançons i l'acollida d'amics i desconeguts amb hospitalitat."
+      }
+    ],
+    "historicalQuote": {
+      "text": "La llum està sota control... i la invenció està completada.",
+      "author": "Thomas Edison",
+      "context": "El 31 de desembre de 1879, Thomas Edison va fer la primera demostració pública del seu revolucionari sistema d'enllumenat elèctric incandescent a Menlo Park, Nova Jersey."
+    },
+    "motivationalQuote": {
+      "text": "Deixeu d'enamorar-vos dels vostres problemes i enamoreu-vos de les vostres possibilitats.",
+      "author": "Earl Nightingale"
+    },
+    "births": [
+      {
+        "name": "Henri Matisse",
+        "description": "Reconegut artista francès que va liderar el moviment fauvista i és cèlebre pel seu domini fluid del color i la forma expressius.",
+        "year": "1869"
+      },
+      {
+        "name": "Sir Anthony Hopkins",
+        "description": "Aclamat actor gal·lès de teatre i cinema conegut per interpretacions profundament poderoses en pel·lícules com El silenci dels agnis.",
+        "year": "1937"
+      },
+      {
+        "name": "Sir Ben Kingsley",
+        "description": "Celebrat actor anglès elogiat internacionalment pel seu paper icònic i guardonat amb un premi Oscar de Mahatma Gandhi.",
+        "year": "1943"
+      }
+    ],
+    "events": [
+      {
+        "title": "Demostració pública d'enllumenat incandescent",
+        "description": "Thomas Edison va il·luminar Menlo Park amb les seves làmpades incandescents pràctiques, il·luminant el camí cap a la infraestructura elèctrica moderna.",
+        "year": "1879"
+      },
+      {
+        "title": "Primera celebració de Cap d'Any a Times Square",
+        "description": "La ciutat de Nova York va acollir la seva gran celebració pública inaugural a Times Square, iniciant una tradició global perdurable.",
+        "year": "1904"
+      },
+      {
+        "title": "Conclusió oficial de les hostilitats de la Segona Guerra Mundial",
+        "description": "El president dels Estats Units Harry S. Truman va proclamar formalment el final oficial de les hostilitats de la Segona Guerra Mundial, marcant un pas històric cap a la pau global.",
+        "year": "1946"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Cap d'Any (Nit de Sant Silvestre)",
+      "teaser": "L'últim dia de l'any del calendari gregorià, celebrat àmpliament a tot el món amb reunions festives, comptes enrere i reflexions sobre l'any que s'acaba."
+    }
+  }
+}
