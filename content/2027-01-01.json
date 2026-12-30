@@ -1,0 +1,251 @@
+{
+  "date": "2027-01-01",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa María, Madre de Dios",
+        "type": "Solemnidad",
+        "description": "La principal festividad que celebra a María en su calidad de Madre de Jesucristo, verdadero Dios y verdadero hombre, afirmando la doctrina central de la Encarnación."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Año Nuevo",
+        "description": "El primer día del año calendario en el calendario gregoriano, celebrado ampliamente a nivel mundial con festividades culturales y propósitos para el futuro."
+      },
+      {
+        "name": "Jornada Mundial de la Paz",
+        "description": "Una festividad de la Iglesia Católica dedicada a la paz universal, instituida por el Papa Pablo VI y celebrada anualmente el 1 de enero."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Un solo pueblo, un solo destino.",
+      "author": "Proclamación de la Federación de Australia",
+      "context": "Este lema se mostró con orgullo durante los fuegos artificiales y las celebraciones en Sídney el 1 de enero de 1901, marcando el momento exacto en que las seis colonias se unieron en la Mancomunidad de Australia."
+    },
+    "motivationalQuote": {
+      "text": "Escribe en tu corazón que cada día es el mejor día del año.",
+      "author": "Ralph Waldo Emerson"
+    },
+    "births": [
+      {
+        "name": "Paul Revere",
+        "description": "Renombrado platero y patriota estadounidense de la Revolución americana, famoso por su histórica cabalgata nocturna para advertir a las milicias coloniales.",
+        "year": "1735"
+      },
+      {
+        "name": "Satyendra Nath Bose",
+        "description": "Brillante físico y matemático indio cuyo trabajo fundamental sobre la estadística cuántica condujo al descubrimiento del condensado de Bose-Einstein.",
+        "year": "1894"
+      },
+      {
+        "name": "J. D. Salinger",
+        "description": "Influyente novelista estadounidense mejor conocido por su icónica obra maestra de la posguerra, El guardián entre el centeno.",
+        "year": "1919"
+      }
+    ],
+    "events": [
+      {
+        "title": "El nacimiento de la Federación Australiana",
+        "description": "La Constitución de Australia entró oficialmente en vigor, uniendo con éxito seis colonias separadas en una sola mancomunidad autónoma en paz.",
+        "year": "1901"
+      },
+      {
+        "title": "Presentación de la pulidora de hielo Zamboni",
+        "description": "La revolucionaria máquina de mantenimiento de hielo de Frank Zamboni hizo su histórico debut en la NHL durante un partido de los Boston Bruins, transformando el mantenimiento del hielo para siempre.",
+        "year": "1954"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Año Nuevo",
+      "teaser": "El primer día del año calendario en el calendario gregoriano, celebrado ampliamente a nivel mundial con festividades culturales y propósitos para el futuro."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "The Blessed Virgin Mary, Mother of God",
+        "type": "Solemnity",
+        "description": "The principal feast celebrating Mary in her capacity as the Mother of Jesus Christ, true God and true man, affirming the central doctrine of the Incarnation."
+      }
+    ],
+    "observances": [
+      {
+        "name": "New Year's Day",
+        "description": "The first day of the calendar year in the Gregorian calendar, widely celebrated globally with cultural festivities and resolutions for the future."
+      },
+      {
+        "name": "World Day of Peace",
+        "description": "A feast day of the Catholic Church dedicated to universal peace, instituted by Pope Paul VI and celebrated annually on January 1."
+      }
+    ],
+    "historicalQuote": {
+      "text": "One people, one destiny.",
+      "author": "Federation of Australia Proclamation",
+      "context": "This motto was proudly displayed during the fireworks and celebrations in Sydney on January 1, 1901, marking the exact moment the six colonies united into the Commonwealth of Australia."
+    },
+    "motivationalQuote": {
+      "text": "Write it on your heart that every day is the best day in the year.",
+      "author": "Ralph Waldo Emerson"
+    },
+    "births": [
+      {
+        "name": "Paul Revere",
+        "description": "Renowned American silversmith and patriot of the American Revolution, famous for his historic midnight ride warning colonial militias.",
+        "year": "1735"
+      },
+      {
+        "name": "Satyendra Nath Bose",
+        "description": "Brilliant Indian physicist and mathematician whose foundational work on quantum statistics led to the discovery of the Bose-Einstein condensate.",
+        "year": "1894"
+      },
+      {
+        "name": "J. D. Salinger",
+        "description": "Influential American novelist best known for his iconic post-war masterpiece, The Catcher in the Rye.",
+        "year": "1919"
+      }
+    ],
+    "events": [
+      {
+        "title": "The Birth of the Australian Federation",
+        "description": "The Constitution of Australia officially went into effect, successfully uniting six separate colonies into a single self-governing commonwealth in peace.",
+        "year": "1901"
+      },
+      {
+        "title": "Introduction of the Zamboni Ice Resurfacer",
+        "description": "Frank Zamboni's revolutionary ice resurfacing machine made its historic NHL debut during a Boston Bruins game, transforming ice maintenance forever.",
+        "year": "1954"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is New Year's Day",
+      "teaser": "The first day of the calendar year in the Gregorian calendar, widely celebrated globally with cultural festivities and resolutions for the future."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "A Santíssima Virgem Maria, Mãe de Deus",
+        "type": "Solenidade",
+        "description": "A principal festa que celebra Maria na sua qualidade de Mãe de Jesus Cristo, verdadeiro Deus e verdadeiro homem, afirmando a doutrina central da Encarnação."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia de Ano Novo",
+        "description": "O primeiro dia do ano civil no calendário gregoriano, amplamente comemorado a nível global com festividades culturais e resoluções para o futuro."
+      },
+      {
+        "name": "Dia Mundial da Paz",
+        "description": "Uma festa litúrgica da Igreja Católica dedicada à paz universal, instituída pelo Papa Paulo VI e celebrada anualmente a 1 de janeiro."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Um povo, um destino.",
+      "author": "Proclamação da Federação da Austrália",
+      "context": "Este lema foi orgulhosamente exibido durante os fogo-de-artifício e celebrações em Sydney a 1 de janeiro de 1901, marcando o momento exato em que as seis colónias se uniram na Comunidade da Austrália."
+    },
+    "motivationalQuote": {
+      "text": "Escreve no teu coração que cada dia é o melhor dia do ano.",
+      "author": "Ralph Waldo Emerson"
+    },
+    "births": [
+      {
+        "name": "Paul Revere",
+        "description": "Renomado ourives e patriota americano da Revolução Americana, famoso pela sua histórica cavalgada da meia-noite para alertar as milícias coloniais.",
+        "year": "1735"
+      },
+      {
+        "name": "Satyendra Nath Bose",
+        "description": "Brilhante físico e matemático indiano cujo trabalho fundamental sobre estatística quântica levou à descoberta do condensado de Bose-Einstein.",
+        "year": "1894"
+      },
+      {
+        "name": "J. D. Salinger",
+        "description": "Influyente romancista americano mais conhecido pela sua emblemática obra-prima do pós-guerra, À Espera no Centeio.",
+        "year": "1919"
+      }
+    ],
+    "events": [
+      {
+        "title": "O Nascimento da Federação Australiana",
+        "description": "A Constituição da Austrália entrou oficialmente em vigor, unindo com sucesso seis colónias separadas numa única comunidade autónoma em paz.",
+        "year": "1901"
+      },
+      {
+        "title": "Apresentação da Alisa-gelo Zamboni",
+        "description": "A revolucionária máquina de nivelamento de gelo de Frank Zamboni fez a sua estreia histórica na NHL durante um jogo dos Boston Bruins, transformando para sempre a manutenção do gelo.",
+        "year": "1954"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia de Ano Novo",
+      "teaser": "O primeiro dia do ano civil no calendário gregoriano, amplamente comemorado a nível global com festividades culturais e resoluções para o futuro."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "La benaurada Verge Maria, Mare de Déu",
+        "type": "Solemnitat",
+        "description": "La festa principal que celebra Maria en la seva condició de Mare de Jesucrist, veritable Déu i veritable home, afirmant la doctrina central de la Incarnació."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Any Nou",
+        "description": "El primer dia de l'any natural del calendari gregorià, celebrat àmpliament a tot el món amb festivitats culturals i propòsits de futur."
+      },
+      {
+        "name": "Jornada Mundial de la Pau",
+        "description": "Una festivitat de l'Església Catòlica dedicada a la pau universal, instituïda pel papa Pau VI i celebrada anualment l'1 de gener."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Un sol poble, un sol destí.",
+      "author": "Proclamació de la Federació d'Austràlia",
+      "context": "Aquest lema es va mostrar amb orgull durant els focs artificials i les celebracions a Sydney l'1 de gener de 1901, marcant el moment exacte en què les sis colònies es van unir en la Mancomunitat d'Austràlia."
+    },
+    "motivationalQuote": {
+      "text": "Escriu en el teu cor que cada dia és el millor dia de l'any.",
+      "author": "Ralph Waldo Emerson"
+    },
+    "births": [
+      {
+        "name": "Paul Revere",
+        "description": "Reconegut argenter i patriota nord-americà de la Revolució Americana, famós pel seu històric cavalcada a mitjanit avisant les milícies colonials.",
+        "year": "1735"
+      },
+      {
+        "name": "Satyendra Nath Bose",
+        "description": "Brillant físic i matemàtic indi el treball fonamental del qual sobre l'estadística quàntica va portar al descobriment del condensat de Bose-Einstein.",
+        "year": "1894"
+      },
+      {
+        "name": "J. D. Salinger",
+        "description": "Influenment novel·lista nord-americà conegut principalment per la seva emblemàtica obra mestra de postguerra, El vigilant en el camp de sègol.",
+        "year": "1919"
+      }
+    ],
+    "events": [
+      {
+        "title": "El naixement de la Federació Australiana",
+        "description": "La Constitució d'Austràlia va entrar oficialment en vigor, unint amb èxit sis colònies separades en una sola mancomunitat autogobernada en pau.",
+        "year": "1901"
+      },
+      {
+        "title": "Introducció de la polidora de gel Zamboni",
+        "description": "La revolucionària màquina allisadora de gel de Frank Zamboni va fer el seu debut històric a la NHL durant un partit dels Boston Bruins, transformant el manteniment del gel per sempre.",
+        "year": "1954"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Any Nou",
+      "teaser": "El primer dia de l'any natural del calendari gregorià, celebrat àmpliament a tot el món amb festivitats culturals i propòsits de futur."
+    }
+  }
+}
