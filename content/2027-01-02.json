@@ -1,0 +1,255 @@
+{
+  "date": "2027-01-02",
+  "es": {
+    "saints": [
+      {
+        "name": "San Basilio Magno",
+        "type": "Obispo y Doctor de la Iglesia",
+        "description": "Influyente obispo de Cesarea del siglo IV que defendió el Credo Niceno, promovió el monacato y estableció grandes instituciones de caridad para los pobres."
+      },
+      {
+        "name": "San Gregorio Nacianceno",
+        "type": "Obispo y Doctor de la Iglesia",
+        "description": "Brillante teólogo y amigo cercano de Basilio que desempeñó un papel vital en la definición de la doctrina cristiana de la Trinidad."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Nacional de la Ciencia Ficción",
+        "description": "Una festividad informal celebrada en los Estados Unidos en la fecha de nacimiento del visionario autor Isaac Asimov para honrar el género de la ciencia ficción."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Las historias individuales de ciencia ficción pueden parecer tan triviales como siempre para los críticos y filósofos más ciegos de hoy, pero el núcleo de la ciencia ficción es crucial para nuestra salvación en la Tierra.",
+      "author": "Isaac Asimov",
+      "context": "Isaac Asimov nació el 2 de enero de 1920 y creció hasta convertirse en uno de los escritores de ciencia ficción y bioquímicos más prolíficos y celebrados de la historia."
+    },
+    "motivationalQuote": {
+      "text": "La mayor arma contra el estrés es nuestra capacidad para elegir un pensamiento en lugar de otro.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Isaac Asimov",
+        "description": "Renombrado autor y bioquímico estadounidense famoso por sus obras de ciencia ficción, incluyendo la serie de la Fundación y Yo, robot.",
+        "year": "1920"
+      },
+      {
+        "name": "Rudolf Clausius",
+        "description": "Físico y matemático alemán que formuló la segunda ley de la termodinámica e hizo contribuciones fundamentales a la ciencia del calor.",
+        "year": "1822"
+      },
+      {
+        "name": "Cuba Gooding Jr.",
+        "description": "Aclamado actor estadounidense que ganó el Óscar al mejor actor de reparto por su inolvidable papel en Jerry Maguire.",
+        "year": "1968"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratificación de la Constitución de EE. UU. por Georgia",
+        "description": "Georgia ratificó oficialmente la Constitución de los Estados Unidos, convirtiéndose en el cuarto estado en unirse a la recién formada unión americana.",
+        "year": "1788"
+      },
+      {
+        "title": "Canadá y Estados Unidos preservan las cataratas del Niágara",
+        "description": "Canadá y los Estados Unidos alcanzaron un acuerdo conjunto histórico sobre un plan coordinado para preservar y proteger la belleza natural de las cataratas del Niágara.",
+        "year": "1929"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Nacional de la Ciencia Ficción",
+      "teaser": "Una festividad informal celebrada en los Estados Unidos en la fecha de nacimiento del visionario autor Isaac Asimov para honrar el género de la ciencia ficción."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Basil the Great",
+        "type": "Bishop and Doctor of the Church",
+        "description": "An influential 4th-century bishop of Caesarea who defended the Nicene Creed, championed monasticism, and established massive charitable institutions for the poor."
+      },
+      {
+        "name": "St. Gregory Nazianzen",
+        "type": "Bishop and Doctor of the Church",
+        "description": "A brilliant theologian and close friend of Basil who played a vital role in defining the Christian doctrine of the Trinity."
+      }
+    ],
+    "observances": [
+      {
+        "name": "National Science Fiction Day",
+        "description": "An informal holiday celebrated in the United States on the birth date of visionary author Isaac Asimov to honor the genre of science fiction."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Individual science fiction stories may seem as trivial as ever to the blinder critics and philosophers of today, but the core of science fiction is crucial to our salvation on Earth.",
+      "author": "Isaac Asimov",
+      "context": "Isaac Asimov was born on January 2, 1920, and grew up to become one of the most prolific and celebrated science fiction writers and biochemists in history."
+    },
+    "motivationalQuote": {
+      "text": "The greatest weapon against stress is our ability to choose one thought over another.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Isaac Asimov",
+        "description": "Renowned American author and biochemist famous for his works of science fiction, including the Foundation series and I, Robot.",
+        "year": "1920"
+      },
+      {
+        "name": "Rudolf Clausius",
+        "description": "German physicist and mathematician who formulated the second law of thermodynamics and made foundational contributions to the science of heat.",
+        "year": "1822"
+      },
+      {
+        "name": "Cuba Gooding Jr.",
+        "description": "Acclaimed American actor who won the Academy Award for Best Supporting Actor for his unforgettable role in Jerry Maguire.",
+        "year": "1968"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratification of the U.S. Constitution by Georgia",
+        "description": "Georgia officially ratified the United States Constitution, becoming the fourth state to join the newly formed American union.",
+        "year": "1788"
+      },
+      {
+        "title": "Canada and United States Preserve Niagara Falls",
+        "description": "Canada and the United States reached a historic joint agreement on a coordinated plan to preserve and protect the natural beauty of Niagara Falls.",
+        "year": "1929"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is National Science Fiction Day",
+      "teaser": "An informal holiday celebrated in the United States on the birth date of visionary author Isaac Asimov to honor the genre of science fiction."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "São Basílio Magno",
+        "type": "Bispo e Doutor da Igreja",
+        "description": "Um influente bispo de Cesareia do século IV que defendeu o Credo Niceno, defendeu o monasticismo e estabeleceu grandes instituições de caridade para os pobres."
+      },
+      {
+        "name": "São Gregório Nazianzeno",
+        "type": "Bispo e Doutor da Igreja",
+        "description": "Um teólogo brilhante e amigo íntimo de Basílio que desempenhou um papel vital na definição da doutrina cristã da Trindade."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Nacional da Ficção Científica",
+        "description": "Um feriado informal celebrado nos Estados Unidos na data de nascimento do autor visionário Isaac Asimov para homenagear o gênero da ficção científica."
+      }
+    ],
+    "historicalQuote": {
+      "text": "As histórias individuais de ficção científica podem parecer tão triviais quanto sempre para os críticos e filósofos mais cegos de hoje, mas o núcleo da ficção científica é crucial para a nossa salvação na Terra.",
+      "author": "Isaac Asimov",
+      "context": "Isaac Asimov nasceu em 2 de janeiro de 1920 e cresceu para se tornar um dos escritores de ficção científica e bioquímicos mais prolíficos e celebrados da história."
+    },
+    "motivationalQuote": {
+      "text": "A maior arma contra o estresse é a nossa capacidade de escolher um pensamento em vez de outro.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Isaac Asimov",
+        "description": "Renomado autor e bioquímico americano famoso por suas obras de ficção científica, incluindo a série Fundação e Eu, Robô.",
+        "year": "1920"
+      },
+      {
+        "name": "Rudolf Clausius",
+        "description": "Físico e matemático alemão que formulou a segunda lei da termodinâmica e fez contribuições fundamentais para a ciência do calor.",
+        "year": "1822"
+      },
+      {
+        "name": "Cuba Gooding Jr.",
+        "description": "Aclamado ator americano que ganhou o Oscar de Melhor Ator Coadjuvante por seu papel inesquecível em Jerry Maguire.",
+        "year": "1968"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratificação da Constituição dos EUA pela Geórgia",
+        "description": "A Geórgia ratificou oficialmente a Constituição dos Estados Unidos, tornando-se o quarto estado a se juntar à recém-formada união americana.",
+        "year": "1788"
+      },
+      {
+        "title": "Canadá e Estados Unidos preservam as Cataratas do Niágara",
+        "description": "O Canadá e os Estados Unidos alcançaram um acordo conjunto histórico sobre um plano coordenado para preservar e proteger a beleza natural das Cataratas do Niágara.",
+        "year": "1929"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Nacional da Ficção Científica",
+      "teaser": "Um feriado informal celebrado nos Estados Unidos na data de nascimento do autor visionário Isaac Asimov para homenagear o gênero da ficção científica."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Sant Basili el Gran",
+        "type": "Bisbe i Doctor de l'Església",
+        "description": "Un influent bisbe de Cesarea del segle IV que va defensar el Credo de Nicea, va promoure el monaquisme i va establir grans institucions benèfiques per als pobres."
+      },
+      {
+        "name": "Sant Gregori Nazianzè",
+        "type": "Bisbe i Doctor de l'Església",
+        "description": "Un brillant teòleg i amic íntim de Basili que va jugar un paper vital en la definició de la doctrina cristiana de la Trinitat."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Nacional de la Ciència-Ficció",
+        "description": "Una festivitat informal celebrada als Estats Units en la data de naixement de l'autor visionari Isaac Asimov per retre homenatge al gènere de la ciència-ficció."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Les històries individuals de ciència-ficció poden semblar tan trivials com sempre als crítics i filòsofs més cecs d'avui dia, però el nucli de la ciència-ficció és crucial per a la nostra salvació a la Terra.",
+      "author": "Isaac Asimov",
+      "context": "Isaac Asimov va néixer el 2 de gener de 1920 i va créixer fins a convertir-se en un dels escriptors de ciència-ficció i bioquímics més prolífics i celebrats de la història."
+    },
+    "motivationalQuote": {
+      "text": "La arma més gran contra l'estrès és la nostra capacitat de triar un pensament en lloc d'un altre.",
+      "author": "William James"
+    },
+    "births": [
+      {
+        "name": "Isaac Asimov",
+        "description": "Reconegut autor i bioquímic nord-americà famós per les seves obres de ciència-ficció, incloent-hi la sèrie de la Fundació i Jo, robot.",
+        "year": "1920"
+      },
+      {
+        "name": "Rudolf Clausius",
+        "description": "Físic i matemàtic alemany que va formular la segona llei de la termodinàmica i va fer contribucions fonamentals a la ciència de la calor.",
+        "year": "1822"
+      },
+      {
+        "name": "Cuba Gooding Jr.",
+        "description": "Aclamat actor nord-americà que va guanyar l'Oscar al millor actor secundari pel seu paper inoblidable a Jerry Maguire.",
+        "year": "1968"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ratificació de la Constitució dels EUA per part de Geòrgia",
+        "description": "Geòrgia va ratificar oficialment la Constitució dels Estats Units, convertint-se en el quart estat a unir-se a la recent creada unió americana.",
+        "year": "1788"
+      },
+      {
+        "title": "El Canadà i els Estats Units preserven les cataractes del Niàgara",
+        "description": "El Canadà i els Estats Units van arribar a un acord conjunt històric sobre un pla coordinat per preservar i protegir la bellesa natural de les cataractes del Niàgara.",
+        "year": "1929"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Nacional de la Ciència-Ficció",
+      "teaser": "Una festivitat informal celebrada als Estats Units en la data de naixement de l'autor visionari Isaac Asimov per retre homenatge al gènere de la ciència-ficció."
+    }
+  }
+}
