@@ -1,0 +1,255 @@
+{
+  "date": "2027-01-03",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa Genoveva",
+        "type": "Virgen y Patrona",
+        "description": "Valiente religiosa de la Galia que dedicó su vida a Dios a temprana edad y que, según la tradición, utilizó la oración y un liderazgo firme para ayudar a proteger París de las fuerzas invasoras."
+      },
+      {
+        "name": "Santísimo Nombre de Jesús",
+        "type": "Solemnidad",
+        "description": "Celebración litúrgica que honra el santo y reverenciado nombre de Jesús, enfatizando su profundo significado y gracia en la fe cristiana."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día del Festival del Sueño",
+        "description": "Una festividad no oficial y alegre dedicada a ponerse al día con el descanso y la relajación tras la ajetreada temporada navideña."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El mundo no está dividido entre buenas y malas personas. Todos tenemos luz y oscuridad en nuestro interior. Lo que importa es la parte por la que decidimos actuar. Eso es lo que realmente somos.",
+      "author": "J.R.R. Tolkien",
+      "context": "El legendario autor y filólogo J.R.R. Tolkien, creador de la Tierra Media, nació el 3 de enero de 1892."
+    },
+    "motivationalQuote": {
+      "text": "Es durante nuestros momentos más oscuros cuando debemos concentrarnos para ver la luz.",
+      "author": "Aristóteles"
+    },
+    "births": [
+      {
+        "name": "J.R.R. Tolkien",
+        "description": "Renombrado escritor, poeta y profesor universitario inglés, conocido principalmente por ser el autor de clásicos de la alta fantasía como 'El hobbit' y 'El Señor de los Anillos'.",
+        "year": "1892"
+      },
+      {
+        "name": "Cicerón",
+        "description": "Estadista, orador y filósofo romano cuyos extensos escritos influyeron profundamente en la filosofía, la retórica y la teoría política occidentales.",
+        "year": "-0106"
+      },
+      {
+        "name": "Greta Thunberg",
+        "description": "Prominente activista ambiental sueca reconocida mundialmente por desafiar a los líderes mundiales a tomar medidas inmediatas y decisivas contra el cambio climático.",
+        "year": "2003"
+      }
+    ],
+    "events": [
+      {
+        "title": "Admisión de Alaska como el 49.º estado de EE. UU.",
+        "description": "El presidente Dwight D. Eisenhower firmó una proclamación admitiendo oficialmente a Alaska en la Unión como el 49.º estado de EE. UU., ampliando la frontera norte de la nación.",
+        "year": "1959"
+      },
+      {
+        "title": "Primer alunizaje suave en la cara oculta de la Luna",
+        "description": "La sonda espacial china Chang'e 4 logró con éxito el histórico primer alunizaje suave en la cara oculta de la Luna, impulsando la exploración espacial y la investigación lunar.",
+        "year": "2019"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día del Festival del Sueño",
+      "teaser": "Una festividad no oficial y alegre dedicada a ponerse al día con el descanso y la relajación tras la ajetreada temporada navideña."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "Saint Genevieve",
+        "type": "Virgin and Patron Saint",
+        "description": "A courageous religious woman from Gaul who dedicated her life to God at an early age and famously used prayer and steadfast leadership to help protect Paris from invading forces."
+      },
+      {
+        "name": "The Most Holy Name of Jesus",
+        "type": "Solemn Feast",
+        "description": "A liturgical celebration honoring the holy and revered name of Jesus, emphasizing its profound significance and grace in Christian faith."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Festival of Sleep Day",
+        "description": "A lighthearted unofficial holiday dedicated to catching up on rest and relaxation following the busy holiday season."
+      }
+    ],
+    "historicalQuote": {
+      "text": "The world is not divided into good people and bad people. We all have both light and dark inside us. What matters is the part we choose to act on. That's who we really are.",
+      "author": "J.R.R. Tolkien",
+      "context": "The legendary author and philologist J.R.R. Tolkien, creator of Middle-earth, was born on January 3, 1892."
+    },
+    "motivationalQuote": {
+      "text": "It is during our darkest moments that we must focus to see the light.",
+      "author": "Aristotle"
+    },
+    "births": [
+      {
+        "name": "J.R.R. Tolkien",
+        "description": "Renowned English writer, poet, and university professor best known for authoring high-fantasy classics such as 'The Hobbit' and 'The Lord of the Rings'.",
+        "year": "1892"
+      },
+      {
+        "name": "Cicero",
+        "description": "Roman statesman, orator, and philosopher whose extensive writings heavily influenced Western philosophy, rhetoric, and political theory.",
+        "year": "-0106"
+      },
+      {
+        "name": "Greta Thunberg",
+        "description": "Prominent Swedish environmental activist recognized globally for challenging world leaders to take immediate, decisive action against climate change.",
+        "year": "2003"
+      }
+    ],
+    "events": [
+      {
+        "title": "Admission of Alaska as the 49th U.S. State",
+        "description": "President Dwight D. Eisenhower signed a proclamation officially admitting Alaska into the Union as the 49th U.S. state, expanding the nation's northern frontier.",
+        "year": "1959"
+      },
+      {
+        "title": "First Soft Landing on the Far Side of the Moon",
+        "description": "The Chinese spacecraft Chang'e 4 successfully achieved the historic first-ever soft landing on the far side of the Moon, advancing space exploration and lunar research.",
+        "year": "2019"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is Festival of Sleep Day",
+      "teaser": "A lighthearted unofficial holiday dedicated to catching up on rest and relaxation following the busy holiday season."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santa Genoveva",
+        "type": "Virgem e Padroeira",
+        "description": "Uma corajosa mulher religiosa da Gália que dedicou sua vida a Deus desde cedo e que, de forma célebre, usou a oração e uma liderança firme para ajudar a proteger Paris contra forças invasoras."
+      },
+      {
+        "name": "Santíssimo Nome de Jesus",
+        "type": "Solenidade",
+        "description": "Uma celebração litúrgica em honra ao santo e venerado nome de Jesus, enfatizando seu profundo significado e graça na fé cristã."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia do Festival do Sono",
+        "description": "Um feriado informal e descontraído dedicado a colocar o descanso e o relaxamento em dia após a agitada temporada de festas."
+      }
+    ],
+    "historicalQuote": {
+      "text": "O mundo não está dividido entre pessoas boas e pessoas más. Todos nós temos luz e trevas dentro de nós. O que importa é a parte sobre a qual escolhemos agir. É isso que realmente somos.",
+      "author": "J.R.R. Tolkien",
+      "context": "O lendário autor e filólogo J.R.R. Tolkien, criador da Terra-média, nasceu em 3 de janeiro de 1892."
+    },
+    "motivationalQuote": {
+      "text": "É durante os nossos momentos mais sombrios que devemos nos concentrar para ver a luz.",
+      "author": "Aristóteles"
+    },
+    "births": [
+      {
+        "name": "J.R.R. Tolkien",
+        "description": "Renomado escritor, poeta e professor universitário inglês, mais conhecido por ser o autor de clássicos da alta fantasia como 'O Hobbit' e 'O Senhor dos Anéis'.",
+        "year": "1892"
+      },
+      {
+        "name": "Cícero",
+        "description": "Estadista, orador e filósofo romano cujos extensos escritos influenciaram fortemente a filosofia, a retórica e a teoria política ocidentais.",
+        "year": "-0106"
+      },
+      {
+        "name": "Greta Thunberg",
+        "description": "Proeminente ativista ambiental sueca reconhecida globalmente por desafiar líderes mundiais a tomarem ações imediatas e decisivas contra as mudanças climáticas.",
+        "year": "2003"
+      }
+    ],
+    "events": [
+      {
+        "title": "Admissão do Alasca como o 49º estado dos EUA",
+        "description": "O presidente Dwight D. Eisenhower assinou uma proclamação admitindo oficialmente o Alasca na União como o 49º estado americano, expandindo a fronteira norte da nação.",
+        "year": "1959"
+      },
+      {
+        "title": "Primeiro pouso suave no lado oculto da Lua",
+        "description": "A espaçonave chinesa Chang'e 4 realizou com sucesso o primeiro pouso suave da história no lado oculto da Lua, avançando na exploração espacial e na pesquisa lunar.",
+        "year": "2019"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia do Festival do Sono",
+      "teaser": "Um feriado informal e descontraído dedicado a colocar o descanso e o relaxamento em dia após a agitada temporada de festas."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santa Genoveva",
+        "type": "Verge i patrona",
+        "description": "Una valenta dona religiosa de la Gàl·lia que va dedicar la seva vida a Déu a una edat jove i que és cèlebre per haver utilitzat la pregària i un lideratge ferm per ajudar a protegir París de les forces invasores."
+      },
+      {
+        "name": "El Santíssim Nom de Jesús",
+        "type": "Festa solemne",
+        "description": "Una celebració litúrgica que honra el sant i venerat nom de Jesús, subratllant la seva profunda importància i gràcia en la fe cristiana."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia del Festival del Somni",
+        "description": "Una festivitat no oficial i desenfadada dedicada a recuperar el descans i la relaxació després de la atrafegada temporada de festes."
+      }
+    ],
+    "historicalQuote": {
+      "text": "El món no està dividit entre bona gent i mala gent. Tots portem llum i foscor a dins. El que importa és la part en la qual triem actuar. Això és qui som realment.",
+      "author": "J.R.R. Tolkien",
+      "context": "El llegendari escriptor i filòleg J.R.R. Tolkien, creador de la Terra Mitjana, va néixer el 3 de gener de 1892."
+    },
+    "motivationalQuote": {
+      "text": "És durant els nostres moments més foscos que hem de concentrar-nos per veure la llum.",
+      "author": "Aristòtil"
+    },
+    "births": [
+      {
+        "name": "J.R.R. Tolkien",
+        "description": "Renombreu escriptor, poeta i professor universitari anglès, conegut sobretot per ser l'autor de clàssics de la fantasia èpica com 'El hòbit' i 'El Senyor dels Anells'.",
+        "year": "1892"
+      },
+      {
+        "name": "Ciceró",
+        "description": "Estista, orador i filòsof romà els extensos escrits del qual van influir profundament en la filosofia, la retòrica i la teoria política occidentals.",
+        "year": "-0106"
+      },
+      {
+        "name": "Greta Thunberg",
+        "description": "Prominent activista mediambiental sueca reconeguda mundialment per desafiar els líders mundials a prendre accions immediates i decisives contra el canvi climàtic.",
+        "year": "2003"
+      }
+    ],
+    "events": [
+      {
+        "title": "Admissió d'Alaska com a 49è estat dels EUA",
+        "description": "El president Dwight D. Eisenhower va signar una proclamació per la qual s'admetia oficialment Alaska a la Unió com el 49è estat dels EUA, ampliant la frontera septentrional de la nació.",
+        "year": "1959"
+      },
+      {
+        "title": "Primer aterratge suau a la cara oculta de la Lluna",
+        "description": "La nau espacial xinesa Chang'e 4 va aconseguir amb èxit el primer aterratge suau històric a la cara oculta de la Lluna, fent avançar l'exploració espacial i la recerca lunar.",
+        "year": "2019"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia del Festival del Somni",
+      "teaser": "Una festivitat no oficial i desenfadada dedicada a recuperar el descans i la relaxació després de la atrafegada temporada de festes."
+    }
+  }
+}
