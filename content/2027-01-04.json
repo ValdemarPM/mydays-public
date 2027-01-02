@@ -1,0 +1,255 @@
+{
+  "date": "2027-01-04",
+  "es": {
+    "saints": [
+      {
+        "name": "Santa Isabel Ana Seton",
+        "type": "Religiosa y Fundadora",
+        "description": "La primera nacida en los Estados Unidos en ser canonizada por la Iglesia Católica; fundó las Hermanas de la Caridad y estableció el primer sistema escolar parroquial católico en América."
+      },
+      {
+        "name": "San Nicéforo el Leproso",
+        "type": "Monje y Confesante",
+        "description": "Asceta ortodoxo griego del siglo XX conocido por su profunda paciencia espiritual, su inmensa alegría interior y sus dones milagrosos mientras vivía en un leprosario."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Día Mundial del Braille",
+        "description": "Día internacional reconocido por las Naciones Unidas para crear conciencia sobre la importancia del braille como medio de comunicación para la plena realización de los derechos humanos de las personas ciegas y con discapacidad visual."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Si he logrado ver más lejos, ha sido por subir a hombros de gigantes.",
+      "author": "Sir Isaac Newton",
+      "context": "Sir Isaac Newton, uno de los científicos más influyentes de la historia y líder de la revolución científica, nació el 4 de enero de 1643."
+    },
+    "motivationalQuote": {
+      "text": "La acción no surge del pensamiento, sino de una disposición para la responsabilidad.",
+      "author": "Dietrich Bonhoeffer"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "Matemático, físico y astrónomo inglés reconocido ampliamente como uno de los científicos más brillantes de todos los tiempos, famoso por formular las leyes del movimiento y la gravitación universal.",
+        "year": "1643"
+      },
+      {
+        "name": "Louis Braille",
+        "description": "Educador e inventor francés que creó el revolucionario sistema de lectura y escritura táctil para el uso de personas ciegas o con discapacidad visual.",
+        "year": "1809"
+      },
+      {
+        "name": "Jacob Grimm",
+        "description": "Filólogo, jurista y mitólogo alemán que, junto con su hermano Wilhelm, recopiló y publicó el querido folclore mundial conocido como los Cuentos de los hermanos Grimm.",
+        "year": "1785"
+      }
+    ],
+    "events": [
+      {
+        "title": "Admisión de Utah como Estado",
+        "description": "Utah fue admitido oficialmente en los Estados Unidos como el estado número 45, ampliando la nación con una rica herencia cultural y pionera.",
+        "year": "1896"
+      },
+      {
+        "title": "Aterrizaje del explorador de la NASA en Marte",
+        "description": "El rover robótico Spirit de la NASA aterrizó con éxito en la superficie de Marte, marcando un triunfo monumental para la exploración planetaria y el descubrimiento científico.",
+        "year": "2004"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoy es Día Mundial del Braille",
+      "teaser": "Día internacional reconocido por las Naciones Unidas para crear conciencia sobre la importancia del braille como medio de comunicación para la plena realización de los derechos humanos de las personas ciegas y con discapacidad visual."
+    }
+  },
+  "en": {
+    "saints": [
+      {
+        "name": "St. Elizabeth Ann Seton",
+        "type": "Religious and Founder",
+        "description": "The first native-born citizen of the United States to be canonized by the Catholic Church, she founded the Sisters of Charity and established the first Catholic parochial school system in America."
+      },
+      {
+        "name": "St. Nikephoros the Leper",
+        "type": "Monk and Confessor",
+        "description": "A 20th-century Greek Orthodox ascetic known for his profound spiritual patience, deep inner joy, and miraculous gifts while living in a leprosarium."
+      }
+    ],
+    "observances": [
+      {
+        "name": "World Braille Day",
+        "description": "An international day recognized by the United Nations to raise awareness of the importance of braille as a means of communication for the full realization of human rights for blind and partially sighted people."
+      }
+    ],
+    "historicalQuote": {
+      "text": "If I have seen further it is by standing on the shoulders of giants.",
+      "author": "Sir Isaac Newton",
+      "context": "Sir Isaac Newton, one of the most influential scientists in history and a leader of the scientific revolution, was born on January 4, 1643."
+    },
+    "motivationalQuote": {
+      "text": "Action springs not from thought, but from a readiness for responsibility.",
+      "author": "Dietrich Bonhoeffer"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "English mathematician, physicist, and astronomer widely recognized as one of the most brilliant scientists of all time, famous for formulating the laws of motion and universal gravitation.",
+        "year": "1643"
+      },
+      {
+        "name": "Louis Braille",
+        "description": "French educator and inventor who created the revolutionary tactile reading and writing system for use by individuals who are blind or visually impaired.",
+        "year": "1809"
+      },
+      {
+        "name": "Jacob Grimm",
+        "description": "German philologist, jurist, and mythologist who, alongside his brother Wilhelm, collected and published beloved global folklore known as Grimm's Fairy Tales.",
+        "year": "1785"
+      }
+    ],
+    "events": [
+      {
+        "title": "Utah Statehood",
+        "description": "Utah was officially admitted to the United States as the 45th U.S. state, expanding the nation with a rich cultural and pioneering heritage.",
+        "year": "1896"
+      },
+      {
+        "title": "NASA Mars Rover Landing",
+        "description": "The NASA robotic rover Spirit successfully landed on the surface of Mars, marking a monumental triumph for planetary exploration and scientific discovery.",
+        "year": "2004"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Today is World Braille Day",
+      "teaser": "An international day recognized by the United Nations to raise awareness of the importance of braille as a means of communication for the full realization of human rights for blind and partially sighted people."
+    }
+  },
+  "pt": {
+    "saints": [
+      {
+        "name": "Santa Isabel Ana Seton",
+        "type": "Religiosa e Fundadora",
+        "description": "A primeira cidadã norte-americana nativa a ser canonizada pela Igreja Católica, fundou as Irmãs da Caridade e estabeleceu o primeiro sistema escolar paroquial católico na América."
+      },
+      {
+        "name": "São Nicéforo, o Leproso",
+        "type": "Monge e Confessor",
+        "description": "Um asceta grego ortodoxo do século XX conhecido pela sua profunda paciência espiritual, imensa alegria interior e dons milagrosos enquanto vivia num leprosário."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Mundial do Braille",
+        "description": "Um dia internacional reconhecido pelas Nações Unidas para conscientizar sobre a importância do braille como meio de comunicação para a plena realização dos direitos humanos das pessoas cegas e com baixa visão."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Se vi mais longe, foi por estar sobre ombros de gigantes.",
+      "author": "Sir Isaac Newton",
+      "context": "Sir Isaac Newton, um dos cientistas mais influentes da história e líder da revolução científica, nasceu a 4 de janeiro de 1643."
+    },
+    "motivationalQuote": {
+      "text": "A ação não nasce do pensamento, mas de uma prontidão para a responsabilidade.",
+      "author": "Dietrich Bonhoeffer"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "Matemático, físico e astrónomo inglês amplamente reconhecido como um dos cientistas mais brilhantes de todos os tempos, famoso por formular as leis do movimento e da gravitação universal.",
+        "year": "1643"
+      },
+      {
+        "name": "Louis Braille",
+        "description": "Educador e inventor francês que criou o revolucionário sistema tátil de leitura e escrita para uso por indivíduos cegos ou com deficiência visual.",
+        "year": "1809"
+      },
+      {
+        "name": "Jacob Grimm",
+        "description": "Filólogo, jurista e mitólogo alemão que, juntamente com o seu irmão Wilhelm, recolheu e publicou o amado folclore mundial conhecido como os Contos de Fadas dos Irmãos Grimm.",
+        "year": "1785"
+      }
+    ],
+    "events": [
+      {
+        "title": "Estatuto de Estado de Utah",
+        "description": "Utah foi oficialmente admitido nos Estados Unidos como o 45.º estado americano, expandindo a nação com uma rica herança cultural e pioneira.",
+        "year": "1896"
+      },
+      {
+        "title": "Aterragem do Rover da NASA em Marte",
+        "description": "O rover robótico Spirit da NASA aterrou com sucesso na superfície de Marte, marcando um triunfo monumental para a exploração planetária e a descoberta científica.",
+        "year": "2004"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Hoje é Dia Mundial do Braille",
+      "teaser": "Um dia internacional reconhecido pelas Nações Unidas para conscientizar sobre a importância do braille como meio de comunicação para a plena realização dos direitos humanos das pessoas cegas e com baixa visão."
+    }
+  },
+  "ca": {
+    "saints": [
+      {
+        "name": "Santa Elisabet Anna Seton",
+        "type": "Religiosa i Fundadora",
+        "description": "La primera ciutadana nada als Estats Units en ser canonitzada per l'Església catòlica, va fundar les Germanes de la Caritat i va establir el primer sistema d'escoles parroquials catòliques a Amèrica."
+      },
+      {
+        "name": "Sant Nicèfor el Lepros",
+        "type": "Monjo i Confessor",
+        "description": "Un asceta grecorortodox del segle XX conegut per la seva profunda paciència espiritual, una gran alegria interior i dons miraculosos mentre vivia en un leproser."
+      }
+    ],
+    "observances": [
+      {
+        "name": "Dia Mundial del Braille",
+        "description": "Un dia internacional reconegut per les Nacions Unides per sensibilitzar sobre la importància del braille com a mitjà de comunicació per a la plena realització dels drets humans de les persones cegues i amb baixa visió."
+      }
+    ],
+    "historicalQuote": {
+      "text": "Si he pogut veure més lluny, ha estat pujant a les espatlles de gegants.",
+      "author": "Sir Isaac Newton",
+      "context": "Sir Isaac Newton, un dels científics més influents de la història i líder de la revolució científica, va néixer el 4 de gener de 1643."
+    },
+    "motivationalQuote": {
+      "text": "L'acció no prové del pensament, sinó d'una predisposició a la responsabilitat.",
+      "author": "Dietrich Bonhoeffer"
+    },
+    "births": [
+      {
+        "name": "Sir Isaac Newton",
+        "description": "Matemàtic, físic i astrònom anglès, amplament reconegut com un dels científics més brillants de tots els temps, famós per formular les lleis del moviment i la gravitació universal.",
+        "year": "1643"
+      },
+      {
+        "name": "Louis Braille",
+        "description": "Educador i inventor francès que va crear el revolucionari sistema de lectura i escriptura tàctil per a l'ús de persones cegues o amb discapacitat visual.",
+        "year": "1809"
+      },
+      {
+        "name": "Jacob Grimm",
+        "description": "Filòleg, jurista i mitòleg alemany que, juntament amb el seu germà Wilhelm, va recollir i publicar el estimat folklore mundial conegut com a Contes de Grimm.",
+        "year": "1785"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ingrés d'Utah com a Estat",
+        "description": "Utah va ser admès oficialment als Estats Units com el 45è estat del país, ampliant la nació amb un ric patrimoni cultural i pioner.",
+        "year": "1896"
+      },
+      {
+        "title": "Aterratge del vehicle tot terreny de la NASA a Mart",
+        "description": "El vehicle robòtic Spirit de la NASA va aterrar amb èxit a la superfície de Mart, marcant un triomf monumental per a l'exploració planetària i el descobriment científic.",
+        "year": "2004"
+      }
+    ],
+    "notificationHighlight": {
+      "type": "observance",
+      "title": "Avui és Dia Mundial del Braille",
+      "teaser": "Un dia internacional reconegut per les Nacions Unides per sensibilitzar sobre la importància del braille com a mitjà de comunicació per a la plena realització dels drets humans de les persones cegues i amb baixa visió."
+    }
+  }
+}
